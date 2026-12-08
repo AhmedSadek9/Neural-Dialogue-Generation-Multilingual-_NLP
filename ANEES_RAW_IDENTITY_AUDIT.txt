@@ -1,0 +1,2590 @@
+===========================================================================
+ANEES V1.0 - RAW DATASET IDENTITY AUDIT
+===========================================================================
+Date: 2026-12-08 14:58:09.110007
+Project: C:\Users\hanaa\Downloads\Multilingual_Dialogue_Generation\Multilingual_Dialogue_Generation
+
+===========================================================================
+FILE: data\raw\anees\dataset\en\train_ids.json
+===========================================================================
+File size: 34.0235 MiB
+Root type: list
+Root length: 52,610
+Top-level element types: Counter({'list': 52610})
+First element type: list
+First element length: 10
+Nested element type: list
+
+First two records:
+[
+  [
+    [
+      25515,
+      11,
+      5395,
+      11,
+      1374,
+      546,
+      1016,
+      329,
+      257,
+      1178,
+      16800,
+      706,
+      8073,
+      30
+    ],
+    [
+      1639,
+      760,
+      326,
+      318,
+      29850,
+      475,
+      318,
+      1107,
+      407,
+      922,
+      329,
+      674,
+      13547,
+      13
+    ],
+    [
+      2061,
+      466,
+      345,
+      1612,
+      30,
+      632,
+      481,
+      1037,
+      514,
+      284,
+      8960,
+      13
+    ],
+    [
+      5211,
+      345,
+      1107,
+      892,
+      523,
+      30,
+      314,
+      836,
+      470,
+      13,
+      632,
+      481,
+      655,
+      787,
+      514,
+      3735,
+      290,
+      719,
+      14397,
+      13,
+      11436,
+      938,
+      640,
+      30
+    ],
+    [
+      40,
+      4724,
+      345,
+      389,
+      826,
+      13,
+      887,
+      644,
+      2236,
+      356,
+      466,
+      30,
+      314,
+      836,
+      470,
+      1254,
+      588,
+      5586,
+      379,
+      1363,
+      13
+    ],
+    [
+      40,
+      1950,
+      257,
+      2513,
+      625,
+      284,
+      262,
+      11550,
+      810,
+      356,
+      460,
+      711,
+      33041,
+      506,
+      290,
+      1826,
+      617,
+      286,
+      674,
+      2460,
+      13
+    ],
+    [
+      2504,
+      338,
+      257,
+      922,
+      2126,
+      13,
+      314,
+      3285,
+      5335,
+      290,
+      25737,
+      1690,
+      467,
+      612,
+      284,
+      711,
+      29400,
+      79,
+      506,
+      13,
+      8673,
+      356,
+      460,
+      787,
+      257,
+      1440,
+      11246,
+      351,
+      606,
+      13
+    ],
+    [
+      40825,
+      1049,
+      284,
+      502,
+      0,
+      1002,
+      484,
+      389,
+      4684,
+      11,
+      775,
+      714,
+      1265,
+      606,
+      284,
+      467,
+      15360,
+      351,
+      514,
+      13,
+      1320,
+      318,
+      6275,
+      5517,
+      290,
+      1257,
+      11,
+      14190,
+      13
+    ],
+    [
+      10248,
+      13,
+      3914,
+      338,
+      467,
+      783,
+      13
+    ],
+    [
+      3237,
+      826,
+      13
+    ]
+  ],
+  [
+    [
+      6090,
+      345,
+      466,
+      4574,
+      12,
+      4739,
+      30
+    ],
+    [
+      5189,
+      1781,
+      314,
+      460,
+      13,
+      632,
+      338,
+      257,
+      3704,
+      286,
+      12187,
+      0,
+      32018,
+      340,
+      393,
+      407,
+      11,
+      314,
+      460,
+      466,
+      1542,
+      4574,
+      12,
+      4739,
+      257,
+      5664,
+      13
+   
+[CONTENT PREVIEW TRUNCATED]
+
+Middle record:
+[
+  [
+    8888,
+    318,
+    262,
+    11162,
+    286,
+    616,
+    17150,
+    1918,
+    13,
+    679,
+    468,
+    587,
+    3750,
+    329,
+    1248,
+    812,
+    783,
+    13
+  ],
+  [
+    22017,
+    11,
+    1248,
+    812,
+    13,
+    21699,
+    616,
+    35059,
+    594,
+    3387,
+    13
+  ],
+  [
+    9690,
+    13,
+    632,
+    338,
+    1327,
+    477,
+    286,
+    262,
+    640,
+    475,
+    262,
+    11162,
+    1464,
+    655,
+    6774,
+    340,
+    477,
+    736,
+    13,
+    27433,
+    502,
+    1254,
+    1107,
+    866,
+    13
+  ],
+  [
+    5703,
+    1011,
+    2612,
+    7477,
+    11,
+    340,
+    338,
+    530,
+    286,
+    883,
+    1243,
+    13
+  ]
+]
+
+Last record:
+[
+  [
+    3666,
+    3367,
+    318,
+    1972,
+    2495,
+    922,
+    379,
+    2712,
+    262,
+    24730,
+    13,
+    314,
+    1464,
+    4601,
+    314,
+    4499,
+    703,
+    284,
+    711,
+    281,
+    8875,
+    11,
+    475,
+    1239,
+    550,
+    262,
+    11917,
+    284,
+    13,
+    28442,
+    326,
+    314,
+    13338,
+    683,
+    284,
+    711,
+    290,
+    845,
+    3772,
+    326,
+    339,
+    338,
+    1682,
+    1972,
+    2495,
+    7709,
+    13
+  ],
+  [
+    2504,
+    338,
+    7427,
+    11,
+    314,
+    1101,
+    351,
+    345,
+    11,
+    314,
+    1464,
+    16555,
+    314,
+    3767,
+    284,
+    2193,
+    284,
+    711,
+    262,
+    10047,
+    13,
+    220,
+    632,
+    338,
+    1464,
+    257,
+    3621,
+    5032,
+    284,
+    423,
+    13
+  ],
+  [
+    8491,
+    612,
+    597,
+    584,
+    45578,
+    345,
+    2883,
+    30
+  ],
+  [
+    10995,
+    0,
+    314,
+    588,
+    284,
+    711,
+    20790,
+    13
+  ],
+  [
+    2504,
+    338,
+    3608,
+    0,
+    1114,
+    5517,
+    11,
+    314,
+    4702,
+    284,
+    1057,
+    13
+  ],
+  [
+    28768,
+    318,
+    635,
+    922,
+    5814,
+    12,
+    929,
+    28265,
+    5338,
+    318,
+    534,
+    4004,
+    2137,
+    13
+  ],
+  [
+    5211,
+    345,
+    1612,
+    20790,
+    393,
+    2491,
+    30
+  ],
+  [
+    818,
+    37213,
+    30
+  ],
+  [
+    7554,
+    1982,
+    4834,
+    20646,
+    373,
+    1464,
+    8258,
+    284,
+    2342,
+    13,
+    18948,
+    618,
+    1243,
+    1422,
+    470,
+    467,
+    465,
+    835,
+    13
+  ],
+  [
+    5812,
+    71,
+    0,
+    15226,
+    3516,
+    13
+  ],
+  [
+    2396,
+    11,
+    1867,
+    466,
+    345,
+    466,
+    329,
+    670,
+    30
+  ],
+  [
+    40,
+    716,
+    257,
+    3710,
+    13
+  ],
+  [
+    817,
+    1381,
+    3608,
+    13,
+    1867,
+    389,
+    345,
+    11065,
+    30
+  ],
+  [
+    35857,
+    3653,
+    0
+  ]
+]
+
+===========================================================================
+FILE: data\raw\anees\dataset\en\train_utters.json
+===========================================================================
+File size: 26.7864 MiB
+Root type: list
+Root length: 52,610
+Top-level element types: Counter({'list': 52610})
+First element type: list
+First element length: 10
+Nested element type: str
+
+First two records:
+[
+  [
+    "Say, Jim, How about going for a few beers after dinner?",
+    "You know that is tempting but is really not good for our fitness.",
+    "What do you mean? It will help us to relax.",
+    "Do you really think so? I don't. It will just make us fat and act silly. Remember last time?",
+    "I guess you are right. But what shall we do? I don't feel like sitting at home.",
+    "I suggest a walk over to the gym where we can play singsong and meet some of our friends.",
+    "That's a good idea. I hear Mary and Sally often go there to play pingpong. Perhaps we can make a foursome with them.",
+    "Sounds great to me! If they are willing, We could ask them to go dancing with us. That is excellent exercise and fun, Too.",
+    "Good. Let's go now.",
+    "All right."
+  ],
+  [
+    "Can you do push-ups?",
+    "Of course I can. It's a piece of cake! Believe it or not, I can do 30 push-ups a minute.",
+    "Really? I think that's impossible!",
+    "You mean 30 push-ups?",
+    "Yeah!",
+    "It's easy. If you do exercise everyday, You can make it, Too."
+  ]
+]
+
+Middle record:
+[
+  "Today is the anniversary of my fathers death. He has been gone for 18 years now.",
+  "Wow, 18 years. Accept my condolence please.",
+  "Thanks. It's hard all of the time but the anniversary always just brings it all back. Makes me feel really down.",
+  "Just take heart OK, it's one of those things."
+]
+
+Last record:
+[
+  "My son is getting pretty good at playing the drums. I always wish I learned how to play an instrument, but never had the courage to. Glad that I motivated him to play and very happy that he's actually getting pretty decent.",
+  "That's awesome, I'm with you, I always wished I continued to learn to play the guitar.  It's always a nice skill to have.",
+  "Are there any other hobbies you enjoy?",
+  "Yeah! I like to play tennis.",
+  "That's cool! For exercise, I prefer to run.",
+  "Running is also good warm-up!, Who is your favorite player.",
+  "Do you mean tennis or running?",
+  "In Tennis?",
+  "John McEnroe was always funny to watch. Especially when things didn't go his way.",
+  "Ohh! Cool guy.",
+  "So, What do you do for work?",
+  "I am a student.",
+  "Thats cool. What are you studying?",
+  "Freshmen!"
+]
+
+===========================================================================
+FILE: data\raw\anees\dataset\en\valid_ids.json
+===========================================================================
+File size: 6.2469 MiB
+Root type: list
+Root length: 9,286
+Top-level element types: Counter({'list': 9286})
+First element type: list
+First element length: 7
+Nested element type: list
+
+First two records:
+[
+  [
+    [
+      2396,
+      11,
+      21097,
+      11,
+      1374,
+      389,
+      1243,
+      1016,
+      351,
+      262,
+      5205,
+      329,
+      262,
+      1803,
+      6220,
+      30
+    ],
+    [
+      10995,
+      11,
+      314,
+      6,
+      26979,
+      587,
+      3616,
+      284,
+      1561,
+      284,
+      345,
+      546,
+      326,
+      13,
+      314,
+      1244,
+      761,
+      284,
+      1265,
+      329,
+      281,
+      7552,
+      319,
+      326,
+      12508,
+      13
+    ],
+    [
+      1639,
+      6,
+      26979,
+      550,
+      625,
+      257,
+      1227,
+      284,
+      651,
+      428,
+      32013,
+      0,
+      4162,
+      389,
+      1243,
+      11038,
+      30
+    ],
+    [
+      5779,
+      11,
+      383,
+      1517,
+      318,
+      11,
+      775,
+      4966,
+      656,
+      257,
+      1256,
+      286,
+      2761,
+      986
+    ],
+    [
+      40,
+      1101,
+      407,
+      2045,
+      329,
+      25893,
+      994,
+      13,
+      314,
+      655,
+      765,
+      284,
+      651,
+      428,
+      5201,
+      319,
+      640,
+      0
+    ],
+    [
+      40,
+      760,
+      11,
+      843,
+      314,
+      16521,
+      329,
+      262,
+      5711,
+      13,
+      887,
+      617,
+      1243,
+      547,
+      655,
+      3675,
+      616,
+      1630,
+      13,
+      314,
+      550,
+      5876,
+      25452,
+      262,
+      16413,
+      11,
+      843,
+      788,
+      3899,
+      373,
+      6639,
+      329,
+      1115,
+      2745,
+      11,
+      1406,
+      314,
+      3521,
+      470,
+      2291,
+      683,
+      287,
+      262,
+      5205,
+      11,
+      843,
+      262,
+      1486,
+      1074,
+      2626,
+      477,
+      262,
+      3696,
+      11,
+      1406,
+      314,
+      550,
+      26197,
+      12,
+      4598,
+      262,
+      5986,
+      13
+    ],
+    [
+      40,
+      1101,
+      407,
+      1016,
+      284,
+      1234,
+      428,
+      572,
+      597,
+      2392,
+      11,
+      21097,
+      0,
+      314,
+      765,
+      883,
+      5205,
+      46199,
+      0
+    ]
+  ],
+  [
+    [
+      5297,
+      11,
+      7361,
+      30
+    ],
+    [
+      6090,
+      314,
+      423,
+      1770,
+      13,
+      449,
+      13,
+      4176,
+      279,
+      1886,
+      30,
+      679,
+      531,
+      339,
+      1549,
+      307,
+      287,
+      262,
+      1388,
+      17423,
+      2119,
+      13,
+      314,
+      1101,
+      1770,
+      13,
+      449,
+      13,
+      347,
+      13,
+      2635,
+      13
+    ],
+    [
+      8241,
+      561,
+    
+[CONTENT PREVIEW TRUNCATED]
+
+Middle record:
+[
+  [
+    40,
+    2936,
+    3436,
+    329,
+    883,
+    513,
+    2745,
+    673,
+    1816,
+    284,
+    3187,
+    1641,
+    13
+  ],
+  [
+    5812,
+    645,
+    11,
+    1867,
+    750,
+    345,
+    466,
+    284,
+    2652,
+    37999,
+    30
+  ],
+  [
+    43,
+    349,
+    314,
+    2826,
+    2124,
+    3524,
+    1830,
+    13
+  ],
+  [
+    40825,
+    922,
+    11,
+    1649,
+    673,
+    1392,
+    736,
+    314,
+    2911,
+    345,
+    1524,
+    276,
+    607,
+    319,
+    18597,
+    30
+  ]
+]
+
+Last record:
+[
+  [
+    40,
+    1276,
+    9159,
+    326,
+    314,
+    423,
+    407,
+    587,
+    257,
+    845,
+    922,
+    2988,
+    11,
+    314,
+    1254,
+    2089
+  ],
+  [
+    5195,
+    466,
+    345,
+    910,
+    326
+  ],
+  [
+    40,
+    4341,
+    1165,
+    881,
+    640,
+    1497,
+    422,
+    1363,
+    13
+  ],
+  [
+    38855,
+    278,
+    326,
+    534,
+    31731,
+    355,
+    257,
+    2988,
+    318,
+    262,
+    717,
+    2239,
+    2651,
+    13,
+    921,
+    815,
+    4341,
+    640,
+    351,
+    534,
+    3988,
+    13
+  ],
+  [
+    5779,
+    11,
+    314,
+    716,
+    1165,
+    8179,
+    379,
+    670,
+    13
+  ],
+  [
+    23433,
+    11149,
+    534,
+    640,
+    1365,
+    13,
+    46883,
+    278,
+    290,
+    4581,
+    640,
+    351,
+    534,
+    1641,
+    460,
+    2987,
+    534,
+    13714,
+    379,
+    670,
+    13
+  ],
+  [
+    40,
+    760,
+    314,
+    670,
+    319,
+    257,
+    20382,
+    4074,
+    290,
+    314,
+    691,
+    651,
+    362,
+    1933,
+    572,
+    13
+  ],
+  [
+    2061,
+    466,
+    345,
+    466,
+    287,
+    883,
+    362,
+    1933,
+    326,
+    345,
+    651,
+    30
+  ],
+  [
+    40,
+    4341,
+    640,
+    351,
+    616,
+    3397,
+    13
+  ],
+  [
+    1870,
+    644,
+    546,
+    534,
+    3988,
+    30,
+    2141,
+    345,
+    651,
+    606,
+    1863,
+    284,
+    1826,
+    511,
+    28571,
+    30
+  ],
+  [
+    15468,
+    11,
+    887,
+    502,
+    290,
+    616,
+    3656,
+    389,
+    287,
+    257,
+    13609,
+    13
+  ],
+  [
+    1639,
+    815,
+    1949,
+    290,
+    1738,
+    351,
+    534,
+    3656,
+    1521,
+    883,
+    734,
+    1933,
+    318,
+    262,
+    691,
+    640,
+    345,
+    651,
+    284,
+    4341,
+    351,
+    534,
+    3988,
+    13
+  ],
+  [
+    3347,
+    691,
+    8781,
+    502,
+    766,
+    606,
+    530,
+    1285,
+    503,
+    286,
+    262,
+    1165,
+    1933,
+    13
+  ],
+  [
+    22017,
+    326,
+    338,
+    1107,
+    16655,
+    13
+  ]
+]
+
+===========================================================================
+FILE: data\raw\anees\dataset\en\valid_utters.json
+===========================================================================
+File size: 4.9354 MiB
+Root type: list
+Root length: 9,286
+Top-level element types: Counter({'list': 9286})
+First element type: list
+First element length: 7
+Nested element type: str
+
+First two records:
+[
+  [
+    "So, Casey, How are things going with the photos for the press kit?",
+    "Yeah, I'Ve been meaning to talk to you about that. I might need to ask for an extension on that deadline.",
+    "You'Ve had over a month to get this finalized! Why are things delayed?",
+    "Well, The thing is, We ran into a lot of problems...",
+    "I'm not looking for excuses here. I just want to get this finished on time!",
+    "I know, And I apologize for the delay. But some things were just beyond my control. I had trouble booking the photographer, And then Michael was sick for three weeks, So I couldn't include him in the photos, And the design team lost all the files, So I had tore-do the pictures.",
+    "I'm not going to put this off any longer, Casey! I want those photos ASAP!"
+  ],
+  [
+    "Yes, Sir?",
+    "Can I have Mr. J. Smith paged? He said he'd be in the main dining room. I'm Mr. J. B. White.",
+    "Who would you like to have paged again, Sir?",
+    "Mr. J. Smith.",
+    "Where would you like him to come?",
+    "To the front desk.",
+    "Just a moment, Please."
+  ]
+]
+
+Middle record:
+[
+  "I felt alone for those 3 weeks she went to visit family.",
+  "Oh no, What did you do to stay cheerful?",
+  "Lol I played xbox games.",
+  "Sounds good, When she got back I hope you schooled her on Halo?"
+]
+
+Last record:
+[
+  "I must admit that I have not been a very good father, I feel bad",
+  "Why do you say that",
+  "I spend too much time away from home.",
+  "Accepting that your shortcomings as a father is the first step forward. You should spend time with your kids.",
+  "Well, I am too busy at work.",
+  "Try managing your time better. Relaxing and spending time with your family can improve your productivity at work.",
+  "I know I work on a cruise ship and I only get 2 months off.",
+  "What do you do in those 2 months that you get?",
+  "I spend time with my parents.",
+  "And what about your kids? Do you get them along to meet their grandparents?",
+  "Sometimes, But me and my wife are in a divorce.",
+  "You should try and reason with your wife why those two months is the only time you get to spend with your kids.",
+  "She only lets me see them one week out of the too months.",
+  "Wow that's really frustrating."
+]
+
+===========================================================================
+FILE: data\raw\anees\dataset\ar\train_ids.json
+===========================================================================
+File size: 31.9003 MiB
+Root type: list
+Root length: 52,613
+Top-level element types: Counter({'list': 52613})
+First element type: list
+First element length: 10
+Nested element type: list
+
+First two records:
+[
+  [
+    [
+      11,
+      23939,
+      384,
+      297,
+      4495,
+      394,
+      7954,
+      26004,
+      881,
+      398,
+      476,
+      598,
+      12263,
+      749
+    ],
+    [
+      349,
+      464,
+      3784,
+      364,
+      542,
+      2567,
+      335,
+      1174,
+      305,
+      4272,
+      1354,
+      4851,
+      586,
+      453,
+      2438
+    ],
+    [
+      280,
+      608,
+      33351,
+      416,
+      355,
+      36115,
+      9530
+    ],
+    [
+      280,
+      608,
+      29604,
+      416,
+      59886,
+      310,
+      6660,
+      6742,
+      1745,
+      318,
+      700,
+      297,
+      29734,
+      310,
+      6140,
+      2826,
+      749
+    ],
+    [
+      349,
+      9486,
+      4119,
+      355,
+      1112,
+      1102,
+      4495,
+      1721,
+      42102,
+      474,
+      14430,
+      1748,
+      6978,
+      305,
+      12585,
+      305,
+      4089
+    ],
+    [
+      349,
+      282,
+      8518,
+      364,
+      33292,
+      432,
+      28309,
+      3572,
+      805,
+      10347,
+      364,
+      45221,
+      13642,
+      281,
+      974,
+      1722,
+      881,
+      10164,
+      6325
+    ],
+    [
+      280,
+      1043,
+      4418,
+      5370,
+      297,
+      8274,
+      364,
+      386,
+      17708,
+      384,
+      281,
+      386,
+      31506,
+      384,
+      2881,
+      482,
+      9559,
+      307,
+      432,
+      1175,
+      16085,
+      30562,
+      2891,
+      10273,
+      297,
+      3773,
+      10347,
+      364,
+      58188,
+      3904,
+      37870,
+      5064,
+      300
+    ],
+    [
+      527,
+      608,
+      3089,
+      374,
+      26544,
+      297,
+      10347,
+      364,
+      25046,
+      2331,
+      7954,
+      2185,
+      4572,
+      4749,
+      297,
+      542,
+      35133,
+      13381,
+      2763,
+      290,
+      1247,
+      300
+    ],
+    [
+      5669,
+      297,
+      1010,
+      3219,
+      1435
+    ],
+    [
+      644,
+      2112,
+      300
+    ]
+  ],
+  [
+    [
+      848,
+      2465,
+      4181,
+      1064,
+      34808,
+      749
+    ],
+    [
+      275,
+      5738,
+      1005,
+      15518,
+      297,
+      4053,
+      7739,
+      308,
+      436,
+      48667,
+      8807,
+      465,
+      474,
+      19059,
+      22646,
+      364,
+      27320,
+      2013,
+      582,
+      48555,
+      305,
+      5074
+    ],
+    [
+      349,
+      9486,
+      364,
+      542,
+      25832,
+      878
+    ],
+    [
+      2016,
+      276,
+      495,
+      2013,
+      42244,
+      749
+    ],
+    [
+      349,
+      795,
+      878
+    ],
+    [
+      280,
+  
+[CONTENT PREVIEW TRUNCATED]
+
+Middle record:
+[
+  [
+    605,
+    385,
+    664,
+    7729,
+    9943,
+    54161,
+    6575,
+    854,
+    2368,
+    21393,
+    1206,
+    1744,
+    2059
+  ],
+  [
+    43901,
+    1787,
+    2059,
+    297,
+    278,
+    1822,
+    37787,
+    308,
+    24748,
+    300
+  ],
+  [
+    313,
+    4030,
+    297,
+    2196,
+    8140,
+    5635,
+    1526,
+    1102,
+    7729,
+    9943,
+    2905,
+    14208,
+    651,
+    2064,
+    297,
+    7212,
+    495,
+    14430,
+    51753,
+    7715
+  ],
+  [
+    32138,
+    15280,
+    3908,
+    18435,
+    297,
+    3387,
+    2157,
+    308,
+    1303,
+    7238,
+    300
+  ]
+]
+
+Last record:
+[
+  [
+    338,
+    495,
+    2420,
+    1905,
+    903,
+    305,
+    6552,
+    62440,
+    297,
+    14002,
+    2905,
+    919,
+    7870,
+    26753,
+    1688,
+    1087,
+    21543,
+    9139,
+    17982,
+    297,
+    1102,
+    483,
+    2527,
+    2731,
+    24374,
+    2416,
+    300,
+    2910,
+    17823,
+    48625,
+    16085,
+    27379,
+    1698,
+    2931,
+    2420,
+    3560,
+    8754,
+    1698,
+    300
+  ],
+  [
+    280,
+    608,
+    7972,
+    297,
+    2591,
+    9985,
+    297,
+    49618,
+    2905,
+    364,
+    835,
+    889,
+    305,
+    3784,
+    38516,
+    355,
+    26885,
+    304,
+    297,
+    4053,
+    2905,
+    24775,
+    21700
+  ],
+  [
+    848,
+    1175,
+    639,
+    35267,
+    1377,
+    9607,
+    1033,
+    749
+  ],
+  [
+    349,
+    2323,
+    6552,
+    27424
+  ],
+  [
+    280,
+    608,
+    7972,
+    297,
+    864,
+    428,
+    310,
+    297,
+    1942,
+    55412,
+    300
+  ],
+  [
+    2785,
+    284,
+    314,
+    2346,
+    1247,
+    305,
+    414,
+    1784,
+    345,
+    878,
+    308,
+    664,
+    4006,
+    284,
+    18237,
+    749
+  ],
+  [
+    848,
+    7944,
+    27424,
+    733,
+    55412,
+    749
+  ],
+  [
+    526,
+    393,
+    4025,
+    749
+  ],
+  [
+    11,
+    5191,
+    482,
+    549,
+    461,
+    384,
+    522,
+    2905,
+    224,
+    153,
+    231,
+    1859,
+    1429,
+    3541,
+    2399,
+    3552,
+    1518,
+    474,
+    10607,
+    3621,
+    355,
+    482,
+    33411
+  ],
+  [
+    269,
+    795,
+    7972
+  ],
+  [
+    5488,
+    271,
+    297,
+    4495,
+    2880,
+    5310,
+    749
+  ],
+  [
+    31450,
+    2673,
+    2480,
+    2480,
+    300
+  ],
+  [
+    280,
+    608,
+    7972,
+    4495,
+    28999,
+    1659,
+    749
+  ],
+  [
+    4,
+    878,
+    510,
+    24277
+  ]
+]
+
+===========================================================================
+FILE: data\raw\anees\dataset\ar\train_utters.json
+===========================================================================
+File size: 38.9372 MiB
+Root type: list
+Root length: 52,613
+Top-level element types: Counter({'list': 52613})
+First element type: list
+First element length: 10
+Nested element type: str
+
+First two records:
+[
+  [
+    "(جيم)، ماذا عن الذهاب لتناول بعض الجعة بعد العشاء؟",
+    "أنت تعلم أن هذا مغري ولكن في الحقيقة ليس جيداً لياقتنا",
+    "هذا سيساعدنا على الإسترخاء",
+    "هذا سيجعلنا سمينين ونتصرف بسخافة، أتذكرين المرة الماضية؟",
+    "أعتقد أنك على حق لكن ماذا سنفعل لا أشعر بالرغبة في الجلوس في المنزل",
+    "أقترح أن نذهب إلى الصالة الرياضية حيث يمكننا أن نلعب الغناء و نقابل بعض أصدقائنا",
+    "هذه فكرة جيدة، سمعت أن (ماري) و(سالي) كثيراً ما يذهبان إلى هناك للعب البينغبونغ، ربما يمكننا أن نقيم علاقة رباعية معهم.",
+    "إذا كانوا راغبين، يمكننا أن نطلب منهم الذهاب للرقص معنا، هذا تمرين ممتاز ومرح أيضاً.",
+    "جيد، لنذهب الآن",
+    "كل الحق."
+  ],
+  [
+    "هل يمكنك القيام بالتمارين؟",
+    "بالطبع أستطيع، إنها قطعة من الكعكة صدق أو لا تصدق يمكنني أن أفعل 30 ضغطة في الدقيقة",
+    "أعتقد أن هذا مستحيل!",
+    "أتعني 30 ضغطاً؟",
+    "أجل!",
+    "هذا سهل، إذا قمت بالتمارين اليومية يمكنك فعلها أيضاً"
+  ]
+]
+
+Middle record:
+[
+  "اليوم هو الذكرى السنوية لوفاة آبائي لقد رحل منذ 18 عاماً",
+  "ثمانية عشر عاماً، اقبل تعازيّ من فضلك.",
+  "شكراً، إنه صعب طوال الوقت لكن الذكرى السنوية دائماً تعيد كل شيء، تجعلني أشعر بالإحباط حقاً",
+  "فقط خذ القلب حسنا، انها واحدة من تلك الأشياء."
+]
+
+Last record:
+[
+  "ابني أصبح بارعاً في لعب الطبول، أتمنى دائماً لو أنني تعلمت كيف أعزف آلة موسيقية، لكن لم يكن لدي الشجاعة لذلك. سعيد لأنني دفعته للعب وسعيد جداً لأنه أصبح محترماً جداً.",
+  "هذا رائع، أنا معك، تمنيت دائماً أن أستمر في تعلم العزف على الجيتار، إنها دائماً مهارة لطيفة",
+  "هل هناك أي هوايات أخرى تتمتع بها؟",
+  "أحب لعب التنس",
+  "هذا رائع، للتمرين، أفضّل الركض.",
+  "الركض جيد أيضاً في الإحماء! من هو لاعبك المفضل؟",
+  "هل تعني التنس أم الركض؟",
+  "في البنيس؟",
+  "(جون ماكنرو) كان دائماً مضحكاً للمشاهدة خصوصاً عندما لا تسير الأمور على ما يرام",
+  "رجل رائع",
+  "لذا، ماذا تعمل للعمل؟",
+  "أَنا a طالب طالب.",
+  "هذا رائع ماذا تدرسين؟",
+  "! ! الطالونات"
+]
+
+===========================================================================
+FILE: data\raw\anees\dataset\ar\valid_ids.json
+===========================================================================
+File size: 5.8285 MiB
+Root type: list
+Root length: 9,287
+Top-level element types: Counter({'list': 9287})
+First element type: list
+First element length: 7
+Nested element type: list
+
+First two records:
+[
+  [
+    [
+      527,
+      608,
+      1566,
+      386,
+      42882,
+      610,
+      384,
+      297,
+      1688,
+      10607,
+      3621,
+      410,
+      1584,
+      1740,
+      3049,
+      13163,
+      749
+    ],
+    [
+      349,
+      795,
+      297,
+      1958,
+      364,
+      530,
+      16217,
+      9985,
+      2858,
+      702,
+      297,
+      770,
+      52191,
+      13289,
+      13858,
+      2416,
+      14321,
+      5458,
+      300
+    ],
+    [
+      11,
+      305,
+      384,
+      522,
+      4864,
+      1113,
+      308,
+      1578,
+      4302,
+      355,
+      578,
+      21450,
+      6497,
+      297,
+      4050,
+      47176,
+      3621,
+      749
+    ],
+    [
+      290,
+      283,
+      416,
+      297,
+      1516,
+      664,
+      5052,
+      6856,
+      416,
+      1828,
+      308,
+      5294,
+      300,
+      300
+    ],
+    [
+      31450,
+      474,
+      31856,
+      394,
+      1087,
+      3518,
+      877,
+      8525,
+      1297,
+      364,
+      364,
+      556,
+      542,
+      305,
+      1526,
+      13332
+    ],
+    [
+      349,
+      8733,
+      297,
+      470,
+      1713,
+      2389,
+      394,
+      23269,
+      300,
+      1102,
+      881,
+      3621,
+      921,
+      30856,
+      394,
+      8757,
+      543,
+      300,
+      522,
+      2731,
+      8488,
+      305,
+      8991,
+      18979,
+      297,
+      952,
+      522,
+      12552,
+      28468,
+      2991,
+      2517,
+      8812,
+      297,
+      4045,
+      483,
+      44585,
+      9122,
+      1941,
+      305,
+      2559,
+      297,
+      17067,
+      1847,
+      4708,
+      651,
+      5774,
+      297,
+      4045,
+      522,
+      509,
+      364,
+      24222,
+      44212,
+      2559,
+      300
+    ],
+    [
+      910,
+      51310,
+      795,
+      542,
+      598,
+      1435,
+      1566,
+      386,
+      42882,
+      610,
+      384,
+      8525,
+      1303,
+      2559,
+      25177,
+      482,
+      894
+    ]
+  ],
+  [
+    [
+      263,
+      656,
+      1566,
+      6911,
+      749
+    ],
+    [
+      4100,
+      936,
+      2739,
+      305,
+      4532,
+      4747,
+      2297,
+      2591,
+      1932,
+      386,
+      4274,
+      1750,
+      13054,
+      384
+    ],
+    [
+      302,
+      11532,
+      364,
+      1028,
+      13774,
+      3341,
+      47428,
+      5286,
+      297,
+      2496,
+      749
+    ],
+    [
+      2460,
+      499,
+      360,
+      300,
+      30663,
+      300
+    ],
+    [
+      62991,
+      3501,
+      1510,
+      364,
+      3994,
+      749
+    ],
+    [
+      60022,
+      3346,
+[CONTENT PREVIEW TRUNCATED]
+
+Middle record:
+[
+  [
+    320,
+    15518,
+    364,
+    14430,
+    1064,
+    2164,
+    308,
+    1792,
+    3193
+  ],
+  [
+    328,
+    1321,
+    749,
+    1679,
+    7902,
+    308,
+    3573,
+    5142,
+    749
+  ],
+  [
+    263,
+    656,
+    297,
+    2368,
+    9301,
+    33502,
+    1457,
+    10874,
+    2116,
+    9031,
+    3151,
+    1457,
+    308,
+    706,
+    590,
+    2552,
+    13647,
+    1523
+  ],
+  [
+    660,
+    32177,
+    297,
+    542,
+    4029,
+    25221,
+    36537,
+    1102,
+    355,
+    5073,
+    474,
+    2064,
+    2453,
+    623
+  ]
+]
+
+Last record:
+[
+  [
+    736,
+    275,
+    364,
+    51544,
+    26706,
+    483,
+    15620,
+    8937,
+    4851,
+    14430,
+    56560
+  ],
+  [
+    328,
+    1321,
+    4219,
+    364
+  ],
+  [
+    349,
+    282,
+    1488,
+    1828,
+    308,
+    1526,
+    5304,
+    394,
+    4089
+  ],
+  [
+    1544,
+    576,
+    364,
+    974,
+    6972,
+    284,
+    6239,
+    275,
+    793,
+    7646,
+    1531,
+    432,
+    15986,
+    1593,
+    364,
+    15365,
+    14630,
+    410,
+    60112
+  ],
+  [
+    290,
+    283,
+    416,
+    297,
+    2591,
+    39310,
+    1698,
+    305,
+    1179,
+    300
+  ],
+  [
+    262,
+    2786,
+    894,
+    364,
+    12254,
+    5128,
+    284,
+    305,
+    27932,
+    11919,
+    749
+  ],
+  [
+    349,
+    8733,
+    10188,
+    22489,
+    355,
+    13857,
+    9053,
+    281,
+    42540,
+    355,
+    6361,
+    15752,
+    1297
+  ],
+  [
+    4492,
+    11247,
+    305,
+    1303,
+    36633,
+    468,
+    8116,
+    1276,
+    749
+  ],
+  [
+    349,
+    282,
+    1488,
+    881,
+    1526,
+    410,
+    16167,
+    300
+  ],
+  [
+    385,
+    1321,
+    394,
+    60112,
+    749,
+    1679,
+    58306,
+    34106,
+    330,
+    10578,
+    21023,
+    749
+  ],
+  [
+    526,
+    881,
+    8130,
+    297,
+    1174,
+    2591,
+    11074,
+    543,
+    305,
+    12256,
+    300
+  ],
+  [
+    736,
+    275,
+    364,
+    5585,
+    281,
+    765,
+    1879,
+    37736,
+    4050,
+    13901,
+    36633,
+    664,
+    1526,
+    3680,
+    565,
+    595,
+    14022,
+    410,
+    60112
+  ],
+  [
+    556,
+    1297,
+    6787,
+    586,
+    38140,
+    11987,
+    3180,
+    1813,
+    2444,
+    20283,
+    3571
+  ],
+  [
+    660,
+    942,
+    2286,
+    542,
+    7715,
+    58895
+  ]
+]
+
+===========================================================================
+FILE: data\raw\anees\dataset\ar\valid_utters.json
+===========================================================================
+File size: 7.1512 MiB
+Root type: list
+Root length: 9,287
+Top-level element types: Counter({'list': 9287})
+First element type: list
+First element length: 7
+Nested element type: str
+
+First two records:
+[
+  [
+    "إذاً يا (كايسي)، كيف تسير الأمور مع صور مجموعة المواد الصحفية؟",
+    "أجل، كنت أنوي التحدث معك بشأن ذلك، قد أحتاج لطلب تمديد لذلك الموعد النهائي.",
+    "(في) كان لديك أكثر من شهر للحصول على هذه الصيغة النهائية، لماذا تتأخر الأمور؟",
+    "حسناً، الأمر هو أننا واجهنا الكثير من المشاكل...",
+    "أنا لا أبحث عن أعذار هنا أريد فقط أن أنهي هذا في الوقت المحدد",
+    "أعلم، وأعتذر عن التأخير. لكن بعض الأمور كانت خارجة عن سيطرتي. كان لدي صعوبة في حجز المصور، ثم كان مايكل مريضا لمدة ثلاثة أسابيع، لذا لم أستطع إدراجه في الصور، وفقد فريق التصميم كل الملفات، لذا كان علي أن أقوم بتأجيل الصور.",
+    "لن أؤجل هذا بعد الآن يا (كايسي) أريد تلك الصور بأسرع ما يمكن"
+  ],
+  [
+    "نعم يا سيدي؟",
+    "قال أنه سيكون في غرفة الطعام الرئيسية أنا السيد (جي بي وايت)",
+    "مَنْ تَحْبُّ أَنْ يَكُونَ عِنْدَكَ إستدعاءُ ثانيةً، سيد؟",
+    "السيد ج. سميث.",
+    "أين تريد منه أن يأتي؟",
+    "إلى مكتب الإستقبال.",
+    "لحظة واحدة فقط، من فضلك."
+  ]
+]
+
+Middle record:
+[
+  "لا أستطيع أن أشعر بالتوتر من أجل المال",
+  "لماذا؟ هل تعاني من مشاكل مالية؟",
+  "نعم، لقد قمت بإصلاح كبير للسيارات واستغرق جزء كبير من مدخراتي 700 دولار",
+  "يا إلهي، هذا يبدو فظيعاً لكن على الأقل لا شيء حدث لك"
+]
+
+Last record:
+[
+  "يجب أن أعترف بأنني لم أكن أباً جيداً أشعر بالسوء",
+  "لماذا تقول أن",
+  "أقضي الكثير من الوقت بعيداً عن المنزل",
+  "تقبل أن نقائصك كأب هي الخطوة الأولى إلى الأمام يجب أن تقضي وقتاً مع أطفالك",
+  "حسنا، أنا مشغول جدا في العمل.",
+  "وَكَيْفَ يُمْكِنُ أَنْ تُحَسِّنَ مَرَّاتُكَ فِي ٱلْعَمَلِ ؟",
+  "أعلم أني أعمل على سفينة سياحية و أحصل على شهرين إجازة فقط",
+  "ماذا تفعل في تلك الشهرين التي تحصل عليها؟",
+  "أقضي بعض الوقت مع والديّ.",
+  "وماذا عن أطفالك؟ هل تجعلهم يقابلون أجدادهم؟",
+  "في بعض الأحيان، ولكن أنا وزوجتي في الطلاق.",
+  "يجب أن تحاول و تجادل زوجتك لماذا هذين الشهرين هو الوقت الوحيد الذي تقضيه مع أطفالك",
+  "هي فقط تسمح لي برؤيتهم أسبوع واحد خارج الشهور السابقة",
+  "يا للعجب هذا حقاً مُحبط"
+]
+
+===========================================================================
+RAW FILE COUNT COMPARISON
+===========================================================================
+en | train | ids | Type: list | Records: 52610
+en | train | utters | Type: list | Records: 52610
+en | valid | ids | Type: list | Records: 9286
+en | valid | utters | Type: list | Records: 9286
+ar | train | ids | Type: list | Records: 52613
+ar | train | utters | Type: list | Records: 52613
+ar | valid | ids | Type: list | Records: 9287
+ar | valid | utters | Type: list | Records: 9287
+
+===========================================================================
+EXISTING MANIFEST STRUCTURES
+===========================================================================
+
+FILE: experiments/quality_filtering/dataset_v1_manifest.csv
+Columns:
+[
+  "conversation_id",
+  "language",
+  "original_split",
+  "original_index"
+]
+First three rows:
+[
+  {
+    "conversation_id": "en_train_0",
+    "language": "en",
+    "original_split": "train",
+    "original_index": "0"
+  },
+  {
+    "conversation_id": "en_train_1",
+    "language": "en",
+    "original_split": "train",
+    "original_index": "1"
+  },
+  {
+    "conversation_id": "en_train_2",
+    "language": "en",
+    "original_split": "train",
+    "original_index": "2"
+  }
+]
+
+FILE: experiments/candidate_retrieval_v1/embedding_manifest.csv
+Columns:
+[
+  "global_index",
+  "conversation_id",
+  "language",
+  "original_split",
+  "original_index",
+  "shard_index",
+  "local_index"
+]
+First three rows:
+[
+  {
+    "global_index": "0",
+    "conversation_id": "ar_train_0",
+    "language": "ar",
+    "original_split": "train",
+    "original_index": "0",
+    "shard_index": "0",
+    "local_index": "0"
+  },
+  {
+    "global_index": "1",
+    "conversation_id": "ar_train_1",
+    "language": "ar",
+    "original_split": "train",
+    "original_index": "1",
+    "shard_index": "0",
+    "local_index": "1"
+  },
+  {
+    "global_index": "2",
+    "conversation_id": "ar_train_10",
+    "language": "ar",
+    "original_split": "train",
+    "original_index": "10",
+    "shard_index": "0",
+    "local_index": "2"
+  }
+]
+
+FILE: experiments/candidate_retrieval_v1/unique_candidate_pairs.csv
+Columns:
+[
+  "left_index",
+  "right_index"
+]
+First three rows:
+[
+  {
+    "left_index": "0",
+    "right_index": "51041"
+  },
+  {
+    "left_index": "0",
+    "right_index": "51956"
+  },
+  {
+    "left_index": "0",
+    "right_index": "53439"
+  }
+]
+
+FILE: experiments/candidate_scoring_v1/all_candidate_scores.csv
+Columns:
+[
+  "left_index",
+  "right_index",
+  "ordered_similarity",
+  "pair_type",
+  "split_relation"
+]
+First three rows:
+[
+  {
+    "left_index": "0",
+    "right_index": "51041",
+    "ordered_similarity": "0.296614",
+    "pair_type": "same_language",
+    "split_relation": "train_validation"
+  },
+  {
+    "left_index": "0",
+    "right_index": "51956",
+    "ordered_similarity": "0.19047067",
+    "pair_type": "same_language",
+    "split_relation": "train_validation"
+  },
+  {
+    "left_index": "0",
+    "right_index": "53439",
+    "ordered_similarity": "0.30398673",
+    "pair_type": "same_language",
+    "split_relation": "train_validation"
+  }
+]
+
+FILE: experiments/leakage_mitigation_v1/potential_leakage_pairs.csv
+Columns:
+[
+  "left_index",
+  "right_index",
+  "ordered_similarity",
+  "pair_type",
+  "split_relation"
+]
+First three rows:
+[
+  {
+    "left_index": "17",
+    "right_index": "55374",
+    "ordered_similarity": "0.50011563",
+    "pair_type": "same_language",
+    "split_relation": "train_validation"
+  },
+  {
+    "left_index": "18",
+    "right_index": "51167",
+    "ordered_similarity": "0.86025035",
+    "pair_type": "same_language",
+    "split_relation": "train_validation"
+  },
+  {
+    "left_index": "18",
+    "right_index": "111895",
+    "ordered_similarity": "0.7160879",
+    "pair_type": "cross_language",
+    "split_relation": "train_validation"
+  }
+]
+
+FILE: experiments/leakage_mitigation_v1/evaluation_group_manifest.csv
+Columns:
+[
+  "global_index",
+  "conversation_id",
+  "language",
+  "original_split",
+  "original_index",
+  "shard_index",
+  "local_index",
+  "group_id"
+]
+First three rows:
+[
+  {
+    "global_index": "50969",
+    "conversation_id": "ar_valid_0",
+    "language": "ar",
+    "original_split": "valid",
+    "original_index": "0",
+    "shard_index": "99",
+    "local_index": "281",
+    "group_id": "50969"
+  },
+  {
+    "global_index": "50970",
+    "conversation_id": "ar_valid_1",
+    "language": "ar",
+    "original_split": "valid",
+    "original_index": "1",
+    "shard_index": "99",
+    "local_index": "282",
+    "group_id": "50970"
+  },
+  {
+    "global_index": "50971",
+    "conversation_id": "ar_valid_10",
+    "language": "ar",
+    "original_split": "valid",
+    "original_index": "10",
+    "shard_index": "99",
+    "local_index": "283",
+    "group_id": "50971"
+  }
+]
+
+FILE: experiments/final_splitting_v1/final_split_manifest.csv
+Columns:
+[
+  "global_index",
+  "conversation_id",
+  "language",
+  "original_split",
+  "original_index",
+  "shard_index",
+  "local_index",
+  "final_split",
+  "group_id"
+]
+First three rows:
+[
+  {
+    "global_index": "0",
+    "conversation_id": "ar_train_0",
+    "language": "ar",
+    "original_split": "train",
+    "original_index": "0",
+    "shard_index": "0",
+    "local_index": "0",
+    "final_split": "train",
+    "group_id": ""
+  },
+  {
+    "global_index": "1",
+    "conversation_id": "ar_train_1",
+    "language": "ar",
+    "original_split": "train",
+    "original_index": "1",
+    "shard_index": "0",
+    "local_index": "1",
+    "final_split": "train",
+    "group_id": ""
+  },
+  {
+    "global_index": "2",
+    "conversation_id": "ar_train_10",
+    "language": "ar",
+    "original_split": "train",
+    "original_index": "10",
+    "shard_index": "0",
+    "local_index": "2",
+    "final_split": "train",
+    "group_id": ""
+  }
+]
+
+===========================================================================
+RAW DATASET IDENTITY AUDIT COMPLETE
+Original project assets were not modified.
+===========================================================================

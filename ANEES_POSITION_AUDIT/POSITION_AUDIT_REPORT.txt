@@ -1,0 +1,72 @@
+======================================================================
+ANEES V1.0 - INDEPENDENT POSITION-BASED AUDIT
+======================================================================
+Date: 2026-12-08 15:15:17.240305
+Search window: +/- 20
+Actual active conversations: 95,684
+English evaluation conversations: 9,264
+Arabic evaluation conversations: 9,165
+Position-based cross-split pairs: 178,360
+Same-split pairs skipped: 196,113
+Previously scored pairs: 1,577
+Previously unscored pairs: 176,783
+Loaded conversation embeddings: 18,429
+Embedding identity checks: PASS
+Score verification cases: 30
+Maximum score difference: 0.00000749
+Scoring reproduction check: PASS
+Scored: 10,000/176,783
+Scored: 20,000/176,783
+Scored: 30,000/176,783
+Scored: 40,000/176,783
+Scored: 50,000/176,783
+Scored: 60,000/176,783
+Scored: 70,000/176,783
+Scored: 80,000/176,783
+Scored: 90,000/176,783
+Scored: 100,000/176,783
+Scored: 110,000/176,783
+Scored: 120,000/176,783
+Scored: 130,000/176,783
+Scored: 140,000/176,783
+Scored: 150,000/176,783
+Scored: 160,000/176,783
+Scored: 170,000/176,783
+
+SCORE DISTRIBUTION
+0.40-0.45: 110
+0.45-0.50: 9
+<0.40: 176,664
+
+FINAL SUMMARY
+Total positional candidates: 178,360
+Previously scored: 1,577
+Newly scored: 176,783
+New risks >= 0.50: 0
+
+Top 20 new candidate pairs:
+{"en_id": "en_valid_3813", "ar_id": "ar_valid_3793", "en_split": "test", "ar_split": "validation", "en_index": 3813, "ar_index": 3793, "index_offset": -20, "ordered_similarity": 0.49352437257766724, "previously_scored": false}
+{"en_id": "en_valid_2800", "ar_id": "ar_valid_2795", "en_split": "validation", "ar_split": "test", "en_index": 2800, "ar_index": 2795, "index_offset": -5, "ordered_similarity": 0.48993533849716187, "previously_scored": false}
+{"en_id": "en_valid_2040", "ar_id": "ar_valid_2048", "en_split": "validation", "ar_split": "test", "en_index": 2040, "ar_index": 2048, "index_offset": 8, "ordered_similarity": 0.47529125213623047, "previously_scored": false}
+{"en_id": "en_valid_3050", "ar_id": "ar_valid_3040", "en_split": "test", "ar_split": "validation", "en_index": 3050, "ar_index": 3040, "index_offset": -10, "ordered_similarity": 0.47207534313201904, "previously_scored": false}
+{"en_id": "en_valid_2728", "ar_id": "ar_valid_2734", "en_split": "test", "ar_split": "validation", "en_index": 2728, "ar_index": 2734, "index_offset": 6, "ordered_similarity": 0.46828192472457886, "previously_scored": false}
+{"en_id": "en_valid_5029", "ar_id": "ar_valid_5048", "en_split": "test", "ar_split": "validation", "en_index": 5029, "ar_index": 5048, "index_offset": 19, "ordered_similarity": 0.463100790977478, "previously_scored": false}
+{"en_id": "en_valid_4521", "ar_id": "ar_valid_4512", "en_split": "test", "ar_split": "validation", "en_index": 4521, "ar_index": 4512, "index_offset": -9, "ordered_similarity": 0.4606620967388153, "previously_scored": false}
+{"en_id": "en_valid_2808", "ar_id": "ar_valid_2799", "en_split": "validation", "ar_split": "test", "en_index": 2808, "ar_index": 2799, "index_offset": -9, "ordered_similarity": 0.45695194602012634, "previously_scored": false}
+{"en_id": "en_valid_4178", "ar_id": "ar_valid_4174", "en_split": "test", "ar_split": "validation", "en_index": 4178, "ar_index": 4174, "index_offset": -4, "ordered_similarity": 0.4534386992454529, "previously_scored": false}
+{"en_id": "en_valid_35", "ar_id": "ar_valid_51", "en_split": "validation", "ar_split": "test", "en_index": 35, "ar_index": 51, "index_offset": 16, "ordered_similarity": 0.44889360666275024, "previously_scored": false}
+{"en_id": "en_valid_4643", "ar_id": "ar_valid_4662", "en_split": "test", "ar_split": "validation", "en_index": 4643, "ar_index": 4662, "index_offset": 19, "ordered_similarity": 0.448811799287796, "previously_scored": false}
+{"en_id": "en_valid_2548", "ar_id": "ar_valid_2551", "en_split": "test", "ar_split": "validation", "en_index": 2548, "ar_index": 2551, "index_offset": 3, "ordered_similarity": 0.4478013217449188, "previously_scored": false}
+{"en_id": "en_valid_2060", "ar_id": "ar_valid_2041", "en_split": "test", "ar_split": "validation", "en_index": 2060, "ar_index": 2041, "index_offset": -19, "ordered_similarity": 0.44713523983955383, "previously_scored": false}
+{"en_id": "en_valid_5276", "ar_id": "ar_valid_5287", "en_split": "validation", "ar_split": "test", "en_index": 5276, "ar_index": 5287, "index_offset": 11, "ordered_similarity": 0.44657397270202637, "previously_scored": false}
+{"en_id": "en_valid_4466", "ar_id": "ar_valid_4483", "en_split": "test", "ar_split": "validation", "en_index": 4466, "ar_index": 4483, "index_offset": 17, "ordered_similarity": 0.4465315341949463, "previously_scored": false}
+{"en_id": "en_valid_3559", "ar_id": "ar_valid_3543", "en_split": "test", "ar_split": "validation", "en_index": 3559, "ar_index": 3543, "index_offset": -16, "ordered_similarity": 0.4465177357196808, "previously_scored": false}
+{"en_id": "en_valid_4618", "ar_id": "ar_valid_4634", "en_split": "validation", "ar_split": "test", "en_index": 4618, "ar_index": 4634, "index_offset": 16, "ordered_similarity": 0.4421963691711426, "previously_scored": false}
+{"en_id": "en_valid_3879", "ar_id": "ar_valid_3890", "en_split": "validation", "ar_split": "test", "en_index": 3879, "ar_index": 3890, "index_offset": 11, "ordered_similarity": 0.44200295209884644, "previously_scored": false}
+{"en_id": "en_valid_3197", "ar_id": "ar_valid_3193", "en_split": "validation", "ar_split": "test", "en_index": 3197, "ar_index": 3193, "index_offset": -4, "ordered_similarity": 0.438823938369751, "previously_scored": false}
+{"en_id": "en_valid_656", "ar_id": "ar_valid_661", "en_split": "test", "ar_split": "validation", "en_index": 656, "ar_index": 661, "index_offset": 5, "ordered_similarity": 0.43811964988708496, "previously_scored": false}
+
+Scope: original valid, cross-language, +/-20 indices.
+High similarity does not establish confirmed leakage.
+No original project assets modified.
+POSITION-BASED AUDIT COMPLETE

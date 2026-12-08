@@ -1,0 +1,75 @@
+======================================================================
+ANEES V1.0 - ACTUAL DATASET SPLIT VERIFICATION
+======================================================================
+
+Manifest conversations: 109,622
+
+Checking: train.jsonl
+Samples: 548,748
+
+Checking: validation.jsonl
+Samples: 67,710
+
+Checking: test.jsonl
+Samples: 75,427
+
+DATASET DISTRIBUTION
+
+Split: train
+Samples: 548,748
+English: 277,327
+Arabic: 271,421
+Unique conversations: 77,255
+
+Split: validation
+Samples: 67,710
+English: 34,143
+Arabic: 33,567
+Unique conversations: 9,215
+
+Split: test
+Samples: 75,427
+English: 37,993
+Arabic: 37,434
+Unique conversations: 9,214
+
+Total samples: 691,885
+Unique conversations: 95,684
+Manifest conversations without samples: 13,938
+
+CONVERSATION-LEVEL OVERLAP
+Overlapping conversation IDs: 0
+
+GROUP-LEVEL OVERLAP
+Overlapping groups: 0
+
+TARGET TRANSLATION PAIR
+
+Conversation: en_valid_7338
+Manifest: {'global_index': '118717', 'conversation_id': 'en_valid_7338', 'language': 'en', 'original_split': 'valid', 'original_index': '7338', 'shard_index': '231', 'local_index': '445', 'final_split': 'validation', 'group_id': '57950.0'}
+Actual splits: ['validation']
+train samples: 0
+validation samples: 14
+test samples: 0
+
+Conversation: ar_valid_7339
+Manifest: {'global_index': '57950', 'conversation_id': 'ar_valid_7339', 'language': 'ar', 'original_split': 'valid', 'original_index': '7339', 'shard_index': '113', 'local_index': '94', 'final_split': 'validation', 'group_id': '57950.0'}
+Actual splits: ['validation']
+train samples: 0
+validation samples: 14
+test samples: 0
+
+EXISTING SCORED PAIR VERIFICATION
+Scored pairs with actual samples: 755,877
+Cross-split risks >= 0.50: 0
+
+VERIFICATION SUMMARY
+Data consistency issues: 0
+Issue categories: {}
+Conversation overlap: 0
+Group overlap: 0
+Known scored cross-split risks: 0
+
+Actual Dataset Split Verification: PASS
+This audit does not prove absence of undetected leakage.
+No original project assets modified.

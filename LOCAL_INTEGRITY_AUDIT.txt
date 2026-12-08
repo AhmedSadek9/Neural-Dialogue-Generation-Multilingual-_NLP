@@ -1,0 +1,62 @@
+======================================================================
+1. FROZEN ASSETS VERIFICATION
+======================================================================
+PASS | data/processed/anees_v1/train.jsonl
+SHA256: 1c4962dd44f288fea9c0fad81ed81eb9f732e7b69a3b21d469ac1613b269ade7
+PASS | data/processed/anees_v1/validation.jsonl
+SHA256: 20fb3a3803f7ffde51c6666ca7d88cc2a2c1ace2795328cb1c97490b5b0601fb
+PASS | data/processed/anees_v1/test.jsonl
+SHA256: 2f109e8b29174c138241497c4ed0f0fc87df2ff4e1d86ff29dc32f2cd34562f2
+PASS | experiments/shared_test_evaluation/test_generation_benchmark.jsonl
+SHA256: 7b9caed82de0982372a9163c9e7c79c7105af220cfab8e7f3e9f8f562fa2317e
+PASS | experiments/seq2seq/final_model_v1/model_weights.pt
+SHA256: e7c6c433fe0142f47475807510192f7100ede65dd357290a8b5b36d3e98ec3d7
+PASS | models/Seq2Seq_LSTM_v1.0/model_weights.pt
+SHA256: e7c6c433fe0142f47475807510192f7100ede65dd357290a8b5b36d3e98ec3d7
+
+2. STANDALONE PACKAGE INTEGRITY
+
+Package: models\Seq2Seq_LSTM_v1.0
+PASS | final_selection.json
+PASS | inference.py
+PASS | model_weights.pt
+PASS | requirements.txt
+PASS | tokenizer.json
+
+Package: experiments\seq2seq\final_model_v1\standalone
+PASS | final_selection.json
+PASS | inference.py
+PASS | model_weights.pt
+PASS | requirements.txt
+PASS | tokenizer.json
+
+3. PACKAGE COPY COMPARISON
+IDENTICAL | inference.py
+IDENTICAL | model_weights.pt
+IDENTICAL | tokenizer.json
+IDENTICAL | final_selection.json
+IDENTICAL | requirements.txt
+IDENTICAL | export_manifest.json
+
+4. METADATA COPIES
+data\processed\anees_v1\dataset_metadata.json
+SHA256: 1dbd4b78210cd17b36b9a73bb7b13e3115a9e310a86768e46864d5b5fdb9bbab
+Version: 1.0
+License: permission_obtained
+Total samples: 691885
+data\processed\anees_v1\dataset_metadata_original.json
+SHA256: 0ce02ba83883430bf354b3fd7dff835c27ee1989c20f8c0f716d0609a8591e23
+Version: 1.0
+License: pending_confirmation
+Total samples: 691885
+experiments\seq2seq\metadata_backup\dataset_metadata_original.json
+SHA256: 33cf81235046b60329eb42707b23d6ad4f738207ea451a0abe5a8bec51afe6df
+Version: 1.0
+License: permission_obtained
+Total samples: 691885
+
+5. ZIP ARCHIVE INTEGRITY
+PASS | experiments\seq2seq\final_model_v1\Seq2Seq_LSTM_v1.0.zip
+PASS | old\models\seq2seq\Seq2Seq_LSTM_v1.0.zip
+
+AUDIT COMPLETE

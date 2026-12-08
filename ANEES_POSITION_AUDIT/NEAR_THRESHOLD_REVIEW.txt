@@ -1,0 +1,257 @@
+===========================================================================
+ANEES V1.0 - NEAR-THRESHOLD TRANSLATION REVIEW
+===========================================================================
+Date: 2026-12-08 15:23:40.890970
+Candidate pairs: 9
+
+===========================================================================
+REVIEW ID: POS_001
+English ID: en_valid_3813
+Arabic ID: ar_valid_3793
+English Split: test
+Arabic Split: validation
+Similarity: 0.49352437257766724
+Index Offset: -20
+English Turns: 4
+Arabic Turns: 4
+
+ENGLISH CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: It's been awhile since I lost my last job. After two years of working my family and I are finally moving into a home of our own.
+Turn 2: Great to hear that. I hope you enjoy your new life.
+Turn 3: After such a long time we certainly will. I can't wait to start making the house into our home.
+Turn 4: I am sure you will create a beautiful house.
+
+ARABIC CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: لدي خطط تجديد كبيرة لمنزلي لقد وضعت خطة للمال وحافظت عليها حتى الآن
+Turn 2: حسناً على الأقل لديك خطة هل تخطط لبدء التجديد قريباً؟
+Turn 3: نعم، آمل أن يسير كل شيء كما هو مخطط له حتى الآن جيد جداً
+Turn 4: رائع، أنا متأكد أن الأمر سيصبح رائعاً
+
+REVIEW LABEL: PENDING
+REVIEW REASON: PENDING
+
+===========================================================================
+REVIEW ID: POS_002
+English ID: en_valid_2800
+Arabic ID: ar_valid_2795
+English Split: validation
+Arabic Split: test
+Similarity: 0.48993533849716187
+Index Offset: -5
+English Turns: 4
+Arabic Turns: 4
+
+ENGLISH CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: Last week at work, I went to sit down at my desk chair and completely missed it and fell straight into the floor.
+Turn 2: Oh my... I hope you didn't hurt yourself.
+Turn 3: Just my pride. My boss and a couple coworkers got a good view of me just flopping into the floor as documents and paperwork went flying.
+Turn 4: Since you didn't hurt yourself I think I will have to laugh. It sounds like it was funny.
+
+ARABIC CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: كعبي العالي انكسر في الاسمنت في صباح ذلك اليوم واضطررت لارتدائهم طوال اليوم في العمل
+Turn 2: يا له من يوم عمل صحيح يا إلهي، أحضر إضافات في المرة القادمة؟
+Turn 3: أجل، من الآن وصاعداً سأحصل على زوج إضافي في مكتبي الجميع كان يضايقني طوال اليوم، لقد كان مزعجاً جداً
+Turn 4: أراهن أنهم كانوا يرقصون على الأقل يمكنك أن تضحك على ذلك الآن
+
+REVIEW LABEL: PENDING
+REVIEW REASON: PENDING
+
+===========================================================================
+REVIEW ID: POS_003
+English ID: en_valid_2040
+Arabic ID: ar_valid_2048
+English Split: validation
+Arabic Split: test
+Similarity: 0.47529125213623047
+Index Offset: 8
+English Turns: 4
+Arabic Turns: 4
+
+ENGLISH CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: Last week as we were finishing up on a job site, The client was over joyed at the way we had done the installation. I couldn't help but keep smiling since it was my design.
+Turn 2: That has got to be one of the best feelings. I love being complimented.
+Turn 3: Yes, It is great to see something you designed be put into a working model.
+Turn 4: You should be proud of yourself. Keep pushing it and work and it will all pay off.
+
+ARABIC CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: واليوم عملت زوجتي بجد كبير من اجل مستقبلنا وحققت تقدما مذهلا .
+Turn 2: هذا رائع من الجيد سماع أنكم يا رفاق تقومون بتقدم جيد
+Turn 3: شكراً لك، خلال بضعة أشهر كل شيء سينجح بشكل مثالي
+Turn 4: وهذا هو العمل الشاق الجيد، والعزيمة ستؤتي ثمارها دائما.
+
+REVIEW LABEL: PENDING
+REVIEW REASON: PENDING
+
+===========================================================================
+REVIEW ID: POS_004
+English ID: en_valid_3050
+Arabic ID: ar_valid_3040
+English Split: test
+Arabic Split: validation
+Similarity: 0.47207534313201904
+Index Offset: -10
+English Turns: 4
+Arabic Turns: 4
+
+ENGLISH CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: My son was just born, My first boy after 11 girls!
+Turn 2: Thats amazing, Congratulations. 12 Kids your amazing.
+Turn 3: It's easier if you had 12 different babymamas, That's my trick anyway. This last labour was 6 hours long!
+Turn 4: Haha, Your a player.
+
+ARABIC CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: أنا سعيدة جدا لابني، ذهبت إلى تخرجه من هارفارد الأسبوع الماضي.
+Turn 2: واوو، هذا عظيم، مبروك!
+Turn 3: يبدو أنه سيكون هناك طبيب آخر في العائلة
+Turn 4: من الجيّد معرفة ذلك، واصلي ذلك.
+
+REVIEW LABEL: PENDING
+REVIEW REASON: PENDING
+
+===========================================================================
+REVIEW ID: POS_005
+English ID: en_valid_2728
+Arabic ID: ar_valid_2734
+English Split: test
+Arabic Split: validation
+Similarity: 0.46828192472457886
+Index Offset: 6
+English Turns: 4
+Arabic Turns: 4
+
+ENGLISH CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: What kind ofsaturday is this, I mean sure it's a relaxing one but damn i really blew it on the budget plan.
+Turn 2: How did you you go over your budget?
+Turn 3: I spend it like maniac i am so disappointed in myself...
+Turn 4: I hope you can have better self-control in the future.
+
+ARABIC CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: أنا حقاً عديم القيمة تماماً لم أستطع حتى تقديم عملي في الوقت المحدد
+Turn 2: ما الذي يجري مع عملك؟
+Turn 3: كان لدي مهمة لأقدمها لكنني لم أقدمها في الوقت المناسب أنا محبطة جداً في نفسي
+Turn 4: يمكنك أن تفعل أفضل في المرة القادمة عندما أؤمن بك!
+
+REVIEW LABEL: PENDING
+REVIEW REASON: PENDING
+
+===========================================================================
+REVIEW ID: POS_006
+English ID: en_valid_5029
+Arabic ID: ar_valid_5048
+English Split: test
+Arabic Split: validation
+Similarity: 0.463100790977478
+Index Offset: 19
+English Turns: 4
+Arabic Turns: 4
+
+ENGLISH CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: I've been out of a job for a while but someone I know has offered me an opportunity to do some work in my field.
+Turn 2: Wow! What field are you going to be working in?
+Turn 3: Statistics. I am going to help a real estate company build models to predict house values.
+Turn 4: Dang! I hope you make lots of money!
+
+ARABIC CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: لقد حظيت بمقابلة عمل سارت بشكل جيد أنا أتوقع مكالمة قريباً جداً
+Turn 2: هذا رائع، أي نوع من العمل هو؟
+Turn 3: انها وظيفة محللة احصائية
+Turn 4: أنا سعيد أن مقابلتك سارت على ما يرام وأتمنى حقاً أن تتلقى تلك المكالمة قريباً
+
+REVIEW LABEL: PENDING
+REVIEW REASON: PENDING
+
+===========================================================================
+REVIEW ID: POS_007
+English ID: en_valid_4521
+Arabic ID: ar_valid_4512
+English Split: test
+Arabic Split: validation
+Similarity: 0.4606620967388153
+Index Offset: -9
+English Turns: 4
+Arabic Turns: 4
+
+ENGLISH CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: My daughter went on vacation with her friends and the house feels so lonely.
+Turn 2: Where did they go?
+Turn 3: They went to the beach for 1 week.
+Turn 4: That sounds like so much fun!
+
+ARABIC CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: زوجتي كانت خارج البلاد منذ شهرين وهو أمر صعب جداً عندما يمر أحدنا بيوم سيء ولا يمكننا مساعدة الآخر
+Turn 2: متى ستعود؟
+Turn 3: ستعود بعد أسبوع، لذا سينتهي الأمر تقريباً.
+Turn 4: هذا جيد جداً
+
+REVIEW LABEL: PENDING
+REVIEW REASON: PENDING
+
+===========================================================================
+REVIEW ID: POS_008
+English ID: en_valid_2808
+Arabic ID: ar_valid_2799
+English Split: validation
+Arabic Split: test
+Similarity: 0.45695194602012634
+Index Offset: -9
+English Turns: 4
+Arabic Turns: 4
+
+ENGLISH CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: I am feeling pretty good after my interview for a promotion at work last week. My boss told me I nailed the interview.
+Turn 2: That is a fantastic feeling. I hope you get it.
+Turn 3: Well I have almost twice the experience as the other two candidates, So I have a really good feeling about it.
+Turn 4: Keep riding that confidence. It will get you places. It sounds like you deserve it.
+
+ARABIC CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: وأخيرا، في الشهر الماضي، وبعد سنوات من العمل من أجل تحقيق ذلك، ترقيت أخيرا إلى الإدارة العليا في عملي.
+Turn 2: هذا رائع، هل تأتي بزياده جميله؟
+Turn 3: أجل، ومنافع أفضل بكثير، يبدو أنّي وصلت أخيراً لنهاية طريق طويل جدّاً.
+Turn 4: هل تشعر نوعاً ما أنه لا يوجد مكان آخر تذهب إليه؟
+
+REVIEW LABEL: PENDING
+REVIEW REASON: PENDING
+
+===========================================================================
+REVIEW ID: POS_009
+English ID: en_valid_4178
+Arabic ID: ar_valid_4174
+English Split: test
+Arabic Split: validation
+Similarity: 0.4534386992454529
+Index Offset: -4
+English Turns: 4
+Arabic Turns: 4
+
+ENGLISH CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: I feel like a terrible sibling right now.
+Turn 2: What did you do to feel that way?
+Turn 3: My sister, Who lives out of state and i don't see often, Was recently in town visiting our dad. I didn't visit with them.
+Turn 4: I'm sorry to hear that, You could make it up to them by going to visit?
+
+ARABIC CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: أخي كان سيبلغ الـ34 من عمره اليوم، مات قبل عامين ولا يزال يؤلم كثيراً
+Turn 2: يؤسفني سماع ذلك، هذا محزن جداً هل كنتما مقربين؟
+Turn 3: أجل، لقد انتقل إلى بلد مختلف لكننا تحدثنا كثيراً
+Turn 4: ذلك a مشكلة، أَنا متأكّدُ هو يَعتني بك فوق!
+
+REVIEW LABEL: PENDING
+REVIEW REASON: PENDING

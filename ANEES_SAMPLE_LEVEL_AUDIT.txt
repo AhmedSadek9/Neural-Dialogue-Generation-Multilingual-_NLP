@@ -1,0 +1,121 @@
+======================================================================
+ANEES V1.0 - TARGETED SAMPLE-LEVEL AUDIT
+======================================================================
+
+======================================================================
+Review ID: ORG_012
+Conversation ID: en_train_19166
+Actual samples: 3
+======================================================================
+
+Sample ID: en_train_19166_turn_1
+Split: train
+Target turn: 1
+Context: []
+Input: I am super excited for the new super smash bros game, Do you like the series?
+Response: I do, I used to play growing up.
+
+Sample ID: en_train_19166_turn_2
+Split: train
+Target turn: 2
+Context: ["I am super excited for the new super smash bros game, Do you like the series?"]
+Input: I do, I used to play growing up.
+Response: It is worth a look for the new one, It looks awesome to me.
+
+Sample ID: en_train_19166_turn_3
+Split: train
+Target turn: 3
+Context: ["I am super excited for the new super smash bros game, Do you like the series?", "I do, I used to play growing up."]
+Input: It is worth a look for the new one, It looks awesome to me.
+Response: I will have to try it out!
+
+======================================================================
+Review ID: ORG_012
+Conversation ID: en_valid_8334
+Actual samples: 3
+======================================================================
+
+Sample ID: en_valid_8334_turn_1
+Split: test
+Target turn: 1
+Context: []
+Input: I am so hype for the new super smash bros, are you a fan of the series?
+Response: Yes! My husband and I bought the old school Nintendo and played a couple of months back.
+
+Sample ID: en_valid_8334_turn_2
+Split: test
+Target turn: 2
+Context: ["I am so hype for the new super smash bros, are you a fan of the series?"]
+Input: Yes! My husband and I bought the old school Nintendo and played a couple of months back.
+Response: What other games do you like?
+
+Sample ID: en_valid_8334_turn_3
+Split: test
+Target turn: 3
+Context: ["I am so hype for the new super smash bros, are you a fan of the series?", "Yes! My husband and I bought the old school Nintendo and played a couple of months back."]
+Input: What other games do you like?
+Response: I love the new mario kart! It is so much fun.
+
+======================================================================
+Review ID: ORG_059
+Conversation ID: en_train_22770
+Actual samples: 4
+======================================================================
+
+Sample ID: en_train_22770_turn_1
+Split: train
+Target turn: 1
+Context: []
+Input: I was visiting a high school for my job recently and I slipped and fell in the hallway with many students watching.
+Response: Oh I'm sorry. I hope you weren't hurt!
+
+Sample ID: en_train_22770_turn_2
+Split: train
+Target turn: 2
+Context: ["I was visiting a high school for my job recently and I slipped and fell in the hallway with many students watching."]
+Input: Oh I'm sorry. I hope you weren't hurt!
+Response: Just my pride! It was so embarrassing! There were definitely some giggles.
+
+Sample ID: en_train_22770_turn_3
+Split: train
+Target turn: 3
+Context: ["I was visiting a high school for my job recently and I slipped and fell in the hallway with many students watching.", "Oh I'm sorry. I hope you weren't hurt!"]
+Input: Just my pride! It was so embarrassing! There were definitely some giggles.
+Response: That's okay. It happens to everyone!
+
+Sample ID: en_train_22770_turn_4
+Split: train
+Target turn: 4
+Context: ["Oh I'm sorry. I hope you weren't hurt!", "Just my pride! It was so embarrassing! There were definitely some giggles."]
+Input: That's okay. It happens to everyone!
+Response: I had to go home and have a glass of wine to shake the humiliation!
+
+======================================================================
+Review ID: ORG_059
+Conversation ID: en_valid_5009
+Actual samples: 3
+======================================================================
+
+Sample ID: en_valid_5009_turn_1
+Split: validation
+Target turn: 1
+Context: []
+Input: I slipped and feel at work the other day. Several people saw it. I wanted to just crawl in a hole and hide afterwards.
+Response: Oh dear that's embarrassing! I hope you didn't hurt yourself.
+
+Sample ID: en_valid_5009_turn_2
+Split: validation
+Target turn: 2
+Context: ["I slipped and feel at work the other day. Several people saw it. I wanted to just crawl in a hole and hide afterwards."]
+Input: Oh dear that's embarrassing! I hope you didn't hurt yourself.
+Response: Just my pride.
+
+Sample ID: en_valid_5009_turn_3
+Split: validation
+Target turn: 3
+Context: ["I slipped and feel at work the other day. Several people saw it. I wanted to just crawl in a hole and hide afterwards.", "Oh dear that's embarrassing! I hope you didn't hurt yourself."]
+Input: Just my pride.
+Response: Oh ha! I guess that's painful!
+
+Original assets modified: NO
+AUDIT COMPLETE

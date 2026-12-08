@@ -1,0 +1,1426 @@
+ANEES V1.0 - ORIGINAL NEAR-THRESHOLD REVIEW
+Total eligible pairs: 10261
+Selected review pairs: 60
+Selection: top 5 + random 5 per stratum
+
+===========================================================================
+Review ID: ORG_001
+Left: ar_valid_4876 (test)
+Right: en_train_20617 (train)
+Type: cross_language
+Similarity: 0.49997510
+Selection: highest_score
+
+LEFT CONVERSATION
+Turn 1: أتذكر أنني لا أتحمل أي مسؤوليات عندما كنت طفلاً
+Turn 2: أنا أيضاً أفتقد تلك الأيام حقاً
+Turn 3: نعم، تلك كَانتْ تلك كَانتْ الأيامَ.
+Turn 4: لو كانت فقط آلات الزمن حقيقية
+
+RIGHT CONVERSATION
+Turn 1: I have mostly good memories of high school. I wonder if time erases the bad ones.
+Turn 2: I had a blast in high school. I wish I could go back.
+Turn 3: I'm kind of would like to do it again as well, Knowing what I know now.
+Turn 4: Too bad we couldn't use a time machine.
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_002
+Left: ar_train_19647 (train)
+Right: en_valid_4312 (test)
+Type: cross_language
+Similarity: 0.49980396
+Selection: highest_score
+
+LEFT CONVERSATION
+Turn 1: أبي أحضر لي سيارة "بورش" جديدة بها كل أنواع الميزات التي لم أستطع تخيلها
+Turn 2: هذا أب عظيم!
+Turn 3: أنا موافق، لقد كنت حقاً منبهراً أنه حصل عليها لي وليس لأخي!
+Turn 4: أنتِ المفضلة.
+
+RIGHT CONVERSATION
+Turn 1: My brother got a nice new toyota 4runner for his first car! I'm lowkey kind of mad at him for it.
+Turn 2: I would be too! That's a really nice car for his first car!
+Turn 3: No kidding! I hope he understands the value of it!
+Turn 4: I do too. Maybe he will left you drive it!
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_003
+Left: ar_valid_789 (test)
+Right: en_train_1512 (train)
+Type: cross_language
+Similarity: 0.49973562
+Selection: highest_score
+
+LEFT CONVERSATION
+Turn 1: كيف حالك؟
+Turn 2: كيف حالك؟
+Turn 3: اسمي وانغ ليانغ، أنا من بكين من أين أتيت؟
+Turn 4: جئت من مدينة تانغشان في مقاطعة هيبس.
+Turn 5: لا أصدق أذني، ولدت أيضاً في "تانجان"، لكن نشأت في "بكين"
+Turn 6: حقاً، سررت بلقائك منذ متى وأنت مع هذه الشركة؟
+Turn 7: فقط أكثر من 4 سنوات الآن. بما أن هذا أول يوم لك هنا، أنا متأكد أنك لا تعرف الكثير بعد. دعوني أريكم المكان، حتى تتمكنوا من تقديم أنفسكم للجميع.
+Turn 8: أوه، شكراً جزيلاً جزيلاً لكم!
+
+RIGHT CONVERSATION
+Turn 1: Good afternoon!
+Turn 2: Hi, How are you doing?
+Turn 3: Fine, Thanks. I am Wang Lin.
+Turn 4: Glad to meet you, Wang Lin. I am Mary.
+Turn 5: Is this your first time in Beijing?
+Turn 6: Yes. My company has an office here, And I have just been transferred.
+Turn 7: Here is my phone number. If you need anyone to show you around, Call me.
+Turn 8: Great. I would like that.
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_004
+Left: ar_valid_2039 (test)
+Right: en_train_26278 (train)
+Type: cross_language
+Similarity: 0.49966234
+Selection: highest_score
+
+LEFT CONVERSATION
+Turn 1: اختي الكبرى سرقت نقوداً مني
+Turn 2: هل تعلم أنها كانت هي بالتأكيد؟ هذا أمر فظيع أنك لا تستطيع الوثوق بأختك الخاصة.
+Turn 3: أجل، لا أحد آخر في المنزل قد يفعل شيئاً كهذا، أسوأ شيء هو أن والديّ لم يفعلا شيئاً حيال ذلك.
+Turn 4: هذا فظيع، من المزري أنّ عليكِ إبقاء عينكِ على أغراضكِ أمام العائلة، سأكون غاضبة جدّاً.
+
+RIGHT CONVERSATION
+Turn 1: I am so mad at my sister because she always talks bad things about me behind my back...
+Turn 2: That is terrible, Family should never betray each othey.
+Turn 3: But sadly, I have the worst family...
+Turn 4: Hey, Family is still family. Unfortunately we don't get to pick and choose. I know it can be hard.
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_005
+Left: ar_valid_4561 (test)
+Right: en_train_14402 (train)
+Type: cross_language
+Similarity: 0.49947100
+Selection: highest_score
+
+LEFT CONVERSATION
+Turn 1: صديقي إقترض الكثير من المال مني أنا حقاً أعتقد أنه سيسدد لي
+Turn 2: هذا جيد، الأصدقاء يمكن أن يكونوا أُناسًا سيئين للإقراض أيضاً.
+Turn 3: أجل، لكنّه كان في مأزق حقيقيّ، وكنتُ قادراً على فعل ذلك، أعلم أنّه ممتنّ للقرض، لذا أعتقد أنّي سأكون على ما يرام هناك.
+Turn 4: أراهن أنه يدفع لك بالكامل
+Turn 5: يجب أن يحصل على مجموعة من المدخرات معاً حتى لا يجد نفسه في تلك الحالة مجدداً
+
+RIGHT CONVERSATION
+Turn 1: I owe my friend a pretty big amount of money. I was supposed to pay this week but they said they will give me another month. Did not expect that at all.
+Turn 2: I bet you're relieved! Good friends are like that though, Especially if they know you're struggling.
+Turn 3: I know, I am so surprised they gave me another month. I am thankful for his understanding.
+Turn 4: Maybe when you pay him back, You can get him a little something extra to show your appreciation.
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_006
+Left: ar_train_11256 (train)
+Right: en_valid_4008 (test)
+Type: cross_language
+Similarity: 0.45516145
+Selection: random_sample
+
+LEFT CONVERSATION
+Turn 1: لقد كنت أرعى الحديقة، و طارت صخرة و كسرت نافذة جارتي.
+Turn 2: هل كانا مرتاحين بشأن ذلك أم أنه سبب مشكلة؟
+Turn 3: لم يعرفوا حتى ما حدث لكنني جعلت نفسي أعلمهم على الرغم من أنني كنت خائفة جداً من النفقات
+Turn 4: حسناً، أنا سعيد أنهم لم يفزعوا منك، بعض الناس ليسوا متفهمين، أراهن أنه كان سعراً غالياً.
+
+RIGHT CONVERSATION
+Turn 1: I was going to a wedding outside of my city, And had arranged to have my dogs watched while I was gone, But the person backed out really soon before I had to leave.
+Turn 2: Oh no! That's awful! I watch animals for a few different people and I would never do that. That's very unprofessional. Did they have an emergency?
+Turn 3: Something like that, They were vague. It was through a company so I couldn't really get much out of them. Luckily a friend stepped up and watched them for me.
+Turn 4: That's ridiculous. I was going to see who might have helped you. I'm so glad your friend helped. Hope you had a great time!
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_007
+Left: ar_train_30078 (train)
+Right: en_valid_2965 (test)
+Type: cross_language
+Similarity: 0.48583722
+Selection: random_sample
+
+LEFT CONVERSATION
+Turn 1: قبل بضع سنوات تم تسريحي من عملي لأنهم كانوا يخسرون الكثير من المال، لقد حطمني، لقد أحببت هذا العمل حقاً
+Turn 2: لا، أنا آسفة جداً ماذا فعلت؟
+Turn 3: لأكون صادقاً، وقعت في اكتئاب عميق جداً لم يرد أحد أن يوظفني، لقد كان صعباً
+Turn 4: لابد أن هذا كان وقتاً عصيباً هل وجدت عملاً في نهاية المطاف؟
+Turn 5: أجل، وغريب بما يكفي أنّ الشركة استأجرتني بعد بضع سنوات عندما كانوا يحسنون صرف المال
+
+RIGHT CONVERSATION
+Turn 1: I went to a court hearing for unemployment with my former employer, And I felt great about it since I was so prepared with all of the documents and everything I needed to show the court I was in the right for quitting.
+Turn 2: Did it go your way?
+Turn 3: Yes, I actually ended up winning it and they gave me 6 months of unemployment pay.
+Turn 4: That is great - have you found another job yet?
+Turn 5: Yes I am currently working as a processing assistant at a warehouse. I love it. Much better than my last job.
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_008
+Left: ar_train_24073 (train)
+Right: en_valid_4021 (test)
+Type: cross_language
+Similarity: 0.49597168
+Selection: random_sample
+
+LEFT CONVERSATION
+Turn 1: عندما أرى سيارات عالية أنا فقط أحسدهم
+Turn 2: نعم، أتمنى لو كان لدي سيارة لطيفة أيضاً
+Turn 3: كيف تمكن الناس من شراء واحدة لطيفة جداً و أنا فقط غيورة منهم
+Turn 4: سيكون من اللطيف الحصول على مال كهذا
+
+RIGHT CONVERSATION
+Turn 1: I was really jelous when i say my neighboor had a new 2018 Bmw convertible.
+Turn 2: That car is quite expensive, I wish I could afford one too.
+Turn 3: Yeah it is i wish i could have a car like that.
+Turn 4: Work hard and maybe you could afford it.
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_009
+Left: ar_valid_3757 (test)
+Right: en_train_16801 (train)
+Type: cross_language
+Similarity: 0.45124740
+Selection: random_sample
+
+LEFT CONVERSATION
+Turn 1: لقد تمكنت من اخاف نفسي بشكل سيء جدا مرة واحدة شاهدت الكثير من افلام الرعب واكون في منزل وحيد من الغابة
+Turn 2: هذا من شأنه أن يرعبني
+Turn 3: أجل، ظللتُ أفكّر بأنّ الأشجار كانت أناسًا أو أشياء تقف في الغابة.
+Turn 4: لقد فعلت ذلك قبل لول.
+
+RIGHT CONVERSATION
+Turn 1: I was scared to go home the other day.
+Turn 2: Why is that.
+Turn 3: Live in a dark wooded area.
+Turn 4: I do too, Its okay.
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_010
+Left: ar_train_41456 (train)
+Right: en_valid_6815 (test)
+Type: cross_language
+Similarity: 0.47336254
+Selection: random_sample
+
+LEFT CONVERSATION
+Turn 1: مرحباً.
+Turn 2: مرحباً كيف حالك؟
+Turn 3: أنا أبلي بلاءً حسناً من أين أنت؟
+Turn 4: أنا من (أوريغون) ماذا عنك؟
+Turn 5: إنها حقاً دولة جميلة هل لديك أي هوايات؟
+Turn 6: أحب التطوع وصنع ملابسي الخاصة هل لديك أي منها؟
+Turn 7: لا شيء يدعو للتباهي حقاً أنا فقط أحب لعب ألعاب الفيديو
+Turn 8: ما هي لعبتك المفضلة؟
+Turn 9: أنا حقاً أستمتع باللعب بـ (سميت)
+Turn 10: أنا لم أسمع من قبل عن ذلك!
+Turn 11: على أي حال هل لديك طعام مفضل؟
+Turn 12: لا، أنا أحب كل أنواع الطعام هل لديك واحد؟
+
+RIGHT CONVERSATION
+Turn 1: Hello! How are you today?
+Turn 2: Great! Just hanging out with my family and friends. You?
+Turn 3: Nothing much, Just putting my 2 kids to sleep. Do you meet with friends often?
+Turn 4: All the time. My favorite thing is to watch sports with them.
+Turn 5: Sounds fun. Do you like basketball? I love it but i'm so short.
+Turn 6: I like to watch it but not play it.
+Turn 7: So what do you like to play.
+Turn 8: I just like to watch it. I'm not really a physical person.
+Turn 9: Ah i see. What are your favorite foods? Anything you hate?
+Turn 10: No favorite foods really. What about you?
+Turn 11: I have a strong dislike for tomatoes, But other than that i like mostly everything.
+Turn 12: Tomatoes are pretty weird. Do you have any passions?
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_011
+Left: en_train_22360 (train)
+Right: en_valid_4174 (test)
+Type: same_language
+Similarity: 0.49995960
+Selection: highest_score
+
+LEFT CONVERSATION
+Turn 1: I was gonna go camping this weekend, But now it looks like it will rain it out.
+Turn 2: Rain can be annoying when it comes to that.
+Turn 3: It sure can. Oh well, Guess I will have to reschedule for sometime later.
+Turn 4: Hopefully it will be sunny then.
+
+RIGHT CONVERSATION
+Turn 1: I had planned to go to the beach with friends, But it looks like it's going to rain.
+Turn 2: Ah man, That's a buzz kill, Are you still going to rough it out in the rain?
+Turn 3: Nah, It said there's be thunder and lightning, So looks like we're stuck inside :(.
+Turn 4: Ahdang, Well there's always next weekend!
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_012
+Left: en_train_19166 (train)
+Right: en_valid_8334 (test)
+Type: same_language
+Similarity: 0.49994177
+Selection: highest_score
+
+LEFT CONVERSATION
+Turn 1: I am super excited for the new super smash bros game, Do you like the series?
+Turn 2: I do, I used to play growing up.
+Turn 3: It is worth a look for the new one, It looks awesome to me.
+Turn 4: I will have to try it out!
+
+RIGHT CONVERSATION
+Turn 1: I am so hype for the new super smash bros, are you a fan of the series?
+Turn 2: Yes! My husband and I bought the old school Nintendo and played a couple of months back.
+Turn 3: What other games do you like?
+Turn 4: I love the new mario kart! It is so much fun.
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_013
+Left: ar_train_14444 (train)
+Right: ar_valid_3704 (test)
+Type: same_language
+Similarity: 0.49988000
+Selection: highest_score
+
+LEFT CONVERSATION
+Turn 1: أكرهه عندما أرى الناس يُضايقون إنه يجعلني غاضباً جداً
+Turn 2: نعم، أنا لا أحب ذلك أيضا.
+Turn 3: ! أنت من المتنمرين
+Turn 4: أبداً، أنا رجل لطيف
+
+RIGHT CONVERSATION
+Turn 1: أنا أكره مشاهدة الأفلام المليئة بالدوار لقد رأيت واحدة اليوم و مقرفة جداً
+Turn 2: أنا لا أحبهم أيضاً هذا يجعلني مريضاً
+Turn 3: أجل، لقد كنتُ فقط أنقلب عبر القنوات وحدث ذلك على رجل يقطع ساقه.
+Turn 4: يا إلهي، هذا مثير للاشمئزاز!
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_014
+Left: ar_train_19341 (train)
+Right: ar_valid_2420 (test)
+Type: same_language
+Similarity: 0.49977952
+Selection: highest_score
+
+LEFT CONVERSATION
+Turn 1: كنت خائفة جداً من النوم عندما كنت طفلاً
+Turn 2: الخوف عندما تكون طفلاً يمكن أن يكون مزعجاً جداً ما الذي كنت تخاف منه؟
+Turn 3: كنت خائفاً من وجود وحش تحت سريري
+Turn 4: هذا حقاً مرعب.
+Turn 5: أنا سعيدة جداً لأنني كبرت منه
+
+RIGHT CONVERSATION
+Turn 1: ذات مرة عندما كنت صغيراً كنت خائفاً من النوم بدون ضوء ليلي
+Turn 2: هذا خوف عقلاني عندما تكون صغيراً كيف تغلبت عليه؟
+Turn 3: أصبحت مكتئبة ولم أشعر بشيء
+Turn 4: هذا مكان سيء للذهاب إليه
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_015
+Left: en_train_22391 (train)
+Right: en_valid_3076 (test)
+Type: same_language
+Similarity: 0.49972135
+Selection: highest_score
+
+LEFT CONVERSATION
+Turn 1: Music back in the day was so much better.
+Turn 2: I agree when I hear music from the older generation I be like now this is some real music.
+Turn 3: I just love listening to old throwback songs, Makes me want to dance.
+Turn 4: Way better then this music today I turn the radio off on this wack music today no dancing for me lol.
+
+RIGHT CONVERSATION
+Turn 1: I can't get enough of music today. Especially all my songs/bands from when I was in my twenties.
+Turn 2: Music always seems to be better from the past, I understand all too well.
+Turn 3: Its true though, They can't make good music these days. Not in ANY genre.
+Turn 4: I totally agree, New music is not as good.
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_016
+Left: ar_train_18634 (train)
+Right: ar_valid_4626 (test)
+Type: same_language
+Similarity: 0.47629347
+Selection: random_sample
+
+LEFT CONVERSATION
+Turn 1: كنت أعرف أن أخي سيعطيني هذا الأسبوع لقد وعدني بكلمته
+Turn 2: ماذا فعل أخوك؟
+Turn 3: لقد ساعدني على سيارتي
+Turn 4: هذا لطف منه حقاً يبدو أنك ربحت اليانصيب الأخوي
+
+RIGHT CONVERSATION
+Turn 1: كنت اعلم انني بحاجة الى دعم عمي بيل عندما قال لي انه يريد ان يهرب الى كندا ليهرب من الخدمة العسكرية .
+Turn 2: نعم حقاً ماذا فعلت؟
+Turn 3: ساعدته بتعبئة المواد الضرورية في عربته وملأت خزان الوقود الخاص به من أجله، كان هذا أقل ما يمكنني فعله.
+Turn 4: لقد أبليت حسناً، العائلة تأتي أولاً وأعطيته دعمك
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_017
+Left: en_train_29603 (train)
+Right: en_valid_3755 (test)
+Type: same_language
+Similarity: 0.47790220
+Selection: random_sample
+
+LEFT CONVERSATION
+Turn 1: I was reading through some old school papers.
+Turn 2: Oh yeah? Find anything interesting?
+Turn 3: It made me think about how far I've come since. I also felt like I was in a different time and place reading them.
+Turn 4: Ah, Nothing quite like that feeling. I remember when I was on the school newspaper. Good times.
+
+RIGHT CONVERSATION
+Turn 1: I was digging through some old stuff I had and I found letters that my wife wrote me when we were still dating. They were so sweet.
+Turn 2: Aww. Thats nnice.
+Turn 3: Yeah! It gave me all of the feels. I read through them and pretty much fell in love with her all over again.
+Turn 4: No one writes letters anymore... Its kind of sad.
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_018
+Left: ar_train_11562 (train)
+Right: ar_valid_2315 (test)
+Type: same_language
+Similarity: 0.48562270
+Selection: random_sample
+
+LEFT CONVERSATION
+Turn 1: لقد كنت مراهقة وحظيت بالكثير من المرح
+Turn 2: لدي نفس الشعور لكن للتسعينات الأخيرة وأوائل 2000
+Turn 3: لا , ليس كذلك , مسئوليات و لا مرح , أتمنى لو كنت (بيتر بان)
+Turn 4: نعم أو غنياً، عندما كنت طفلاً أردت أن أنضج والآن بعد أن كبرت أريد أن أكون طفلاً مجدداً
+
+RIGHT CONVERSATION
+Turn 1: في المدرسة المتوسطة كنت معجباً بفتاة ويوماً ما في الصف كانت تتحدث مع رجل آخر
+Turn 2: يا لها من مغامرة مُرّة.
+Turn 3: أجل، تلك كانت الأيام المرحة، لا مسؤوليات.
+Turn 4: أتمنى لو كنت صغيراً مرة أخرى في بعض الأحيان
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_019
+Left: en_train_22222 (train)
+Right: en_valid_4744 (test)
+Type: same_language
+Similarity: 0.48903453
+Selection: random_sample
+
+LEFT CONVERSATION
+Turn 1: My brother is getting married. I am so happy for him.
+Turn 2: Thats awesome, Are you in the wedding?
+Turn 3: I am not, I did not want to jinx it.
+Turn 4: Well, Atleast you will be happy for him and there.
+
+RIGHT CONVERSATION
+Turn 1: Six months ago my boyfriend proposed to me and we are getting married next month. I can't wait.
+Turn 2: Congratulations. Are you going on a hollywood.
+Turn 3: On a honeymoon, Lol? Not right away. He is totally the man of my dreams. I'm so lucky.
+Turn 4: Well I am happy for you.
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_020
+Left: en_train_29772 (train)
+Right: en_valid_2855 (test)
+Type: same_language
+Similarity: 0.45130843
+Selection: random_sample
+
+LEFT CONVERSATION
+Turn 1: I spent the entire other weekend cleaning my apartment. It sucked at the time but it was so nice when I was done to just chill out and watch TV.
+Turn 2: Yes, I feel you. Cleaning sucks, But after all that hard work, The results are amazing!
+Turn 3: Right? It's so rewarding when you're finished and everything smells good. I love that feeling.
+Turn 4: Me too! You seem just like me!
+
+RIGHT CONVERSATION
+Turn 1: The house is all cleaned and ready for my guests. Wow, I was cleaning all day!
+Turn 2: I was doing the same thing! Hard work but so satisfying when you see the results! Who is coming to stay?
+Turn 3: Yes, There is no better satisfaction, In my opinion, Than a clean house. :) My sister is visiting with her kids. They are staying for a week here at my house. I am sure the house is going to be trashed in the end.
+Turn 4: I completely agree. Mine can get trashed in 10 minutes flat from the kids. ha ha. Oh, How fun! I hope you have a wonderful time! Yeah, You'll probably be cleaning all over again by the end of it but its worth it.
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_021
+Left: ar_valid_4387 (test)
+Right: en_valid_2244 (validation)
+Type: cross_language
+Similarity: 0.49942964
+Selection: highest_score
+
+LEFT CONVERSATION
+Turn 1: لقد مررت بتجربة سيئة في تناول الطعام في ذلك اليوم، لا أفعل ذلك كثيراً، لذا كانت مشكلة.
+Turn 2: هذا لا يبدو جيداً ما حدث كان سيئاً جداً؟
+Turn 3: الطعام كان سيئاً جداً ولم تساعد الخدمة في توضيح الأمور كان هناك الكثير من الأخطاء فوق كل شيء
+Turn 4: هذا يبدو كتجربة سيئة ربما لن أعود إلى هناك قريباً
+
+RIGHT CONVERSATION
+Turn 1: I had a terrible experience at the grocery store today.
+Turn 2: Oh no what happened, Are you alright?
+Turn 3: Yeah, I'm alright. But I dropped a jar of pasta sauce and it ended up shattering. Sauce got all over the floor.
+Turn 4: Oh no that must have been a terrible experience, I hope no one got hurt from the shattered glass.
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_022
+Left: ar_valid_4776 (validation)
+Right: en_valid_5012 (test)
+Type: cross_language
+Similarity: 0.49916196
+Selection: highest_score
+
+LEFT CONVERSATION
+Turn 1: في الليلة الأخرى أردت كعكة عندما استيقظت في منتصف الليل
+Turn 2: أنا أحصل على تلك الشهوات منتصف الليل في كل وقت!
+Turn 3: أسوأ جزء كان أن هناك كعكة يجب أن تؤكل لذا فعلت ذلك
+Turn 4: من الواضح أن عليك أكلها
+
+RIGHT CONVERSATION
+Turn 1: I came home today and the food I had put in the crock pot was ruined. The outlet must have died and the food sat in there all day not cooking.
+Turn 2: Oh darn I hate when that happens! I've experienced the same thing in the past once.
+Turn 3: Yeah it was pretty terrible. I had to throw out aTON of food, And to add insult to injure I had to go eat out tonight.
+Turn 4: Yep not always a terrible time to eat out at least.
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_023
+Left: ar_valid_3470 (validation)
+Right: en_valid_2857 (test)
+Type: cross_language
+Similarity: 0.49878615
+Selection: highest_score
+
+LEFT CONVERSATION
+Turn 1: قريباً سأسيطر على رهن والديّ السكن في الأفق
+Turn 2: هذه خطوة كبيرة أتمنى أن تنجح معك
+Turn 3: خطوة كبيرة، لكنّي اكتفيت من الإيجار ولديّ الكثير من خطط التجديد في الأعمال.
+Turn 4: أحب مشاريع التجديد، ونعم، التأجير هو إهدار للمال.
+
+RIGHT CONVERSATION
+Turn 1: I have fixed up house to the best of my ability. I feel very certain that it will sell very quickly.
+Turn 2: I certainly hope so, Why do you want to move?
+Turn 3: I am moving to a smaller house with a big yard where life will be a lot easier. Less house to clean and more time outside. :).
+Turn 4: That sounds great, That is how I like my houses to be too.
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_024
+Left: ar_valid_4740 (test)
+Right: en_valid_3614 (validation)
+Type: cross_language
+Similarity: 0.49803970
+Selection: highest_score
+
+LEFT CONVERSATION
+Turn 1: كلبي لا يزال يعاني من حوادث في المنزل لقد تم تبخيري
+Turn 2: يمكن أن تكون مشكلة طبية تأكد من أن يتم فحصها
+Turn 3: شكرًا لك، سأفعل، أعتقد أنها تفعل ذلك لتذكر منطقتها، بدأت عندما أحضرنا كلبًا جديدًا إلى المنزل.
+Turn 4: فهمت، هذا مزعج جداً آمل أن تتخطى هذه المرحلة وينسجمون
+
+RIGHT CONVERSATION
+Turn 1: I was very upset when I came home to find that my dog had torn up my living room sofa.
+Turn 2: That happened to me one. I had an american bulldog that had seperation anxiety and tore up my sofa cushions once. It was like a fluffy murder scene when i got home.
+Turn 3: That's horrible, But looking back in the future it will be funny hopefully. My dog I thought had been trained, But she clearly had not!
+Turn 4: Oh no. Right now you are going crazy but it will be funny like you said in the future.
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_025
+Left: ar_valid_2405 (test)
+Right: en_valid_2095 (validation)
+Type: cross_language
+Similarity: 0.49797338
+Selection: highest_score
+
+LEFT CONVERSATION
+Turn 1: كنت متوتراً لأول يوم لي في الكلية
+Turn 2: هل كان ذلك لأنك لم تعرف إن كنت تستطيع القيام بالعمل أم بسبب كل فتيات الكليات الجذابات
+Turn 3: فقط عصبي لبدايات جديدة.
+Turn 4: هل أبليت حسناً؟
+
+RIGHT CONVERSATION
+Turn 1: Yesterday, I was in a situation where I had to stand up for myself.
+Turn 2: What happened that made you have to do that?
+Turn 3: Just some drunken guy, Tried to attack me.
+Turn 4: Oh goodness! Are you ok?
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_026
+Left: ar_valid_4442 (test)
+Right: en_valid_2170 (validation)
+Type: cross_language
+Similarity: 0.45570722
+Selection: random_sample
+
+LEFT CONVERSATION
+Turn 1: أخيراً أوشكت على الإنتهاء من شهادة مساعدي، لقد بدأت عمليّاً (وايلي) في عام 2011، لكنّي أصبحت جادّاً في عام 2016.
+Turn 2: هذا رائع تهانئي على نهايتك القادمة
+Turn 3: شكراً، لديّ فقط ثلاثة فصول متبقية، أنا متحمسة جداً
+Turn 4: هذا رائع، أتمنى لك حظاً سعيداً مع الفصول المتبقية
+Turn 5: (كثيراً من العرفان).
+
+RIGHT CONVERSATION
+Turn 1: I passed two trials that a company put me through and I only have three left.
+Turn 2: Ooh, I bet you can't wait to finish!
+Turn 3: You got that right! I'm feeling pretty happy about my performance and I think I'll get the job!
+Turn 4: I hope you get it! Good luck!
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_027
+Left: ar_valid_3054 (test)
+Right: en_valid_5112 (validation)
+Type: cross_language
+Similarity: 0.48191780
+Selection: random_sample
+
+LEFT CONVERSATION
+Turn 1: عمل ابني لسنوات عديدة ليكون لاعب كرة قدم ووقع أخيراً عقداً محترفاً
+Turn 2: نجاح باهر، وهذا هو خبر عظيم.
+Turn 3: لقد إنضم للتو إلى (يوفنتوس) لا يمكن أن يكون أكثر سعادة من أجل الفتى
+Turn 4: هذا حقاً نادي جيد
+
+RIGHT CONVERSATION
+Turn 1: My son's soccer coach said nice things about his play last year and told me he would do what he could to get him on his team this year as well.
+Turn 2: That sounds awesome, I'm glad he did well.
+Turn 3: I am, Too! I'm glad he's doing something he loves. At this point, I'm just waiting on the text to see which team he made it onto.
+Turn 4: I hope he gets the team he wants.
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_028
+Left: ar_valid_4299 (validation)
+Right: en_valid_2221 (test)
+Type: cross_language
+Similarity: 0.45423657
+Selection: random_sample
+
+LEFT CONVERSATION
+Turn 1: لقد فعلت شيئاً أحمقاً في متجر البقالة بالأمس
+Turn 2: ماذا فعلت؟
+Turn 3: كنت أسعى للحصول على بعض صلصة المعكرونة وأسقطت بعضاً منها، وتحطمت على الأرض فوضى هائلة
+Turn 4: أنا متأكد أن الموظفين يرون هذا النوع من الأشياء طوال الوقت
+
+RIGHT CONVERSATION
+Turn 1: One time I bought water and snacks before a hurricane came to wreck my city.
+Turn 2: Oh god, How did you. Have the courage to even go outside?
+Turn 3: My house flooded so I had to get on my roof!
+Turn 4: That sounds like an adventurous day.
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_029
+Left: ar_valid_3077 (test)
+Right: en_valid_5410 (validation)
+Type: cross_language
+Similarity: 0.46041700
+Selection: random_sample
+
+LEFT CONVERSATION
+Turn 1: لا أستطيع الإكتفاء من الموسيقى اليوم خصوصاً كل أغانيي و أنيابي منذ أن كنت في العشرينات من عمري
+Turn 2: الموسيقى دائماً تبدو أفضل من الماضي أنا أفهم جيداً
+Turn 3: صحيح أنهم لا يستطيعون صناعة موسيقى جيدة هذه الأيام ليس في أي نوع من الأنواع
+Turn 4: أوافقك تماماً، الموسيقى الجديدة ليست بنفس الجودة.
+
+RIGHT CONVERSATION
+Turn 1: Listening to old artists like they Might Be Giants is my jam.
+Turn 2: Wow I haven't thought of them in years. Sometimes it is good to have bands you can always go back to.
+Turn 3: Haha, I didn't grow up with them but it's like discovering a gold mine that no one else seems to listen to.
+Turn 4: True. I have favorite bands to that I consider to be musical comfort food.
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_030
+Left: ar_valid_2244 (validation)
+Right: en_valid_2319 (test)
+Type: cross_language
+Similarity: 0.48981480
+Selection: random_sample
+
+LEFT CONVERSATION
+Turn 1: الكلمات لا يمكن أن تصف مدى سعادتي، في غضون أسبوعين سأذهب وأرى زوجتي وأنا سعيدة جدا ومثيرة.
+Turn 2: أنا سعيدة جداً من أجلك لماذا كنتما منفصلين للأسبوعين الماضيين؟
+Turn 3: لا، نحن نعيش في علاقة بعيدة المدى (ليس لفترة طويلة) لذا من الصعب عليّ رؤيتها لكنني سأكون قادراً على رؤيتها بعد 6 أشهر
+Turn 4: رائع أن تسمع أنك ستعيش مع حبيبك قريباً
+
+RIGHT CONVERSATION
+Turn 1: I'm glad I can trust my husband to always be there for me.
+Turn 2: That's sweet! I have a great husband too! How long have you been married?
+Turn 3: Just under two years. Still feel like a newlywed@.
+Turn 4: That's great! We've been married for almost 10 years and I still feel like a newlywed. It's great when you marry your best friend.
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_031
+Left: en_valid_2870 (test)
+Right: en_valid_3265 (validation)
+Type: same_language
+Similarity: 0.49981610
+Selection: highest_score
+
+LEFT CONVERSATION
+Turn 1: During my first year in grad school, My basement apartment flooded. EveryTHING was destroyed and I had to start over fresh.
+Turn 2: That is awful! Did you have insurance to cover everything?
+Turn 3: Thankfully, Yes!! It took several months to replace everything that I could -- but even things, So many things I just simply couldn't replace.
+Turn 4: Yeah that is horrible. I am sorry that happened to you.
+
+RIGHT CONVERSATION
+Turn 1: Last week, My pants fell down in gym class. The elastic strap holding them up broke.
+Turn 2: Oh no, That is terrible! What happened? What did you do!
+Turn 3: I ran out of the gym crying, And the whole class pointed and laughed.
+Turn 4: I am so sorry that happened to you!
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_032
+Left: en_valid_3959 (validation)
+Right: en_valid_4956 (test)
+Type: same_language
+Similarity: 0.49933323
+Selection: highest_score
+
+LEFT CONVERSATION
+Turn 1: I still live and work in the place where I grew up, But all of my friends have moved away.
+Turn 2: Aw, That has to be tough not to see your friends. Do they visit often?
+Turn 3: No, Everyone's so busy with their lives and work that it's hard to arrange. Most of the people here my age do drugs or stay out all night, So I keep to myself at home, Alone.
+Turn 4: How awful! You're much better off staying at home. I hope you find new friends soon!
+
+RIGHT CONVERSATION
+Turn 1: I just moved to a new city and I don't know anyone.
+Turn 2: That's too bad, You have to go out and make new friends.
+Turn 3: Yeah, It's hard though. I hate to go out by myself. It's hard for me to meet new people.
+Turn 4: Suck it up and get out there, It is the only way or you will end up very lonely.
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_033
+Left: en_valid_2453 (test)
+Right: en_valid_4270 (validation)
+Type: same_language
+Similarity: 0.49922544
+Selection: highest_score
+
+LEFT CONVERSATION
+Turn 1: I am looking forward to getting a promotion. I have to hire 3 people.
+Turn 2: Oh wow more responsibility! I bet the pay raise will be welcome.
+Turn 3: Yes, A couple more levels and it will be easier.
+Turn 4: Sweet! Sounds like a good job. How are the bosses?
+
+RIGHT CONVERSATION
+Turn 1: I just got a promotion at my job!
+Turn 2: I am happy for you. What kind of work.
+Turn 3: I work in Human Resources for a big company, I wasn't expecting the promotion! Feel Blessed :).
+Turn 4: That sounds like a nice job.
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_034
+Left: ar_valid_1455 (validation)
+Right: ar_valid_1601 (test)
+Type: same_language
+Similarity: 0.49899182
+Selection: highest_score
+
+LEFT CONVERSATION
+Turn 1: ما هو وقت الصعود؟
+Turn 2: أنا آسف، الرحلة متأخرة، رجاءً إذهب إلى غرفة الانتظار لإشعار آخر.
+Turn 3: لا أريد أن أفوت رحلتي
+Turn 4: لا تقلق سنبقيك على اطلاع جيد
+Turn 5: شكراً لك.
+
+RIGHT CONVERSATION
+Turn 1: لقد تأخر الوقت حقاً يجب أن أذهب
+Turn 2: آمل أن نلتقي مجدداً قريباً
+Turn 3: أتمنى ذلك رحلة سعيدة لك
+Turn 4: شكراً لك.
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_035
+Left: ar_valid_3140 (validation)
+Right: ar_valid_4740 (test)
+Type: same_language
+Similarity: 0.49850327
+Selection: highest_score
+
+LEFT CONVERSATION
+Turn 1: لقد مشيت كلبي في الخارج، وهي لا تزال تتغوط في المنزل!
+Turn 2: أنا على دراية بذلك هذا محبط
+Turn 3: أجل، على الرغم من أنّي أخذتها للخارج، بعد 10 دقائق، ستتغوّط أو تتبوّل في المنزل، لمَ؟
+Turn 4: أنا أسأل نفسي نفس الشيء أحياناً أعتقد أنهم يغضبون من شيء نفعله
+
+RIGHT CONVERSATION
+Turn 1: كلبي لا يزال يعاني من حوادث في المنزل لقد تم تبخيري
+Turn 2: يمكن أن تكون مشكلة طبية تأكد من أن يتم فحصها
+Turn 3: شكرًا لك، سأفعل، أعتقد أنها تفعل ذلك لتذكر منطقتها، بدأت عندما أحضرنا كلبًا جديدًا إلى المنزل.
+Turn 4: فهمت، هذا مزعج جداً آمل أن تتخطى هذه المرحلة وينسجمون
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_036
+Left: ar_valid_536 (validation)
+Right: ar_valid_874 (test)
+Type: same_language
+Similarity: 0.49575266
+Selection: random_sample
+
+LEFT CONVERSATION
+Turn 1: فندق (هيلتون)، هل يمكنني مساعدتك؟
+Turn 2: نود أن نحجز طاولة لـ 6 في 7: 00 مساءاً
+Turn 3: حسناً، سيدي، سنرتب لك واحداً
+Turn 4: هل يمكننا جلب المشروبات بأنفسنا؟
+Turn 5: آسف يا سيدي، ليس مسموحاً به في فندقنا
+Turn 6: حسناً، شكراً لك
+
+RIGHT CONVERSATION
+Turn 1: هل يمكنني مساعدتك؟
+Turn 2: نعم، هل هناك أي غرفة شاغرة للغد؟
+Turn 3: أنا آسف، نحن مكتملون للغد
+Turn 4: حسنا، هل هناك أي فندق آخر قريب؟
+Turn 5: نعم، فندق الغروب على بعد 3 كتل ربما يمكنك أن تسألهم
+Turn 6: شكراً لك.
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_037
+Left: ar_valid_2118 (test)
+Right: ar_valid_2267 (validation)
+Type: same_language
+Similarity: 0.49018502
+Selection: random_sample
+
+LEFT CONVERSATION
+Turn 1: الفتاة الجديدة في العمل تبلي حسنًا حقًا بإعتبار أنها ليست لديها خبرة، أنا مصدوم!
+Turn 2: من الجيد سماع ذلك، يجب أن تكون عوناً كبيراً أسرع بكثير من المعتاد
+Turn 3: أنا أوافق الجميع بما فيهم أنا كانوا مصدومين جداً به
+Turn 4: هذا يجب أن يبشر بالخير بالنسبة لها ومستقبلها هناك، على الرغم من ذلك، لذلك كان مفاجأة جيدة!
+Turn 5: أجل، جميعنا لم نعتقد أنها ستبلي بلاءً حسناً بهذه السرعة
+
+RIGHT CONVERSATION
+Turn 1: اليوم كانت صديقتي مرعوبة جداً يا (بيكيسو) لقد فازت بمسابقة الغناء في العمل وهي خجولة جداً ولم يكن ليعرف أحد أنها تستطيع الغناء
+Turn 2: هذا رائع حقاً أراهن أن الناس يقللون حقاً من تقدير ذلك المستضعف
+Turn 3: لقد كنت مندهشاً من أدائها لقد أبلت بلاءً حسناً
+Turn 4: هذا رائع ربما ستخرج من صدفتها
+Turn 5: آمل ذلك، إنها موهوبة جداً، كانت ستعرف
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_038
+Left: en_valid_4187 (test)
+Right: en_valid_4895 (validation)
+Type: same_language
+Similarity: 0.48114234
+Selection: random_sample
+
+LEFT CONVERSATION
+Turn 1: I'm so happy that it is Friday!
+Turn 2: Oh me too! Do you have amonday to Friday type job?
+Turn 3: Somewhat, I work 4 10 hour shifts and have a random off day during the week. Yesterday was my off day. What about you?
+Turn 4: Oh that is a pretty good schedule. I am a teacher so I'm off right now. It's wonderful.
+
+RIGHT CONVERSATION
+Turn 1: I'm so happy summer classes are officially over and I'll be able to relax for a week!
+Turn 2: Great what will you be doing during your time off?
+Turn 3: I'm not even sure what to do with all this time! I guess I should relax or have some leisure time, But everything in me says to try and be productive even on break. It's that school mentality.
+Turn 4: I agree with you, You'll feel good about yourself being productive!
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_039
+Left: ar_valid_3846 (validation)
+Right: ar_valid_3956 (test)
+Type: same_language
+Similarity: 0.48006672
+Selection: random_sample
+
+LEFT CONVERSATION
+Turn 1: ابني تخرج للتو من المدرسة الثانوية لقد عمل بجد حتى أنه حصل على منحة دراسية
+Turn 2: تهانئي لكما على حد سواء ما الذي سيدرسه في الكلية؟
+Turn 3: شكراً لك، سوف يدرس علوم الحاسوب
+Turn 4: هذه درجة عالية للمستقبل والحصول على عمل حظ سعيد له
+
+RIGHT CONVERSATION
+Turn 1: أخي الصغير أصبح بارعاً جداً في البولينغ مؤخراً وهو نوع من الطوابق لي!
+Turn 2: ربما يمكنه الحصول على منحة دراسية أعرف أن بعض الكليات الآن تعرض برامج البولينغ الرياضية
+Turn 3: ربما ينضم إلى فريق البولينغ في المدرسة الثانوية ليساعد ذلك فرصته أيضاً
+Turn 4: لا بد أنك فخور جداً به - أجل، أحب أن ألعب مع عائلتي -
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_040
+Left: ar_valid_2478 (validation)
+Right: ar_valid_5013 (test)
+Type: same_language
+Similarity: 0.46430960
+Selection: random_sample
+
+LEFT CONVERSATION
+Turn 1: حاول والديّ أن يجعلاني آكل بعض الطعام الذي ذهب للطعام مرة واحدة، جعلني ذلك مريضاً حقاً.
+Turn 2: أعترف أني فعلت ذلك لأطفالي
+Turn 3: أعتقد أن استخدام التواريخ على الطعام هو أكثر من مجرد توجيه، وحتى الآن لم يصابوا بالمرض!
+Turn 4: هذا جيّد، الألغام لم تمرض منه أيضاً، أكره إهدار الطعام فحسب!
+
+RIGHT CONVERSATION
+Turn 1: فعدت الى البيت اليوم وفسد الطعام الذي وضعته في المقصورة ، ولا بد ان المخرج قد مات والطعام كان جالسا هناك طوال اليوم وليس طبخا .
+Turn 2: أكره عندما يحدث هذا لقد مررت بنفس الشيء في الماضي مرة واحدة
+Turn 3: كان الأمر فظيعاً جداً، كان عليّ أن أرمي الكثير من الطعام، وأضيف إهانه لإصابتي، كان عليّ الذهاب لتناول الطعام الليلة.
+Turn 4: ليس دائماً وقتاً سيئاً للأكل خارجاً على الأقل
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_041
+Left: ar_train_14714 (train)
+Right: en_valid_4962 (validation)
+Type: cross_language
+Similarity: 0.49987826
+Selection: highest_score
+
+LEFT CONVERSATION
+Turn 1: أخذت القمامة بالأمس وانفجرت في جميع أنحاء الأرض لقد كنت منبوذاً جداً
+Turn 2: يؤسفني سماع ذلك، سيتحسّن الوضع.
+Turn 3: نعم، لقد فعلت ذلك عندما نظفتها، لكنها كانت سيئة جداً عندما اضطررت لفعل ذلك، القمامة و الأبوسوم كانت في كل مكان!
+Turn 4: هذا يبدو مُقززاً جداً، خصوصاً الأبوسوم.
+
+RIGHT CONVERSATION
+Turn 1: My sister threw up the other day and made a huge mess.
+Turn 2: That must have been an explosion and a half, Did you clean it up?
+Turn 3: Fortunately no- she cleaned it up. But she had just had spaghetti and it was floating in it. It was so gross!
+Turn 4: I can imagine, That's gross as hell.
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_042
+Left: ar_valid_2726 (validation)
+Right: en_train_24015 (train)
+Type: cross_language
+Similarity: 0.49984500
+Selection: highest_score
+
+LEFT CONVERSATION
+Turn 1: ذات مرّة صدمت سيّارة قطّتي.
+Turn 2: لا، هذا فظيع هل كنتِ تقودين السيارة؟
+Turn 3: لا، لقد كان شخص ما يقود السيارة بتهور!
+Turn 4: يا إلهي هذا فظيع أنا آسفة جداً لما حدث لك
+
+RIGHT CONVERSATION
+Turn 1: I was driving through my neighborhood when a car backed out of their driveway without looking. I was so mad.
+Turn 2: Did they hit you?
+Turn 3: No, But it was close. Talk about road rage.
+Turn 4: I know what you mean, I would have been pissed! Probably would have gotten out and throat punched them if they had hit me!
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_043
+Left: ar_train_16980 (train)
+Right: en_valid_3691 (validation)
+Type: cross_language
+Similarity: 0.49980286
+Selection: highest_score
+
+LEFT CONVERSATION
+Turn 1: ففاجأني والداي برحلة الى هنا لرؤيتي مدة اربعة ايام ، فشعرت بصدمة شديدة وسعيدة جدا لوجودهما هنا !
+Turn 2: هذا رائع، أحب تلك "الزيارة المفاجئة" من المؤسف أن والديّ سيحتاجان إلى السفر عبر البلاد للقيام بذلك
+Turn 3: والديّ في بلد آخر، لذا لم أرهم منذ 3 سنوات، أتمنى لو كان لديّ مال لزيارتهم، أجل، من المؤسف أن عليّ العمل أيضاً، لكن عليّ الاستمتاع بهم في عطلة نهاية الأسبوع!
+Turn 4: هذا عظيم أنهم فعلوا ذلك، السفر غير مريح، مكلف جداً
+
+RIGHT CONVERSATION
+Turn 1: I didn't see my parents since 2014! I miss them so much. It's so sad that i live in a different country.
+Turn 2: When will you be able to visit?
+Turn 3: Actually in 2 weeks! I'm so excited about it. I'm going there with my son! They've never met him.
+Turn 4: Oh boy, That must be amazing for him.
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_044
+Left: ar_train_18132 (train)
+Right: en_valid_1968 (validation)
+Type: cross_language
+Similarity: 0.49975140
+Selection: highest_score
+
+LEFT CONVERSATION
+Turn 1: أنا فقط أنتظر أجازتي القادمة
+Turn 2: أحب وقت العطلة إلى أين تخطط للذهاب؟
+Turn 3: أنا ذاهب إلى البرازيل لأحظى بوقت حياتي
+Turn 4: يبدو هذا مثيراً لم يسبق لي أن كنت هناك من قبل
+
+RIGHT CONVERSATION
+Turn 1: I am looking forward to going on vacation in october! I need a vacation.
+Turn 2: Where are you going on vacation?
+Turn 3: My husband and i are going to the smokeys. I have been but he hasn't.
+Turn 4: That should be fun, What do you plan to do there?
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_045
+Left: ar_train_19155 (train)
+Right: en_valid_2289 (validation)
+Type: cross_language
+Similarity: 0.49974662
+Selection: highest_score
+
+LEFT CONVERSATION
+Turn 1: أشعر بشعور جيد لأنني حصلت لنفسي على هدية مؤخراً
+Turn 2: أحب الهدايا الذاتية، ماذا كان ذلك؟
+Turn 3: لقد قمت مؤخراً بترقية سيارتي بسبب زيادة حصلت عليها أنا سعيدة جداً
+Turn 4: هذا رائع جداً
+
+RIGHT CONVERSATION
+Turn 1: I still have a favorite stuffed animal of mine that I've had since I was young. It's still in pretty good condition and reminds me a lot of my childhood.
+Turn 2: That is so sweet. It is wonderful to have things that bring back these beautiful memories.
+Turn 3: Yeah, It is. I always like to keep things that mean a lot to me and this was a gift from my mom so it's even more special.
+Turn 4: That really does make it special. I'm glad you have that.
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_046
+Left: ar_valid_3588 (validation)
+Right: en_train_27545 (train)
+Type: cross_language
+Similarity: 0.45741218
+Selection: random_sample
+
+LEFT CONVERSATION
+Turn 1: ذات مرة ، كان اصدقائي يجرؤونني ان اقفز الى ينبوع بارد جدا من ارتفاع ٤٠ قدما تقريبا .
+Turn 2: كنت سأكون كذلك هل فعلت ذلك؟
+Turn 3: أجل، انتهى بي الأمر بفعل ذلك، قفزت وفاتني جدار صخري على الأرجح قدمين، وشعرت بساقي بالخدر من البرد بمجرد هبوطي.
+Turn 4: إذاً هل ندمت على فعل ذلك؟ أم أنك كنت فخوراً جداً بأنك فعلت؟
+
+RIGHT CONVERSATION
+Turn 1: I went on vacation to Norway and went ice-climbing. I thought I was going to fall and die though.
+Turn 2: Yeah, Was it super cold?
+Turn 3: Yes pretty cold and amazing! We climbed up. Glacier with pix axes and clamp-on shoes.
+Turn 4: I dont think I would have been brave enough to do that.
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_047
+Left: ar_valid_4256 (validation)
+Right: en_train_28797 (train)
+Type: cross_language
+Similarity: 0.49640074
+Selection: random_sample
+
+LEFT CONVERSATION
+Turn 1: شخص ما كان مسرعاً على الطريق ودخلت في حادث معهم، سيارتي كانت متراكمة بسبب إهمالهم
+Turn 2: هذا مزعج حقاً هل سيغطيه تأمينك؟
+Turn 3: نعم، ولكن ليس بقدر قيمة السيارة ولم يكن وضعاً ممتعاً
+Turn 4: التعامل مع حادث هو أحد أكثر الأمور تفاقماً
+
+RIGHT CONVERSATION
+Turn 1: I totaled my brand new car yesterday.
+Turn 2: Oh wow, That isn't good. Hopefully you had good insurance and that you are ok!
+Turn 3: I do thankfully. It was some kid who didn't have a license. I'm still sad because it was my first car ever.
+Turn 4: Is the kid ok? He won't have his license for a few more years probably now.
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_048
+Left: ar_valid_4508 (validation)
+Right: en_train_24452 (train)
+Type: cross_language
+Similarity: 0.45935100
+Selection: random_sample
+
+LEFT CONVERSATION
+Turn 1: عندما قابلت للوظيفة التي لدي الآن، لم يعطوني إجابة قوية لحوالي شهر بعد المقابلة.
+Turn 2: هذا وقت طويل لتتسكعي فيه أنا آسف لأنكِ تحملتِ ذلك لمدة شهر
+Turn 3: حسناً، لكن كان عليّ أن أزعجهم لأتأكد أنهم لم يتخلوا عني
+Turn 4: حسناً، على الأقل تلك القصة كانت لها نهاية سعيدة كان من الممكن أن تصبح أسوأ بكثير
+
+RIGHT CONVERSATION
+Turn 1: I thought my job interview went well last week but I just found out I didn't get the job.
+Turn 2: That sucks.
+Turn 3: Yea I was a little bummed out.
+Turn 4: I know how you feel. Keep your head up. Start putting out more applicaitons.
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_049
+Left: ar_train_19294 (train)
+Right: en_valid_2067 (validation)
+Type: cross_language
+Similarity: 0.48064572
+Selection: random_sample
+
+LEFT CONVERSATION
+Turn 1: لم أكن في أفضل مزاج اليوم.
+Turn 2: يؤسفني سماع ذلك هل هناك خطب ما؟
+Turn 3: الكثير من الأشياء، أعتقد أنها تظهر في جعل كل شيء يثير أعصابي آمل أن أشعر بتحسن غداً لأنني أكره أن أكون في مزاج سيء أبداً
+Turn 4: الأشياء الصغيرة تتراكم أحياناً أتمنى أن تشعر بتحسن أيضاً
+Turn 5: شكراً لك، أنا أحاول
+
+RIGHT CONVERSATION
+Turn 1: Today is a weird day, I'm just feeling so emotional.
+Turn 2: I'm sorry to hear that. Do you mind if I ask what happened today to make it so weird?
+Turn 3: It's not a bad feeling so dont be sorry, It happens every now and then, Just makes me realise how grateful i am to be alive.
+Turn 4: Oh, I see. I think I kind of understand. It at least sounds like you're a really self-aware person, And appreciative of the small things, And that you have decent perspective on things. The emotions might be difficult to deal with, But at least there are some positives there for you to take stock of.
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_050
+Left: ar_valid_4048 (validation)
+Right: en_train_30196 (train)
+Type: cross_language
+Similarity: 0.45224580
+Selection: random_sample
+
+LEFT CONVERSATION
+Turn 1: لم نذهب للشاطئ منذ سنوات وكنا نريد حقاً أن نعود للعطلة لقد كنا قادرين على ذلك منذ عدة أسابيع مضت وكان ذلك رائعاً لقد كنت مبتهجاً
+Turn 2: يا رجل، الشاطيء دائماً يبدو لطيفاً
+Turn 3: كان الطقس مثالياً في معظم الأوقات وكنا قادرين على الاسترخاء والاستمتاع به كثيراً
+Turn 4: هذا يبدو كأنه كان جميلاً
+
+RIGHT CONVERSATION
+Turn 1: Last year I hardly could hide my impatience to go on vacation.
+Turn 2: I bet! Did it turn out nice?
+Turn 3: Yes, I had a good time.
+Turn 4: That's good... I can't wait for my vacation!
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_051
+Left: ar_train_29624 (train)
+Right: ar_valid_4083 (validation)
+Type: same_language
+Similarity: 0.49993256
+Selection: highest_score
+
+LEFT CONVERSATION
+Turn 1: كان يوم أمس أول مرة لي في حانة الكاريوكي. بدأت أشعر بالتوتر عندما ظل أصدقائي يخبرونني أنه يجب أن أذهب على المسرح لأؤدي.
+Turn 2: لا أحب أن أؤدي أمام الناس أيضاً، هل رفضت؟
+Turn 3: لا، انتهى بي الأمر بالمضي قدماً في ذلك، كنت قلقاً من أن يسخروا مني في البداية لأن غنائي فظيع، لكن أعتقد أن الجميع كان ثملاً جداً ليهتموا.
+Turn 4: يمكنك أن تكون سيئاً كما تريد هناك فقط يهم إذا كنت تستمتع
+
+RIGHT CONVERSATION
+Turn 1: ذهبت إلى مهرجان موسيقي للمعادن الثقيلة في لاس فيغاس منذ بضع سنوات مضت! لقد استمتعت، ولكن لأكون صادقاً، كان قليلاً من العجلات العاطفية.
+Turn 2: أوه، أنا لا أَعْرفُ لِماذا الحفلات تَجْعلُني أَشْعرُ قليلاً عاطفي.
+Turn 3: أعتقد أن هذا لأن الجميع يمكنهم التواصل عندما يتعلق الأمر بالموسيقى الحية، صديقتي انفصلت عني في اليوم الثاني، لكن كان علينا البقاء في نفس الغرفة.
+Turn 4: لا بد أن ذلك كان فظيعاً أنا آسفة جداً لأنكِ فعلتِ ذلك
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_052
+Left: ar_train_15588 (train)
+Right: ar_valid_5379 (validation)
+Type: same_language
+Similarity: 0.49991554
+Selection: highest_score
+
+LEFT CONVERSATION
+Turn 1: لقد أقرضني جاري سيارة "بي إم دبليو" الجديدة لأستخدمها بينما سيارتي في المحل
+Turn 2: كان هذا لطفاً منه، هل وضعت فيه غازاً؟
+Turn 3: بالتأكيد فعلت واحتفظت به جيداً ونظيفاً
+Turn 4: هل دفعته بسرعة؟
+
+RIGHT CONVERSATION
+Turn 1: أنا شاكرة أنني كنت قادراً على إصلاح إطاري قبل أن ينفجر في سيارتي
+Turn 2: من حسن الحظ أنك فعلت ذلك في الوقت المناسب!
+Turn 3: حسناً، لقد أمسكته تماماً كما حدث وأحضرته إلى المتجر، لم يكلف بقدر ما ظننت أنه سيكلف أيضاً.
+Turn 4: يبدو أنّها نجحت كثيراً بالنسبة لك!
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_053
+Left: en_train_9353 (train)
+Right: en_valid_159 (validation)
+Type: same_language
+Similarity: 0.49991313
+Selection: highest_score
+
+LEFT CONVERSATION
+Turn 1: Hello, IBA Bank, How can I help you?
+Turn 2: Hello, I'd like to talk to someone about making a withdrawal.
+Turn 3: You can withdraw money from your account either over the counter or via the ATM.
+Turn 4: Yes, But the problem is that I have a Savings Account with you, And I need to take some money from that. Do I really have to give 90 days notice if I want my money?
+Turn 5: Actually, You only need to give 7 days notice if you wish to withdraw funds. Of course, You will lose some interest due to the withdrawal.
+Turn 6: That's not a problem. I'll pop in later today to make a formal request. Thanks!
+
+RIGHT CONVERSATION
+Turn 1: Hello, How can I help you today?
+Turn 2: I'd like to withdraw some money from my account.
+Turn 3: Please fill out this slip stating how much you wish to withdraw.
+Turn 4: Well, Actually, It's quite a substantial amount. Here's my Bank Book. Will that cause a problem?
+Turn 5: On your account there is no limit to over the counter withdrawals, It won't cause a problem. Here's your money, 10, 000 RIB. Please count it before you leave.
+Turn 6: Yes, That seems to be all in order. Thanks very much.
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_054
+Left: en_train_28357 (train)
+Right: en_valid_3129 (validation)
+Type: same_language
+Similarity: 0.49989850
+Selection: highest_score
+
+LEFT CONVERSATION
+Turn 1: I knew I was going to pass my bartender test last month. I studied so hard.
+Turn 2: Congratulations. Sounds like you aced it.
+Turn 3: I did pretty well so thanks.
+Turn 4: I bet you will make a great bartender, Maybe one of these days you will hook me up with a free drink.
+
+RIGHT CONVERSATION
+Turn 1: I studied so hard for my bar exam so that I could become a lawyer. I prepared for almost 3 months straight!
+Turn 2: Wow, You're so determined! Did you pass your exam?
+Turn 3: I did pass! It was a rough 3 months, But once I got there, I felt like I was ready.
+Turn 4: Yay! Congrats! That's really awesome. You should be proud of yourself.
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_055
+Left: ar_train_18843 (train)
+Right: ar_valid_3717 (validation)
+Type: same_language
+Similarity: 0.49988163
+Selection: highest_score
+
+LEFT CONVERSATION
+Turn 1: أخرجت القمامة بالأمس والحقيبة انفجرت عليّ
+Turn 2: هذا ليس جيداً ماذا فعلت؟
+Turn 3: لقد فزعت وتركتها في طريقي لم أشعر بهذا الإشمئزاز في حياتي
+Turn 4: يمكنني التخيل، سأفعل نفس الشيء على الأرجح
+
+RIGHT CONVERSATION
+Turn 1: شعرت بالخيانة عندما قبلت صديقتي رجلاً آخر في حفلة
+Turn 2: لا، كان يجب أن يمتص هذا لك ماذا فعلت؟
+Turn 3: لا شيء، كانت ثملة، لذا تركت الأمر ما زلت أشعر بخيبة أمل
+Turn 4: كما يجب أن تفعل، ستزول، لا تقلق.
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_056
+Left: ar_train_17719 (train)
+Right: ar_valid_2557 (validation)
+Type: same_language
+Similarity: 0.45302080
+Selection: random_sample
+
+LEFT CONVERSATION
+Turn 1: أشعر بالغضب الشديد عندما أخسر أي شكل من أشكال اللعبة
+Turn 2: أنا أيضاً، أحب أن أفوز، أعتقد أن هذا يجعلني تنافسياً.
+Turn 3: لا أعرف إن كانت ميزة جيدة لكن لا أستطيع هزها
+Turn 4: إنّه أمر جيّد، إنّه يعطيك ميزة.
+
+RIGHT CONVERSATION
+Turn 1: ذهبت إلى الكازينو مع أخي والشيء الوحيد الذي يمكنه فعله هو الفوز الشيء الوحيد الذي يمكنني فعله هو الخسارة
+Turn 2: هذا يبدو كنوع من المشاكل، على أمل أنّك لم تخسر الكثير.
+Turn 3: لا، أنا حذرة قليلاً عندما أخرج إلى هناك سيكون من اللطيف أن أشارك في الفوز
+Turn 4: أجل، لكنّه شيء جيّد أن أسمع أنّك لم تخسر الكثير، بعض الناس وضعوا كلّ المال على المحكّ.
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_057
+Left: en_train_22473 (train)
+Right: en_valid_2321 (validation)
+Type: same_language
+Similarity: 0.46140945
+Selection: random_sample
+
+LEFT CONVERSATION
+Turn 1: My kids have been gone for a week on vacation with my parents. They are going to be gone for another week.
+Turn 2: Are you happy or sad about it? I mean on one hand you have all that time to yourself but at the same time I'm sure you miss them.
+Turn 3: It has been too long and I miss them too much now. It is way too quiet around here.
+Turn 4: I know what you mean, I feel that way every time my kids go to their grandparents house too.
+
+RIGHT CONVERSATION
+Turn 1: I was storing all of my old photos on my new external hard drive yesterday. It made me wish I could go back and time and see some relatives again.
+Turn 2: I usually love the trips down memory lane, But the sad side of it are the ones who are no longer around. I'm sorry.
+Turn 3: It's bittersweet! Nice to see their faces again, But sad to miss them.
+Turn 4: I'm right there with you. It makes you shed a tear sometimes too.
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_058
+Left: en_train_22451 (train)
+Right: en_valid_5183 (validation)
+Type: same_language
+Similarity: 0.47771084
+Selection: random_sample
+
+LEFT CONVERSATION
+Turn 1: I have a pearl bracelet that I wear on special occasions that I inherited when my grandmother passed away. It always makes me remember her when I wear it.
+Turn 2: I bet it's beautiful! Did she wear it often?
+Turn 3: Thank you! They really are. Yes she did, She loved her jewelry.
+Turn 4: You're so lucky to have that to remember her by.
+
+RIGHT CONVERSATION
+Turn 1: I recently dug up a necklace my grandmother gave me when I was young for a birthday. I hadn't seen it in years.
+Turn 2: Oh my.. That must have been very sad. I can't even imagine how you must have felt.
+Turn 3: Yeah, She passed more than five years ago and I had forgotten all about it. It brought back so many memories though!
+Turn 4: I'm so sorry.! But I'm really glad you've got those pleasant memories and thememento to hold on to so you can remember her fondly.
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_059
+Left: en_train_22770 (train)
+Right: en_valid_5009 (validation)
+Type: same_language
+Similarity: 0.45936292
+Selection: random_sample
+
+LEFT CONVERSATION
+Turn 1: I was visiting a high school for my job recently and I slipped and fell in the hallway with many students watching.
+Turn 2: Oh I'm sorry. I hope you weren't hurt!
+Turn 3: Just my pride! It was so embarrassing! There were definitely some giggles.
+Turn 4: That's okay. It happens to everyone!
+Turn 5: I had to go home and have a glass of wine to shake the humiliation!
+
+RIGHT CONVERSATION
+Turn 1: I slipped and feel at work the other day. Several people saw it. I wanted to just crawl in a hole and hide afterwards.
+Turn 2: Oh dear that's embarrassing! I hope you didn't hurt yourself.
+Turn 3: Just my pride.
+Turn 4: Oh ha! I guess that's painful!
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: ORG_060
+Left: en_train_27282 (train)
+Right: en_valid_3718 (validation)
+Type: same_language
+Similarity: 0.47273960
+Selection: random_sample
+
+LEFT CONVERSATION
+Turn 1: My boyfriend proposed last night!!.
+Turn 2: Congratulations! That's awesome! How long have you two been together?
+Turn 3: 10 years lol!!!!Took him long enough hahaha.
+Turn 4: Hah! That is a long time! That's so exciting for you though. I hope wedding planning goes well and is super fun for you!
+
+RIGHT CONVERSATION
+Turn 1: I was in total shock the night my fiance proposed to me at a concert.
+Turn 2: That sounds like a great place to propose! How did it go?
+Turn 3: They started playing one of our special songs and the next think I knew he was down on one knee. I said yes, Of course!
+Turn 4: That's so heartwarming! I hope your relationship works out very well!
+
+Review label: PENDING
+Review reason: PENDING

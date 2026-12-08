@@ -1,0 +1,194 @@
+===========================================================================
+ANEES V1.0 - LEAKAGE ROOT CAUSE AUDIT
+===========================================================================
+Date: 2026-12-08 15:01:50.330454
+
+1. MANIFEST INTEGRITY
+Embedding records: 120,956
+Final split records: 109,622
+Final split distribution: Counter({'train': 91193, 'validation': 9215, 'test': 9214})
+
+2. TARGET CONVERSATION INVESTIGATION
+
+------------------------------------------------------------
+Conversation ID: en_valid_7338
+Embedding manifest:
+{
+  "global_index": "118717",
+  "conversation_id": "en_valid_7338",
+  "language": "en",
+  "original_split": "valid",
+  "original_index": "7338",
+  "shard_index": "231",
+  "local_index": "445"
+}
+Final split manifest:
+{
+  "global_index": "118717",
+  "conversation_id": "en_valid_7338",
+  "language": "en",
+  "original_split": "valid",
+  "original_index": "7338",
+  "shard_index": "231",
+  "local_index": "445",
+  "final_split": "validation",
+  "group_id": "57950.0"
+}
+Complete original conversation:
+Turn 1: Hi. I just got done eating vanilla ice cream. No self control with it. You?
+Turn 2: I'm the same way with rap.
+Turn 3: Rap is cool. My cats like it, Both of them.
+Turn 4: I produce rap for people.
+Turn 5: Maybe you could make a rap about my 1000 hats. I'm a collector.
+Turn 6: Sure while riding in my honda civic.
+Turn 7: When you finish that you could make a rap about my 1992 olympic gold.
+Turn 8: Then we can celebrate with pizza.
+Turn 9: Yum! And vanilla ice cream.
+Turn 10: Right is it not the best?
+Turn 11: Sure is. It is right up there with winter. Love winter.
+Turn 12: It is a great time of year.
+Turn 13: So do you have other hobbies?
+Turn 14: I play the piano sometimes.
+Turn 15: I love piano music. Do you play jazz?
+
+------------------------------------------------------------
+Conversation ID: ar_valid_7339
+Embedding manifest:
+{
+  "global_index": "57950",
+  "conversation_id": "ar_valid_7339",
+  "language": "ar",
+  "original_split": "valid",
+  "original_index": "7339",
+  "shard_index": "113",
+  "local_index": "94"
+}
+Final split manifest:
+{
+  "global_index": "57950",
+  "conversation_id": "ar_valid_7339",
+  "language": "ar",
+  "original_split": "valid",
+  "original_index": "7339",
+  "shard_index": "113",
+  "local_index": "94",
+  "final_split": "validation",
+  "group_id": "57950.0"
+}
+Complete original conversation:
+Turn 1: مرحباً، لقد انتهيت لتوي من أكل آيس كريم الفانيليا لا تحكم في نفسك به، وأنت؟
+Turn 2: أَنا نفس الطريقِ مَع الرابِ.
+Turn 3: "الراب" رائع، قططي تحبها، كلاهما.
+Turn 4: أنا أنتج الراب للناس.
+Turn 5: ربّما يمكنك أن تُغني أغنية عن قبّعاتي الـ 1000، أنا جامع.
+Turn 6: متأكد بينما كنت أركب في حضارتي
+Turn 7: عندما تنتهي من ذلك يمكنك أن تجعل الراب حول الذهب الأوليمبي لعام 1992 الخاص بي.
+Turn 8: ثم يمكننا أن نحتفل مع البيتزا
+Turn 9: والآيس كريم الفاني
+Turn 10: أليس هذا هو الأفضل؟
+Turn 11: بالتأكيد، إنه هناك مع الشتاء، وحب الشتاء
+Turn 12: إنه وقت عظيم من السنة.
+Turn 13: إذاً هل لديك هوايات أخرى؟
+Turn 14: أعزف البيانو أحياناً
+Turn 15: أحب موسيقى البيانو هل تلعب الجاز؟
+
+Target global indices: (57950, 118717)
+
+3. ORIGINAL CANDIDATE RETRIEVAL
+Total candidate pairs: 928,854
+Target pair retrieved: True
+
+4. EXISTING SIMILARITY SCORES
+Total scored pairs: 928,854
+
+Target pair score records:
+[
+  {
+    "left_index": "57950",
+    "right_index": "118717",
+    "ordered_similarity": "0.8542969",
+    "pair_type": "cross_language",
+    "split_relation": "validation_validation"
+  }
+]
+
+Cross-split score distribution:
+test vs train | cross_language | 0.35-0.40 | 11,756
+test vs train | cross_language | 0.40-0.45 | 4,929
+test vs train | cross_language | 0.45-0.50 | 1,623
+test vs train | cross_language | <0.35 | 127,589
+test vs train | same_language | 0.35-0.40 | 7,448
+test vs train | same_language | 0.40-0.45 | 3,521
+test vs train | same_language | 0.45-0.50 | 1,487
+test vs train | same_language | <0.35 | 57,749
+test vs validation | cross_language | 0.35-0.40 | 8,326
+test vs validation | cross_language | 0.40-0.45 | 3,223
+test vs validation | cross_language | 0.45-0.50 | 744
+test vs validation | cross_language | <0.35 | 111,601
+test vs validation | same_language | 0.35-0.40 | 6,039
+test vs validation | same_language | 0.40-0.45 | 2,751
+test vs validation | same_language | 0.45-0.50 | 934
+test vs validation | same_language | <0.35 | 58,082
+train vs validation | cross_language | 0.35-0.40 | 13,369
+train vs validation | cross_language | 0.40-0.45 | 7,401
+train vs validation | cross_language | 0.45-0.50 | 3,181
+train vs validation | cross_language | <0.35 | 112,608
+train vs validation | same_language | 0.35-0.40 | 7,779
+train vs validation | same_language | 0.40-0.45 | 4,714
+train vs validation | same_language | 0.45-0.50 | 2,423
+train vs validation | same_language | <0.35 | 50,537
+
+Remaining cross-split pairs at >=0.50:
+None detected among existing scored pairs.
+
+High-risk examples:
+[]
+
+5. EMBEDDING SHARD STRUCTURE
+Available shards: 237
+
+Embedding configuration:
+{
+    "dataset_fingerprint": "e2bbe85e12b6bddbf3f1d46b693acf9b2b10dcf6d668fc7cefeb4d5efe31dfc0",
+    "conversation_count": 120956,
+    "model_name": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "embedding_dimension": 384,
+    "maximum_sequence_length": 128,
+    "shard_size": 512,
+    "prefix_turns": 3,
+    "pooling_method": "normalized_mean_turn_embeddings"
+}
+
+Shard: shard_0000.npz
+Keys: ['conversation_ids', 'prefix_embeddings', 'pooled_embeddings', 'turn_embeddings', 'turn_offsets']
+conversation_ids | shape=(512,) | dtype=<U14
+prefix_embeddings | shape=(512, 384) | dtype=float32
+pooled_embeddings | shape=(512, 384) | dtype=float32
+turn_embeddings | shape=(4068, 384) | dtype=float16
+turn_offsets | shape=(513,) | dtype=int32
+
+Shard: shard_0113.npz
+Keys: ['conversation_ids', 'prefix_embeddings', 'pooled_embeddings', 'turn_embeddings', 'turn_offsets']
+conversation_ids | shape=(512,) | dtype=<U13
+prefix_embeddings | shape=(512, 384) | dtype=float32
+pooled_embeddings | shape=(512, 384) | dtype=float32
+turn_embeddings | shape=(7117, 384) | dtype=float16
+turn_offsets | shape=(513,) | dtype=int32
+
+Shard: shard_0231.npz
+Keys: ['conversation_ids', 'prefix_embeddings', 'pooled_embeddings', 'turn_embeddings', 'turn_offsets']
+conversation_ids | shape=(512,) | dtype=<U13
+prefix_embeddings | shape=(512, 384) | dtype=float32
+pooled_embeddings | shape=(512, 384) | dtype=float32
+turn_embeddings | shape=(6540, 384) | dtype=float16
+turn_offsets | shape=(513,) | dtype=int32
+
+6. PRELIMINARY ROOT CAUSE
+Target reached the original threshold.
+Inspect grouping and final split assignment.
+
+Diagnosis assumes the target pair is a true match.
+Translation equivalence requires separate review.
+
+AUDIT COMPLETE
+No original project assets modified.

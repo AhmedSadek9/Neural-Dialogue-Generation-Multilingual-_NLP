@@ -1,0 +1,1160 @@
+================================================================================
+MULTILINGUAL DIALOGUE GENERATION
+FULL LOCAL PROJECT INVENTORY
+================================================================================
+Project: C:\Users\hanaa\Downloads\Multilingual_Dialogue_Generation\Multilingual_Dialogue_Generation
+Date: 2026-12-08 14:50:19.118021
+
+================================================================================
+1. COMPLETE DIRECTORY STRUCTURE
+================================================================================
+[DIR] Multilingual_Dialogue_Generation/
+    [FILE] Hana_Technical_Progress_Documentation_Full_Training_Final_Evaluation_Updated.md | 0.1822 MiB | 2026-12-07 04:08:55
+    [FILE] requirements.txt | 0.0023 MiB | 2026-12-06 14:29:21
+    [DIR] checkpoints/
+        [DIR] seq2seq/
+    [DIR] data/
+        [DIR] processed/
+            [DIR] anees_v1/
+                [FILE] dataset_metadata.json | 0.0018 MiB | 2026-12-08 13:54:35
+                [FILE] dataset_metadata_original.json | 0.0014 MiB | 2026-12-08 13:54:35
+                [FILE] extraction_summary.csv | 0.0003 MiB | 2026-12-08 13:54:35
+                [FILE] final_sample_summary.csv | 0.0001 MiB | 2026-12-08 13:54:35
+                [FILE] test.jsonl | 31.7490 MiB | 2026-12-08 13:54:35
+                [FILE] train.jsonl | 234.4929 MiB | 2026-12-08 13:54:37
+                [FILE] validation.jsonl | 29.1269 MiB | 2026-12-08 13:54:36
+        [DIR] raw/
+            [DIR] anees/
+                [FILE] README.md | 0.0028 MiB | 2026-12-06 14:59:07
+                [DIR] dataset/
+                    [DIR] ar/
+                        [FILE] train_ids.json | 31.9003 MiB | 2026-12-06 14:59:07
+                        [FILE] train_utters.json | 38.9372 MiB | 2026-12-06 14:59:07
+                        [FILE] valid_ids.json | 5.8285 MiB | 2026-12-06 14:59:07
+                        [FILE] valid_utters.json | 7.1512 MiB | 2026-12-06 14:59:08
+                    [DIR] en/
+                        [FILE] train_ids.json | 34.0235 MiB | 2026-12-06 14:59:08
+                        [FILE] train_utters.json | 26.7864 MiB | 2026-12-06 14:59:09
+                        [FILE] valid_ids.json | 6.2469 MiB | 2026-12-06 14:59:09
+                        [FILE] valid_utters.json | 4.9354 MiB | 2026-12-06 14:59:10
+    [DIR] embeddings/
+        [DIR] full_dataset_v1/
+            [FILE] config.json | 0.0004 MiB | 2026-12-08 13:54:49
+            [FILE] shard_0000.npz | 4.5101 MiB | 2026-12-08 13:54:48
+            [FILE] shard_0001.npz | 4.5943 MiB | 2026-12-08 13:54:48
+            [FILE] shard_0002.npz | 3.6443 MiB | 2026-12-08 13:54:51
+            [FILE] shard_0003.npz | 3.2686 MiB | 2026-12-08 13:54:50
+            [FILE] shard_0004.npz | 3.3206 MiB | 2026-12-08 13:54:51
+            [FILE] shard_0005.npz | 3.2628 MiB | 2026-12-08 13:54:51
+            [FILE] shard_0006.npz | 3.2525 MiB | 2026-12-08 13:54:51
+            [FILE] shard_0007.npz | 3.2430 MiB | 2026-12-08 13:54:50
+            [FILE] shard_0008.npz | 3.2796 MiB | 2026-12-08 13:54:50
+            [FILE] shard_0009.npz | 3.2628 MiB | 2026-12-08 13:54:50
+            [FILE] shard_0010.npz | 3.2173 MiB | 2026-12-08 13:54:50
+            [FILE] shard_0011.npz | 3.2935 MiB | 2026-12-08 13:54:51
+            [FILE] shard_0012.npz | 3.2291 MiB | 2026-12-08 13:54:50
+            [FILE] shard_0013.npz | 3.2811 MiB | 2026-12-08 13:54:51
+            [FILE] shard_0014.npz | 3.2701 MiB | 2026-12-08 13:54:49
+            [FILE] shard_0015.npz | 3.2693 MiB | 2026-12-08 13:54:50
+            [FILE] shard_0016.npz | 3.2298 MiB | 2026-12-08 13:54:50
+            [FILE] shard_0017.npz | 3.2093 MiB | 2026-12-08 13:54:50
+            [FILE] shard_0018.npz | 3.1646 MiB | 2026-12-08 13:54:51
+            [FILE] shard_0019.npz | 3.2335 MiB | 2026-12-08 13:54:49
+            [FILE] shard_0020.npz | 3.2503 MiB | 2026-12-08 13:54:49
+            [FILE] shard_0021.npz | 3.2408 MiB | 2026-12-08 13:54:49
+            [FILE] shard_0022.npz | 3.1844 MiB | 2026-12-08 13:54:51
+            [FILE] shard_0023.npz | 3.2730 MiB | 2026-12-08 13:54:50
+            [FILE] shard_0024.npz | 3.2379 MiB | 2026-12-08 13:54:49
+            [FILE] shard_0025.npz | 3.2313 MiB | 2026-12-08 13:54:50
+            [FILE] shard_0026.npz | 3.3228 MiB | 2026-12-08 13:54:49
+            [FILE] shard_0027.npz | 3.2386 MiB | 2026-12-08 13:54:49
+            [FILE] shard_0028.npz | 3.2628 MiB | 2026-12-08 13:54:50
+            [FILE] shard_0029.npz | 3.2188 MiB | 2026-12-08 13:54:50
+            [FILE] shard_0030.npz | 3.2232 MiB | 2026-12-08 13:54:50
+            [FILE] shard_0031.npz | 3.1609 MiB | 2026-12-08 13:54:49
+            [FILE] shard_0032.npz | 3.2452 MiB | 2026-12-08 13:54:50
+            [FILE] shard_0033.npz | 3.2254 MiB | 2026-12-08 13:54:51
+            [FILE] shard_0034.npz | 3.3118 MiB | 2026-12-08 13:54:49
+            [FILE] shard_0035.npz | 3.3550 MiB | 2026-12-08 13:54:51
+            [FILE] shard_0036.npz | 3.3616 MiB | 2026-12-08 13:54:50
+            [FILE] shard_0037.npz | 3.3499 MiB | 2026-12-08 13:54:49
+            [FILE] shard_0038.npz | 3.2518 MiB | 2026-12-08 13:54:48
+            [FILE] shard_0039.npz | 3.2532 MiB | 2026-12-08 13:54:49
+            [FILE] shard_0040.npz | 3.2789 MiB | 2026-12-08 13:54:50
+            [FILE] shard_0041.npz | 3.2928 MiB | 2026-12-08 13:54:49
+            [FILE] shard_0042.npz | 3.2906 MiB | 2026-12-08 13:54:51
+            [FILE] shard_0043.npz | 3.2737 MiB | 2026-12-08 13:54:51
+            [FILE] shard_0044.npz | 6.0276 MiB | 2026-12-08 13:54:48
+            [FILE] shard_0045.npz | 6.4942 MiB | 2026-12-08 13:54:49
+            [FILE] shard_0046.npz | 6.4700 MiB | 2026-12-08 13:54:44
+            [FILE] shard_0047.npz | 6.4114 MiB | 2026-12-08 13:54:47
+            [FILE] shard_0048.npz | 6.4817 MiB | 2026-12-08 13:54:50
+            [FILE] shard_0049.npz | 6.4583 MiB | 2026-12-08 13:54:50
+            [FILE] shard_0050.npz | 6.4444 MiB | 2026-12-08 13:54:51
+            [FILE] shard_0051.npz | 6.5162 MiB | 2026-12-08 13:54:46
+            [FILE] shard_0052.npz | 6.5147 MiB | 2026-12-08 13:54:49
+            [FILE] shard_0053.npz | 6.4481 MiB | 2026-12-08 13:54:46
+            [FILE] shard_0054.npz | 6.4239 MiB | 2026-12-08 13:54:47
+            [FILE] shard_0055.npz | 6.4459 MiB | 2026-12-08 13:54:46
+            [FILE] shard_0056.npz | 6.4634 MiB | 2026-12-08 13:54:45
+            [FILE] shard_0057.npz | 6.4817 MiB | 2026-12-08 13:54:50
+            [FILE] shard_0058.npz | 6.4517 MiB | 2026-12-08 13:54:46
+            [FILE] shard_0059.npz | 6.4459 MiB | 2026-12-08 13:54:49
+            [FILE] shard_0060.npz | 6.4708 MiB | 2026-12-08 13:54:45
+            [FILE] shard_0061.npz | 6.3660 MiB | 2026-12-08 13:54:47
+            [FILE] shard_0062.npz | 6.4971 MiB | 2026-12-08 13:54:46
+            [FILE] shard_0063.npz | 6.1470 MiB | 2026-12-08 13:54:45
+            [FILE] shard_0064.npz | 6.1902 MiB | 2026-12-08 13:54:45
+            [FILE] shard_0065.npz | 6.1126 MiB | 2026-12-08 13:54:48
+            [FILE] shard_0066.npz | 6.1514 MiB | 2026-12-08 13:54:48
+            [FILE] shard_0067.npz | 6.1251 MiB | 2026-12-08 13:54:48
+            [FILE] shard_0068.npz | 6.0980 MiB | 2026-12-08 13:54:44
+            [FILE] shard_0069.npz | 6.1360 MiB | 2026-12-08 13:54:44
+            [FILE] shard_0070.npz | 6.1470 MiB | 2026-12-08 13:54:44
+            [FILE] shard_0071.npz | 6.1104 MiB | 2026-12-08 13:54:46
+            [FILE] shard_0072.npz | 6.1045 MiB | 2026-12-08 13:54:48
+            [FILE] shard_0073.npz | 6.1104 MiB | 2026-12-08 13:54:46
+            [FILE] shard_0074.npz | 6.1089 MiB | 2026-12-08 13:54:45
+            [FILE] shard_0075.npz | 6.1148 MiB | 2026-12-08 13:54:48
+            [FILE] shard_0076.npz | 6.1426 MiB | 2026-12-08 13:54:49
+            [FILE] shard_0077.npz | 6.1580 MiB | 2026-12-08 13:54:45
+            [FILE] shard_0078.npz | 6.2181 MiB | 2026-12-08 13:54:44
+            [FILE] shard_0079.npz | 6.1500 MiB | 2026-12-08 13:54:44
+            [FILE] shard_0080.npz | 6.3770 MiB | 2026-12-08 13:54:44
+            [FILE] shard_0081.npz | 6.2752 MiB | 2026-12-08 13:54:46
+            [FILE] shard_0082.npz | 6.3243 MiB | 2026-12-08 13:54:47
+            [FILE] shard_0083.npz | 6.3389 MiB | 2026-12-08 13:54:49
+            [FILE] shard_0084.npz | 6.3470 MiB | 2026-12-08 13:54:49
+            [FILE] shard_0085.npz | 6.3213 MiB | 2026-12-08 13:54:43
+            [FILE] shard_0086.npz | 6.3462 MiB | 2026-12-08 13:54:43
+            [FILE] shard_0087.npz | 6.2474 MiB | 2026-12-08 13:54:42
+            [FILE] shard_0088.npz | 6.3616 MiB | 2026-12-08 13:54:48
+            [FILE] shard_0089.npz | 6.2649 MiB | 2026-12-08 13:54:43
+            [FILE] shard_0090.npz | 4.8067 MiB | 2026-12-08 13:54:43
+            [FILE] shard_0091.npz | 4.4503 MiB | 2026-12-08 13:54:47
+            [FILE] shard_0092.npz | 4.5608 MiB | 2026-12-08 13:54:43
+            [FILE] shard_0093.npz | 4.5052 MiB | 2026-12-08 13:54:42
+            [FILE] shard_0094.npz | 4.5403 MiB | 2026-12-08 13:54:42
+            [FILE] shard_0095.npz | 4.4715 MiB | 2026-12-08 13:54:42
+            [FILE] shard_0096.npz | 4.5572 MiB | 2026-12-08 13:54:42
+            [FILE] shard_0097.npz | 4.5264 MiB | 2026-12-08 13:54:47
+            [FILE] shard_0098.npz | 4.5777 MiB | 2026-12-08 13:54:47
+            [FILE] shard_0099.npz | 4.4019 MiB | 2026-12-08 13:54:42
+            [FILE] shard_0100.npz | 4.5374 MiB | 2026-12-08 13:54:48
+            [FILE] shard_0101.npz | 3.8899 MiB | 2026-12-08 13:54:48
+            [FILE] shard_0102.npz | 3.2784 MiB | 2026-12-08 13:54:45
+            [FILE] shard_0103.npz | 3.3143 MiB | 2026-12-08 13:54:47
+            [FILE] shard_0104.npz | 3.2674 MiB | 2026-12-08 13:54:48
+            [FILE] shard_0105.npz | 3.2754 MiB | 2026-12-08 13:54:44
+            [FILE] shard_0106.npz | 3.2322 MiB | 2026-12-08 13:54:46
+            [FILE] shard_0107.npz | 3.2960 MiB | 2026-12-08 13:54:44
+            [FILE] shard_0108.npz | 3.2982 MiB | 2026-12-08 13:54:48
+            [FILE] shard_0109.npz | 5.7986 MiB | 2026-12-08 13:54:45
+            [FILE] shard_0110.npz | 6.1282 MiB | 2026-12-08 13:54:44
+            [FILE] shard_0111.npz | 6.0162 MiB | 2026-12-08 13:54:42
+            [FILE] shard_0112.npz | 6.1041 MiB | 2026-12-08 13:54:47
+            [FILE] shard_0113.npz | 6.7413 MiB | 2026-12-08 13:54:42
+            [FILE] shard_0114.npz | 6.8028 MiB | 2026-12-08 13:54:42
+            [FILE] shard_0115.npz | 6.3765 MiB | 2026-12-08 13:54:42
+            [FILE] shard_0116.npz | 6.3018 MiB | 2026-12-08 13:54:42
+            [FILE] shard_0117.npz | 5.0667 MiB | 2026-12-08 13:54:48
+            [FILE] shard_0118.npz | 4.5328 MiB | 2026-12-08 13:54:41
+            [FILE] shard_0119.npz | 4.2581 MiB | 2026-12-08 13:54:46
+            [FILE] shard_0120.npz | 3.2935 MiB | 2026-12-08 13:54:44
+            [FILE] shard_0121.npz | 3.3353 MiB | 2026-12-08 13:54:48
+            [FILE] shard_0122.npz | 3.2811 MiB | 2026-12-08 13:54:47
+            [FILE] shard_0123.npz | 3.2576 MiB | 2026-12-08 13:54:51
+            [FILE] shard_0124.npz | 3.2679 MiB | 2026-12-08 13:54:45
+            [FILE] shard_0125.npz | 3.2342 MiB | 2026-12-08 13:54:48
+            [FILE] shard_0126.npz | 3.2906 MiB | 2026-12-08 13:54:43
+            [FILE] shard_0127.npz | 3.2210 MiB | 2026-12-08 13:54:46
+            [FILE] shard_0128.npz | 3.2796 MiB | 2026-12-08 13:54:45
+            [FILE] shard_0129.npz | 3.2525 MiB | 2026-12-08 13:54:44
+            [FILE] shard_0130.npz | 3.2701 MiB | 2026-12-08 13:54:44
+            [FILE] shard_0131.npz | 3.2371 MiB | 2026-12-08 13:54:43
+            [FILE] shard_0132.npz | 3.2774 MiB | 2026-12-08 13:54:45
+            [FILE] shard_0133.npz | 3.2752 MiB | 2026-12-08 13:54:46
+            [FILE] shard_0134.npz | 3.2159 MiB | 2026-12-08 13:54:47
+            [FILE] shard_0135.npz | 3.2100 MiB | 2026-12-08 13:54:46
+            [FILE] shard_0136.npz | 3.1778 MiB | 2026-12-08 13:54:45
+            [FILE] shard_0137.npz | 3.2957 MiB | 2026-12-08 13:54:44
+            [FILE] shard_0138.npz | 3.2291 MiB | 2026-12-08 13:54:44
+            [FILE] shard_0139.npz | 3.2173 MiB | 2026-12-08 13:54:44
+            [FILE] shard_0140.npz | 3.1910 MiB | 2026-12-08 13:54:45
+            [FILE] shard_0141.npz | 3.2818 MiB | 2026-12-08 13:54:46
+            [FILE] shard_0142.npz | 3.2335 MiB | 2026-12-08 13:54:45
+            [FILE] shard_0143.npz | 3.2891 MiB | 2026-12-08 13:54:42
+            [FILE] shard_0144.npz | 3.2554 MiB | 2026-12-08 13:54:44
+            [FILE] shard_0145.npz | 3.2386 MiB | 2026-12-08 13:54:42
+            [FILE] shard_0146.npz | 3.2906 MiB | 2026-12-08 13:54:46
+            [FILE] shard_0147.npz | 3.1946 MiB | 2026-12-08 13:54:43
+            [FILE] shard_0148.npz | 3.1888 MiB | 2026-12-08 13:54:45
+            [FILE] shard_0149.npz | 3.2137 MiB | 2026-12-08 13:54:44
+            [FILE] shard_0150.npz | 3.2122 MiB | 2026-12-08 13:54:43
+            [FILE] shard_0151.npz | 3.2701 MiB | 2026-12-08 13:54:43
+            [FILE] shard_0152.npz | 3.3484 MiB | 2026-12-08 13:54:43
+            [FILE] shard_0153.npz | 3.3060 MiB | 2026-12-08 13:54:46
+            [FILE] shard_0154.npz | 3.4195 MiB | 2026-12-08 13:54:45
+            [FILE] shard_0155.npz | 3.2920 MiB | 2026-12-08 13:54:42
+            [FILE] shard_0156.npz | 3.2730 MiB | 2026-12-08 13:54:47
+            [FILE] shard_0157.npz | 3.2108 MiB | 2026-12-08 13:54:42
+            [FILE] shard_0158.npz | 3.3279 MiB | 2026-12-08 13:54:45
+            [FILE] shard_0159.npz | 3.2994 MiB | 2026-12-08 13:54:42
+            [FILE] shard_0160.npz | 3.2400 MiB | 2026-12-08 13:54:44
+            [FILE] shard_0161.npz | 3.7337 MiB | 2026-12-08 13:54:45
+            [FILE] shard_0162.npz | 6.4612 MiB | 2026-12-08 13:54:41
+            [FILE] shard_0163.npz | 6.5015 MiB | 2026-12-08 13:54:41
+            [FILE] shard_0164.npz | 6.4532 MiB | 2026-12-08 13:54:40
+            [FILE] shard_0165.npz | 6.4634 MiB | 2026-12-08 13:54:43
+            [FILE] shard_0166.npz | 6.4422 MiB | 2026-12-08 13:54:43
+            [FILE] shard_0167.npz | 6.4605 MiB | 2026-12-08 13:54:43
+            [FILE] shard_0168.npz | 6.4576 MiB | 2026-12-08 13:54:40
+            [FILE] shard_0169.npz | 6.5484 MiB | 2026-12-08 13:54:41
+            [FILE] shard_0170.npz | 6.4546 MiB | 2026-12-08 13:54:40
+            [FILE] shard_0171.npz | 6.4905 MiB | 2026-12-08 13:54:43
+            [FILE] shard_0172.npz | 6.4261 MiB | 2026-12-08 13:54:41
+            [FILE] shard_0173.npz | 6.4290 MiB | 2026-12-08 13:54:40
+            [FILE] shard_0174.npz | 6.4664 MiB | 2026-12-08 13:54:40
+            [FILE] shard_0175.npz | 6.4759 MiB | 2026-12-08 13:54:40
+            [FILE] shard_0176.npz | 6.4642 MiB | 2026-12-08 13:54:41
+            [FILE] shard_0177.npz | 6.4539 MiB | 2026-12-08 13:54:41
+            [FILE] shard_0178.npz | 6.4539 MiB | 2026-12-08 13:54:41
+            [FILE] shard_0179.npz | 6.3733 MiB | 2026-12-08 13:54:40
+            [FILE] shard_0180.npz | 6.5030 MiB | 2026-12-08 13:54:42
+            [FILE] shard_0181.npz | 6.1426 MiB | 2026-12-08 13:54:42
+            [FILE] shard_0182.npz | 6.1895 MiB | 2026-12-08 13:54:40
+            [FILE] shard_0183.npz | 6.1119 MiB | 2026-12-08 13:54:39
+            [FILE] shard_0184.npz | 6.1426 MiB | 2026-12-08 13:54:41
+            [FILE] shard_0185.npz | 6.1390 MiB | 2026-12-08 13:54:39
+            [FILE] shard_0186.npz | 6.1009 MiB | 2026-12-08 13:54:39
+            [FILE] shard_0187.npz | 6.1368 MiB | 2026-12-08 13:54:39
+            [FILE] shard_0188.npz | 6.1529 MiB | 2026-12-08 13:54:39
+            [FILE] shard_0189.npz | 6.1229 MiB | 2026-12-08 13:54:40
+            [FILE] shard_0190.npz | 6.0980 MiB | 2026-12-08 13:54:39
+            [FILE] shard_0191.npz | 6.1295 MiB | 2026-12-08 13:54:39
+            [FILE] shard_0192.npz | 6.1009 MiB | 2026-12-08 13:54:39
+            [FILE] shard_0193.npz | 6.1375 MiB | 2026-12-08 13:54:38
+            [FILE] shard_0194.npz | 6.1353 MiB | 2026-12-08 13:54:39
+            [FILE] shard_0195.npz | 6.1478 MiB | 2026-12-08 13:54:39
+            [FILE] shard_0196.npz | 6.2481 MiB | 2026-12-08 13:54:39
+            [FILE] shard_0197.npz | 6.1404 MiB | 2026-12-08 13:54:39
+            [FILE] shard_0198.npz | 6.3038 MiB | 2026-12-08 13:54:41
+            [FILE] shard_0199.npz | 6.3301 MiB | 2026-12-08 13:54:39
+            [FILE] shard_0200.npz | 6.3309 MiB | 2026-12-08 13:54:43
+            [FILE] shard_0201.npz | 6.3433 MiB | 2026-12-08 13:54:39
+            [FILE] shard_0202.npz | 6.3404 MiB | 2026-12-08 13:54:41
+            [FILE] shard_0203.npz | 6.3331 MiB | 2026-12-08 13:54:39
+            [FILE] shard_0204.npz | 6.3309 MiB | 2026-12-08 13:54:38
+            [FILE] shard_0205.npz | 6.2466 MiB | 2026-12-08 13:54:38
+            [FILE] shard_0206.npz | 6.3961 MiB | 2026-12-08 13:54:38
+            [FILE] shard_0207.npz | 6.2576 MiB | 2026-12-08 13:54:40
+            [FILE] shard_0208.npz | 5.6614 MiB | 2026-12-08 13:54:38
+            [FILE] shard_0209.npz | 4.5608 MiB | 2026-12-08 13:54:38
+            [FILE] shard_0210.npz | 4.4627 MiB | 2026-12-08 13:54:38
+            [FILE] shard_0211.npz | 4.5191 MiB | 2026-12-08 13:54:38
+            [FILE] shard_0212.npz | 4.5521 MiB | 2026-12-08 13:54:38
+            [FILE] shard_0213.npz | 4.4854 MiB | 2026-12-08 13:54:41
+            [FILE] shard_0214.npz | 4.5462 MiB | 2026-12-08 13:54:38
+            [FILE] shard_0215.npz | 4.5257 MiB | 2026-12-08 13:54:41
+            [FILE] shard_0216.npz | 4.5433 MiB | 2026-12-08 13:54:38
+            [FILE] shard_0217.npz | 4.5396 MiB | 2026-12-08 13:54:38
+            [FILE] shard_0218.npz | 4.5447 MiB | 2026-12-08 13:54:38
+            [FILE] shard_0219.npz | 4.3902 MiB | 2026-12-08 13:54:40
+            [FILE] shard_0220.npz | 3.4908 MiB | 2026-12-08 13:54:41
+            [FILE] shard_0221.npz | 3.2652 MiB | 2026-12-08 13:54:40
+            [FILE] shard_0222.npz | 3.3106 MiB | 2026-12-08 13:54:41
+            [FILE] shard_0223.npz | 3.2557 MiB | 2026-12-08 13:54:40
+            [FILE] shard_0224.npz | 3.2733 MiB | 2026-12-08 13:54:40
+            [FILE] shard_0225.npz | 3.2923 MiB | 2026-12-08 13:54:41
+            [FILE] shard_0226.npz | 3.2835 MiB | 2026-12-08 13:54:40
+            [FILE] shard_0227.npz | 4.0108 MiB | 2026-12-08 13:54:37
+            [FILE] shard_0228.npz | 6.0828 MiB | 2026-12-08 13:54:37
+            [FILE] shard_0229.npz | 6.0945 MiB | 2026-12-08 13:54:37
+            [FILE] shard_0230.npz | 6.0228 MiB | 2026-12-08 13:54:38
+            [FILE] shard_0231.npz | 6.3187 MiB | 2026-12-08 13:54:37
+            [FILE] shard_0232.npz | 6.7955 MiB | 2026-12-08 13:54:37
+            [FILE] shard_0233.npz | 6.7310 MiB | 2026-12-08 13:54:37
+            [FILE] shard_0234.npz | 6.3172 MiB | 2026-12-08 13:54:38
+            [FILE] shard_0235.npz | 6.2989 MiB | 2026-12-08 13:54:37
+            [FILE] shard_0236.npz | 1.2647 MiB | 2026-12-08 13:54:37
+    [DIR] experiments/
+        [DIR] candidate_retrieval_v1/
+            [FILE] ar_valid_to_ar_train.npz | 1.1200 MiB | 2026-12-08 13:54:26
+            [FILE] ar_valid_to_ar_valid.npz | 1.1200 MiB | 2026-12-08 13:54:26
+            [FILE] ar_valid_to_en_train.npz | 2.1689 MiB | 2026-12-08 13:54:26
+            [FILE] ar_valid_to_en_valid.npz | 2.1689 MiB | 2026-12-08 13:54:26
+            [FILE] embedding_manifest.csv | 4.9286 MiB | 2026-12-08 13:54:26
+            [FILE] en_valid_to_ar_train.npz | 2.1923 MiB | 2026-12-08 13:54:26
+            [FILE] en_valid_to_ar_valid.npz | 2.1923 MiB | 2026-12-08 13:54:26
+            [FILE] en_valid_to_en_train.npz | 1.1321 MiB | 2026-12-08 13:54:26
+            [FILE] en_valid_to_en_valid.npz | 1.1321 MiB | 2026-12-08 13:54:26
+            [FILE] retrieval_config.json | 0.0002 MiB | 2026-12-08 13:54:26
+            [FILE] unique_candidate_pairs.csv | 11.2753 MiB | 2026-12-08 13:54:26
+        [DIR] candidate_scoring_v1/
+            [FILE] all_candidate_scores.csv | 50.7949 MiB | 2026-12-08 13:54:28
+            [FILE] scores_0000.npz | 0.3820 MiB | 2026-12-08 13:54:27
+            [FILE] scores_0001.npz | 0.3820 MiB | 2026-12-08 13:54:27
+            [FILE] scores_0002.npz | 0.3820 MiB | 2026-12-08 13:54:27
+            [FILE] scores_0003.npz | 0.3820 MiB | 2026-12-08 13:54:27
+            [FILE] scores_0004.npz | 0.3820 MiB | 2026-12-08 13:54:27
+            [FILE] scores_0005.npz | 0.3820 MiB | 2026-12-08 13:54:27
+            [FILE] scores_0006.npz | 0.3820 MiB | 2026-12-08 13:54:27
+            [FILE] scores_0007.npz | 0.3820 MiB | 2026-12-08 13:54:27
+            [FILE] scores_0008.npz | 0.3820 MiB | 2026-12-08 13:54:27
+            [FILE] scores_0009.npz | 0.3820 MiB | 2026-12-08 13:54:27
+            [FILE] scores_0010.npz | 0.3820 MiB | 2026-12-08 13:54:27
+            [FILE] scores_0011.npz | 0.3820 MiB | 2026-12-08 13:54:28
+            [FILE] scores_0012.npz | 0.3820 MiB | 2026-12-08 13:54:27
+            [FILE] scores_0013.npz | 0.3820 MiB | 2026-12-08 13:54:27
+            [FILE] scores_0014.npz | 0.3820 MiB | 2026-12-08 13:54:27
+            [FILE] scores_0015.npz | 0.3820 MiB | 2026-12-08 13:54:28
+            [FILE] scores_0016.npz | 0.3820 MiB | 2026-12-08 13:54:28
+            [FILE] scores_0017.npz | 0.3820 MiB | 2026-12-08 13:54:27
+            [FILE] scores_0018.npz | 0.3820 MiB | 2026-12-08 13:54:27
+            [FILE] scores_0019.npz | 0.3820 MiB | 2026-12-08 13:54:28
+            [FILE] scores_0020.npz | 0.3820 MiB | 2026-12-08 13:54:27
+            [FILE] scores_0021.npz | 0.3820 MiB | 2026-12-08 13:54:27
+            [FILE] scores_0022.npz | 0.3820 MiB | 2026-12-08 13:54:27
+            [FILE] scores_0023.npz | 0.3820 MiB | 2026-12-08 13:54:27
+            [FILE] scores_0024.npz | 0.3820 MiB | 2026-12-08 13:54:27
+            [FILE] scores_0025.npz | 0.3820 MiB | 2026-12-08 13:54:27
+            [FILE] scores_0026.npz | 0.3820 MiB | 2026-12-08 13:54:27
+            [FILE] scores_0027.npz | 0.3820 MiB | 2026-12-08 13:54:27
+            [FILE] scores_0028.npz | 0.3820 MiB | 2026-12-08 13:54:28
+            [FILE] scores_0029.npz | 0.3820 MiB | 2026-12-08 13:54:27
+            [FILE] scores_0030.npz | 0.3820 MiB | 2026-12-08 13:54:27
+            [FILE] scores_0031.npz | 0.3820 MiB | 2026-12-08 13:54:27
+            [FILE] scores_0032.npz | 0.3820 MiB | 2026-12-08 13:54:27
+            [FILE] scores_0033.npz | 0.3820 MiB | 2026-12-08 13:54:27
+            [FILE] scores_0034.npz | 0.3820 MiB | 2026-12-08 13:54:27
+            [FILE] scores_0035.npz | 0.3820 MiB | 2026-12-08 13:54:27
+            [FILE] scores_0036.npz | 0.3820 MiB | 2026-12-08 13:54:27
+            [FILE] scores_0037.npz | 0.3820 MiB | 2026-12-08 13:54:27
+            [FILE] scores_0038.npz | 0.3820 MiB | 2026-12-08 13:54:27
+            [FILE] scores_0039.npz | 0.3820 MiB | 2026-12-08 13:54:27
+            [FILE] scores_0040.npz | 0.3820 MiB | 2026-12-08 13:54:27
+            [FILE] scores_0041.npz | 0.3820 MiB | 2026-12-08 13:54:27
+            [FILE] scores_0042.npz | 0.3820 MiB | 2026-12-08 13:54:27
+            [FILE] scores_0043.npz | 0.3820 MiB | 2026-12-08 13:54:27
+            [FILE] scores_0044.npz | 0.3820 MiB | 2026-12-08 13:54:27
+            [FILE] scores_0045.npz | 0.3820 MiB | 2026-12-08 13:54:27
+            [FILE] scores_0046.npz | 0.1694 MiB | 2026-12-08 13:54:27
+            [FILE] scoring_config.json | 0.0003 MiB | 2026-12-08 13:54:27
+            [FILE] scoring_summary.csv | 0.0010 MiB | 2026-12-08 13:54:27
+        [DIR] dataset_quality_audit/
+            [FILE] automated_quality_audit.csv | 4.6665 MiB | 2026-12-08 13:54:35
+            [FILE] qualitative_review.csv | 0.1832 MiB | 2026-12-08 13:54:35
+            [FILE] qualitative_review_ai_assisted.csv | 0.2037 MiB | 2026-12-08 13:54:35
+            [FILE] qualitative_summary.csv | 0.0002 MiB | 2026-12-08 13:54:35
+            [FILE] quality_summary.csv | 0.0002 MiB | 2026-12-08 13:54:35
+        [DIR] final_splitting_v1/
+            [FILE] final_split_manifest.csv | 5.3556 MiB | 2026-12-08 13:54:27
+            [FILE] split_config.json | 0.0003 MiB | 2026-12-08 13:54:27
+            [FILE] split_summary.csv | 0.0001 MiB | 2026-12-08 13:54:27
+            [FILE] test_manifest.csv | 0.4832 MiB | 2026-12-08 13:54:27
+            [FILE] train_manifest.csv | 4.3355 MiB | 2026-12-08 13:54:27
+            [FILE] validation_manifest.csv | 0.5371 MiB | 2026-12-08 13:54:27
+        [DIR] leakage_mitigation_v1/
+            [FILE] evaluation_group_manifest.csv | 0.8444 MiB | 2026-12-08 13:54:26
+            [FILE] group_sizes.csv | 0.0593 MiB | 2026-12-08 13:54:26
+            [FILE] leakage_mitigation_summary.csv | 0.0001 MiB | 2026-12-08 13:54:26
+            [FILE] mitigation_config.json | 0.0002 MiB | 2026-12-08 13:54:26
+            [FILE] potential_leakage_pairs.csv | 2.0233 MiB | 2026-12-08 13:54:26
+            [FILE] provisional_quarantine.csv | 0.7550 MiB | 2026-12-08 13:54:26
+            [FILE] provisional_train_manifest.csv | 3.7267 MiB | 2026-12-08 13:54:27
+            [FILE] train_evaluation_risks.csv | 1.5184 MiB | 2026-12-08 13:54:27
+        [DIR] quality_filtering/
+            [FILE] dataset_v1_manifest.csv | 3.3828 MiB | 2026-12-08 13:54:35
+            [FILE] excluded_conversations.csv | 0.0312 MiB | 2026-12-08 13:54:35
+            [FILE] filtering_summary.csv | 0.0002 MiB | 2026-12-08 13:54:35
+            [FILE] known_poor_quality_review.csv | 0.0392 MiB | 2026-12-08 13:54:35
+            [FILE] provisional_quality_quarantine.csv | 0.0392 MiB | 2026-12-08 13:54:35
+            [FILE] retained_conversations.csv | 3.3835 MiB | 2026-12-08 13:54:35
+        [DIR] semantic_calibration/
+            [FILE] arabic_embeddings.npy | 5.9474 MiB | 2026-12-08 13:54:35
+            [FILE] arabic_indices.npy | 0.0311 MiB | 2026-12-08 13:54:35
+            [FILE] baseline_threshold_performance.png | 0.1132 MiB | 2026-12-08 13:54:35
+            [FILE] baseline_threshold_results.csv | 0.0032 MiB | 2026-12-08 13:54:35
+            [FILE] calibration_labeled.csv | 0.0980 MiB | 2026-12-08 13:54:35
+            [FILE] calibration_pairs.csv | 0.0979 MiB | 2026-12-08 13:54:35
+            [FILE] calibration_review.csv | 0.0979 MiB | 2026-12-08 13:54:35
+            [FILE] candidate_retrieval_summary.csv | 0.0004 MiB | 2026-12-08 13:54:35
+            [FILE] english_embeddings.npy | 0.0294 MiB | 2026-12-08 13:54:35
+            [FILE] english_indices.npy | 0.0003 MiB | 2026-12-08 13:54:35
+            [FILE] improved_calibration.csv | 0.1009 MiB | 2026-12-08 13:54:35
+            [FILE] improved_matching_errors.csv | 0.0002 MiB | 2026-12-08 13:54:35
+            [FILE] improved_threshold_results.csv | 0.0021 MiB | 2026-12-08 13:54:35
+            [FILE] independent_evaluation_results.csv | 0.0002 MiB | 2026-12-08 13:54:35
+            [FILE] independent_method_comparison.png | 0.0555 MiB | 2026-12-08 13:54:35
+            [FILE] independent_validation_labeled.csv | 0.1467 MiB | 2026-12-08 13:54:35
+            [FILE] independent_validation_review.csv | 0.1466 MiB | 2026-12-08 13:54:35
+            [FILE] method_comparison.csv | 0.0002 MiB | 2026-12-08 13:54:35
+            [FILE] similarity_comparison.png | 0.0472 MiB | 2026-12-08 13:54:35
+        [DIR] seq2seq/
+            [DIR] final_model_v1/
+                [FILE] Seq2Seq_LSTM_v1.0.zip | 21.3214 MiB | 2026-12-08 13:54:30
+                [FILE] final_selection.json | 0.0019 MiB | 2026-12-08 13:54:30
+                [FILE] model_weights.pt | 22.8371 MiB | 2026-12-08 13:54:30
+                [DIR] export_verification/
+                    [FILE] cpu_gpu_portability.csv | 0.0011 MiB | 2026-12-08 13:54:31
+                    [FILE] saved_prediction_parity.csv | 0.0012 MiB | 2026-12-08 13:54:31
+                [DIR] standalone/
+                    [FILE] export_manifest.json | 0.0010 MiB | 2026-12-08 13:54:30
+                    [FILE] final_selection.json | 0.0019 MiB | 2026-12-08 13:54:30
+                    [FILE] inference.py | 0.0101 MiB | 2026-12-08 13:54:30
+                    [FILE] model_weights.pt | 22.8371 MiB | 2026-12-08 13:54:31
+                    [FILE] requirements.txt | 0.0000 MiB | 2026-12-08 13:54:30
+                    [FILE] tokenizer.json | 0.5844 MiB | 2026-12-08 13:54:30
+                [DIR] test_evaluation/
+                    [FILE] final_test_generation_metrics.csv | 0.0007 MiB | 2026-12-08 13:54:31
+                    [FILE] final_test_metrics.csv | 0.0003 MiB | 2026-12-08 13:54:31
+                    [FILE] final_test_metrics.json | 0.0004 MiB | 2026-12-08 13:54:31
+                    [FILE] test_generated_responses.csv | 0.3941 MiB | 2026-12-08 13:54:31
+                    [FILE] test_generation_detailed_results.csv | 0.4128 MiB | 2026-12-08 13:54:31
+            [DIR] full_v1/
+                [FILE] all_experiments_comparison.csv | 0.0004 MiB | 2026-12-08 13:54:28
+                [FILE] all_experiments_comparison.png | 0.1760 MiB | 2026-12-08 13:54:28
+                [FILE] best_model.pt | 22.8370 MiB | 2026-12-08 13:54:28
+                [FILE] custom_generation_results.csv | 0.0021 MiB | 2026-12-08 13:54:28
+                [FILE] decoding_comparison.csv | 0.0461 MiB | 2026-12-08 13:54:28
+                [FILE] last_checkpoint.pt | 68.5310 MiB | 2026-12-08 13:54:29
+                [FILE] model_config.json | 0.0008 MiB | 2026-12-08 13:54:28
+                [FILE] scale_vs_full_decoding_metrics.csv | 0.0015 MiB | 2026-12-08 13:54:28
+                [FILE] scale_vs_full_decoding_metrics.png | 0.2246 MiB | 2026-12-08 13:54:28
+                [FILE] scale_vs_full_generation.csv | 0.0488 MiB | 2026-12-08 13:54:28
+                [FILE] tokenizer.json | 0.5844 MiB | 2026-12-08 13:54:28
+                [FILE] training_history.csv | 0.0010 MiB | 2026-12-08 13:54:28
+                [DIR] context_ablation/
+                    [FILE] context_ablation_results.csv | 0.0003 MiB | 2026-12-08 13:54:29
+            [DIR] metadata_backup/
+                [FILE] dataset_metadata_original.json | 0.0018 MiB | 2026-12-08 13:54:35
+            [DIR] model_selection_v1/
+                [FILE] automatic_generation_metrics.csv | 0.0011 MiB | 2026-12-08 13:54:29
+                [FILE] combined_validation_metrics.csv | 0.0027 MiB | 2026-12-08 13:54:29
+                [FILE] expanded_generation_metrics.csv | 0.0015 MiB | 2026-12-08 13:54:29
+                [FILE] expanded_generation_results.csv | 0.4564 MiB | 2026-12-08 13:54:29
+                [FILE] full_validation_comparison.csv | 0.0004 MiB | 2026-12-08 13:54:29
+                [FILE] generation_eval_samples.jsonl | 0.0816 MiB | 2026-12-08 13:54:29
+                [FILE] semantic_detailed_results.csv | 0.4788 MiB | 2026-12-08 13:54:29
+                [FILE] semantic_evaluation_summary.csv | 0.0017 MiB | 2026-12-08 13:54:29
+                [DIR] human_review/
+                    [FILE] blind_human_review.csv | 0.0385 MiB | 2026-12-08 13:54:30
+                    [FILE] blind_human_review_completed.csv | 0.0523 MiB | 2026-12-08 13:54:29
+                    [FILE] human_evaluation_detailed.csv | 0.0588 MiB | 2026-12-08 13:54:30
+                    [FILE] human_evaluation_summary.csv | 0.0010 MiB | 2026-12-08 13:54:30
+                    [FILE] private_review_mapping.csv | 0.0576 MiB | 2026-12-08 13:54:30
+            [DIR] pilot_v1/
+                [FILE] best_model.pt | 22.8370 MiB | 2026-12-08 13:54:31
+                [FILE] last_checkpoint.pt | 68.5198 MiB | 2026-12-08 13:54:32
+                [FILE] model_config.json | 0.0005 MiB | 2026-12-08 13:54:31
+                [FILE] pilot_generated_responses.csv | 0.0073 MiB | 2026-12-08 13:54:31
+                [FILE] pilot_training_curves.png | 0.1783 MiB | 2026-12-08 13:54:31
+                [FILE] token_length_analysis.csv | 0.1687 MiB | 2026-12-08 13:54:31
+                [FILE] token_length_distribution.png | 0.0806 MiB | 2026-12-08 13:54:31
+                [FILE] tokenizer.json | 0.5844 MiB | 2026-12-08 13:54:31
+                [FILE] train_manifest.csv | 0.7584 MiB | 2026-12-08 13:54:31
+                [FILE] training_history.csv | 0.0005 MiB | 2026-12-08 13:54:31
+                [FILE] truncation_analysis.csv | 0.0002 MiB | 2026-12-08 13:54:31
+                [FILE] validation_manifest.csv | 0.0726 MiB | 2026-12-08 13:54:31
+            [DIR] scale_v1/
+                [FILE] best_model.pt | 22.8370 MiB | 2026-12-08 13:54:32
+                [FILE] generation_comparison.csv | 0.0087 MiB | 2026-12-08 13:54:32
+                [FILE] last_checkpoint.pt | 68.5308 MiB | 2026-12-08 13:54:33
+                [FILE] model_config.json | 0.0006 MiB | 2026-12-08 13:54:32
+                [FILE] pilot_vs_scale_comparison.png | 0.1149 MiB | 2026-12-08 13:54:32
+                [FILE] tokenizer.json | 0.5844 MiB | 2026-12-08 13:54:32
+                [FILE] train_manifest.csv | 3.7924 MiB | 2026-12-08 13:54:32
+                [FILE] training_history.csv | 0.0010 MiB | 2026-12-08 13:54:32
+                [DIR] decoding_experiments/
+                    [FILE] decoding_comparison.csv | 0.0464 MiB | 2026-12-08 13:54:33
+                    [FILE] decoding_detailed_results.csv | 0.0490 MiB | 2026-12-08 13:54:33
+                    [FILE] decoding_metrics.csv | 0.0007 MiB | 2026-12-08 13:54:33
+            [DIR] tuning_v1/
+                [FILE] baseline_vs_tuning.csv | 0.0005 MiB | 2026-12-08 13:54:33
+                [FILE] tuning_comparison.png | 0.0657 MiB | 2026-12-08 13:54:33
+                [FILE] tuning_results.csv | 0.0004 MiB | 2026-12-08 13:54:33
+                [DIR] lr_0.0003/
+                    [FILE] checkpoint.pt | 68.5194 MiB | 2026-12-08 13:54:35
+                [DIR] lr_0.0010/
+                    [FILE] checkpoint.pt | 68.5194 MiB | 2026-12-08 13:54:34
+        [DIR] shared_test_evaluation/
+            [FILE] test_generation_benchmark.jsonl | 0.4281 MiB | 2026-12-08 13:54:35
+    [DIR] models/
+        [DIR] Seq2Seq_LSTM_v1.0/
+            [FILE] export_manifest.json | 0.0010 MiB | 2026-12-07 05:30:22
+            [FILE] final_selection.json | 0.0019 MiB | 2026-12-07 05:30:21
+            [FILE] inference.py | 0.0101 MiB | 2026-12-07 05:49:42
+            [FILE] model_weights.pt | 22.8371 MiB | 2026-12-07 05:30:22
+            [FILE] requirements.txt | 0.0000 MiB | 2026-12-07 05:30:22
+            [FILE] tokenizer.json | 0.5844 MiB | 2026-12-07 05:30:22
+    [DIR] notebooks/
+        [FILE] 02_anees_exploration.ipynb | 1.5162 MiB | 2026-12-06 22:59:09
+        [FILE] 03_seq2seq_lstm_attention.ipynb | 1.8979 MiB | 2026-12-07 05:38:50
+        [FILE] export_seq2seq.py | 0.0172 MiB | 2026-12-07 04:55:17
+    [DIR] old/
+        [FILE] .gitignore | 0.0000 MiB | 2026-12-06 02:54:54
+        [FILE] NLP_HANA_DOCUMENTATION.txt | 0.1030 MiB | 2026-12-06 16:20:06
+        [FILE] README.md | 0.0000 MiB | 2026-12-06 02:54:54
+        [DIR] checkpoints/
+        [DIR] data/
+            [DIR] processed/
+            [DIR] scripts/
+        [DIR] downloads/
+        [DIR] experiments/
+        [DIR] models/
+            [DIR] seq2seq/
+                [FILE] Seq2Seq_LSTM_v1.0.zip | 21.3309 MiB | 2026-12-07 05:49:55
+        [DIR] notebooks/
+            [FILE] 01_dataset_exploration.ipynb | 0.1048 MiB | 2026-12-06 14:56:25
+            [FILE] 02_anees_exploration.ipynb | 0.1175 MiB | 2026-12-06 18:18:01
+        [DIR] reports/
+    [DIR] reports/
+
+================================================================================
+2. TOP-LEVEL FOLDER SUMMARY
+================================================================================
+checkpoints: 0 files | 0.00 MiB
+data: 16 files | 451.18 MiB
+embeddings: 238 files | 1139.36 MiB
+experiments: 177 files | 625.26 MiB
+models: 6 files | 23.43 MiB
+notebooks: 3 files | 3.43 MiB
+old: 6 files | 21.66 MiB
+reports: 0 files | 0.00 MiB
+venv: PRESENT - contents excluded
+
+================================================================================
+3. NOTEBOOK INSPECTION
+================================================================================
+
+Notebook: notebooks\02_anees_exploration.ipynb
+Total cells: 105
+Code cells: 105
+Non-empty code cells: 104
+Executed code cells: 104
+Cells with saved outputs: 98
+Last non-empty cell: 104
+Last cell preview:
+import json
+import hashlib
+from pathlib import Path
+from datetime import datetime, timezone
+
+PROCESSED_DIR = (
+    PROJECT_DIR / "data/processed/anees_v1"
+)
+
+def file_sha256(path):
+
+    digest = hashlib.sha256()
+
+    with open(path, "rb") as f:
+
+        for chunk in iter(
+            lambda: f.read(1024 * 1024),
+            b""
+        ):
+            digest.update(chunk)
+
+    return digest.hexdigest()
+
+
+dataset_metadata = {
+    "dataset_name": "Anees",
+    "version": "1.0",
+    "task": "Multilingual Dialogue Generation",
+    "source": "https://github.com/aashrafh/anees-dataset",
+    "languages": ["ar", "en"],
+    "max_context_turns": 3,
+    "random_seed": 42,
+    "total_conversations": 109622,
+    "total_samples": 691885,
+    "exact_sample_duplicates_remaining": 0,
+    "detected_semantic_cross_split_risks": 0,
+    "technical_verification": "PASS",
+    "license_status": "pending_confirmation",
+    "created_at": datetime.now(timezone.utc).isoformat(),
+    "files": {}
+}
+
+for split in ["tr
+
+Notebook: notebooks\03_seq2seq_lstm_attention.ipynb
+Total cells: 73
+Code cells: 73
+Non-empty code cells: 67
+Executed code cells: 6
+Cells with saved outputs: 65
+Last non-empty cell: 67
+Last cell preview:
+# Cell 65 - Create Portable Model Package
+
+from pathlib import Path
+from zipfile import ZipFile, ZIP_DEFLATED
+from google.colab import files
+import json
+
+EXPORT_DIR = FINAL_MODEL_DIR / "standalone"
+
+manifest = json.loads(
+    (EXPORT_DIR / "export_manifest.json").read_text(
+        encoding="utf-8"
+    )
+)
+
+# Verify all exported model assets
+
+for name, info in manifest["files"].items():
+
+    path = EXPORT_DIR / name
+
+    assert path.is_file(), f"Missing: {name}"
+
+    assert calculate_sha256(path) == info["sha256"], (
+        f"Hash mismatch: {name}"
+    )
+
+    print(f"PASS | {name}")
+
+# Create portable ZIP package
+
+ZIP_PATH = FINAL_MODEL_DIR / "Seq2Seq_LSTM_v1.0.zip"
+
+package_files = [
+    EXPORT_DIR / name
+    for name in manifest["files"]
+]
+
+package_files.append(
+    EXPORT_DIR / "export_manifest.json"
+)
+
+with ZipFile(
+    ZIP_PATH,
+    "w",
+    compression=ZIP_DEFLATED
+) as archive:
+
+    for path in package_files:
+
+        archive.write(
+            path,
+            arcname=f"Seq2S
+
+Notebook: old\notebooks\01_dataset_exploration.ipynb
+Total cells: 11
+Code cells: 11
+Non-empty code cells: 11
+Executed code cells: 11
+Cells with saved outputs: 11
+Last non-empty cell: 11
+Last cell preview:
+pairs_summary = []
+
+for split, data in dataset.items():
+
+    en_pairs = sum(
+        max(len(row["english_conversation"]) - 1, 0)
+        for row in data
+    )
+
+    ar_pairs = sum(
+        max(len(row["dialectal_conversation"]) - 1, 0)
+        for row in data
+    )
+
+    pairs_summary.append({
+        "Split": split,
+        "English Pairs": en_pairs,
+        "Arabic Pairs": ar_pairs,
+        "Total Pairs": en_pairs + ar_pairs
+    })
+
+pairs_df = pd.DataFrame(pairs_summary)
+
+display(pairs_df)
+
+print("Total Potential Samples:",
+      pairs_df["Total Pairs"].sum())
+
+Notebook: old\notebooks\02_anees_exploration.ipynb
+Total cells: 20
+Code cells: 20
+Non-empty code cells: 17
+Executed code cells: 17
+Cells with saved outputs: 16
+Last non-empty cell: 17
+Last cell preview:
+indices = [0, 13152, 26305, 39457, 52609]
+
+results = []
+
+for idx in indices:
+
+    en_text = " ".join(en_train[idx][:3])
+    ar_text = " ".join(ar_train[idx][:3])
+
+    vectors = embedding_model.encode(
+        [en_text, ar_text],
+        normalize_embeddings=True
+    )
+
+    score = float(vectors[0] @ vectors[1])
+
+    results.append({
+        "Index": idx,
+        "Cosine Similarity": round(score, 4)
+    })
+
+display(pd.DataFrame(results))
+
+================================================================================
+4. IMPORTANT DATA AND MODEL ASSETS
+================================================================================
+Hana_Technical_Progress_Documentation_Full_Training_Final_Evaluation_Updated.md | 0.1822 MiB
+data\processed\anees_v1\dataset_metadata.json | 0.0018 MiB
+data\processed\anees_v1\dataset_metadata_original.json | 0.0014 MiB
+data\processed\anees_v1\extraction_summary.csv | 0.0003 MiB
+data\processed\anees_v1\final_sample_summary.csv | 0.0001 MiB
+data\processed\anees_v1\test.jsonl | 31.7490 MiB
+data\processed\anees_v1\train.jsonl | 234.4929 MiB
+data\processed\anees_v1\validation.jsonl | 29.1269 MiB
+data\raw\anees\README.md | 0.0028 MiB
+data\raw\anees\dataset\ar\train_ids.json | 31.9003 MiB
+data\raw\anees\dataset\ar\train_utters.json | 38.9372 MiB
+data\raw\anees\dataset\ar\valid_ids.json | 5.8285 MiB
+data\raw\anees\dataset\ar\valid_utters.json | 7.1512 MiB
+data\raw\anees\dataset\en\train_ids.json | 34.0235 MiB
+data\raw\anees\dataset\en\train_utters.json | 26.7864 MiB
+data\raw\anees\dataset\en\valid_ids.json | 6.2469 MiB
+data\raw\anees\dataset\en\valid_utters.json | 4.9354 MiB
+embeddings\full_dataset_v1\config.json | 0.0004 MiB
+embeddings\full_dataset_v1\shard_0000.npz | 4.5101 MiB
+embeddings\full_dataset_v1\shard_0001.npz | 4.5943 MiB
+embeddings\full_dataset_v1\shard_0002.npz | 3.6443 MiB
+embeddings\full_dataset_v1\shard_0003.npz | 3.2686 MiB
+embeddings\full_dataset_v1\shard_0004.npz | 3.3206 MiB
+embeddings\full_dataset_v1\shard_0005.npz | 3.2628 MiB
+embeddings\full_dataset_v1\shard_0006.npz | 3.2525 MiB
+embeddings\full_dataset_v1\shard_0007.npz | 3.2430 MiB
+embeddings\full_dataset_v1\shard_0008.npz | 3.2796 MiB
+embeddings\full_dataset_v1\shard_0009.npz | 3.2628 MiB
+embeddings\full_dataset_v1\shard_0010.npz | 3.2173 MiB
+embeddings\full_dataset_v1\shard_0011.npz | 3.2935 MiB
+embeddings\full_dataset_v1\shard_0012.npz | 3.2291 MiB
+embeddings\full_dataset_v1\shard_0013.npz | 3.2811 MiB
+embeddings\full_dataset_v1\shard_0014.npz | 3.2701 MiB
+embeddings\full_dataset_v1\shard_0015.npz | 3.2693 MiB
+embeddings\full_dataset_v1\shard_0016.npz | 3.2298 MiB
+embeddings\full_dataset_v1\shard_0017.npz | 3.2093 MiB
+embeddings\full_dataset_v1\shard_0018.npz | 3.1646 MiB
+embeddings\full_dataset_v1\shard_0019.npz | 3.2335 MiB
+embeddings\full_dataset_v1\shard_0020.npz | 3.2503 MiB
+embeddings\full_dataset_v1\shard_0021.npz | 3.2408 MiB
+embeddings\full_dataset_v1\shard_0022.npz | 3.1844 MiB
+embeddings\full_dataset_v1\shard_0023.npz | 3.2730 MiB
+embeddings\full_dataset_v1\shard_0024.npz | 3.2379 MiB
+embeddings\full_dataset_v1\shard_0025.npz | 3.2313 MiB
+embeddings\full_dataset_v1\shard_0026.npz | 3.3228 MiB
+embeddings\full_dataset_v1\shard_0027.npz | 3.2386 MiB
+embeddings\full_dataset_v1\shard_0028.npz | 3.2628 MiB
+embeddings\full_dataset_v1\shard_0029.npz | 3.2188 MiB
+embeddings\full_dataset_v1\shard_0030.npz | 3.2232 MiB
+embeddings\full_dataset_v1\shard_0031.npz | 3.1609 MiB
+embeddings\full_dataset_v1\shard_0032.npz | 3.2452 MiB
+embeddings\full_dataset_v1\shard_0033.npz | 3.2254 MiB
+embeddings\full_dataset_v1\shard_0034.npz | 3.3118 MiB
+embeddings\full_dataset_v1\shard_0035.npz | 3.3550 MiB
+embeddings\full_dataset_v1\shard_0036.npz | 3.3616 MiB
+embeddings\full_dataset_v1\shard_0037.npz | 3.3499 MiB
+embeddings\full_dataset_v1\shard_0038.npz | 3.2518 MiB
+embeddings\full_dataset_v1\shard_0039.npz | 3.2532 MiB
+embeddings\full_dataset_v1\shard_0040.npz | 3.2789 MiB
+embeddings\full_dataset_v1\shard_0041.npz | 3.2928 MiB
+embeddings\full_dataset_v1\shard_0042.npz | 3.2906 MiB
+embeddings\full_dataset_v1\shard_0043.npz | 3.2737 MiB
+embeddings\full_dataset_v1\shard_0044.npz | 6.0276 MiB
+embeddings\full_dataset_v1\shard_0045.npz | 6.4942 MiB
+embeddings\full_dataset_v1\shard_0046.npz | 6.4700 MiB
+embeddings\full_dataset_v1\shard_0047.npz | 6.4114 MiB
+embeddings\full_dataset_v1\shard_0048.npz | 6.4817 MiB
+embeddings\full_dataset_v1\shard_0049.npz | 6.4583 MiB
+embeddings\full_dataset_v1\shard_0050.npz | 6.4444 MiB
+embeddings\full_dataset_v1\shard_0051.npz | 6.5162 MiB
+embeddings\full_dataset_v1\shard_0052.npz | 6.5147 MiB
+embeddings\full_dataset_v1\shard_0053.npz | 6.4481 MiB
+embeddings\full_dataset_v1\shard_0054.npz | 6.4239 MiB
+embeddings\full_dataset_v1\shard_0055.npz | 6.4459 MiB
+embeddings\full_dataset_v1\shard_0056.npz | 6.4634 MiB
+embeddings\full_dataset_v1\shard_0057.npz | 6.4817 MiB
+embeddings\full_dataset_v1\shard_0058.npz | 6.4517 MiB
+embeddings\full_dataset_v1\shard_0059.npz | 6.4459 MiB
+embeddings\full_dataset_v1\shard_0060.npz | 6.4708 MiB
+embeddings\full_dataset_v1\shard_0061.npz | 6.3660 MiB
+embeddings\full_dataset_v1\shard_0062.npz | 6.4971 MiB
+embeddings\full_dataset_v1\shard_0063.npz | 6.1470 MiB
+embeddings\full_dataset_v1\shard_0064.npz | 6.1902 MiB
+embeddings\full_dataset_v1\shard_0065.npz | 6.1126 MiB
+embeddings\full_dataset_v1\shard_0066.npz | 6.1514 MiB
+embeddings\full_dataset_v1\shard_0067.npz | 6.1251 MiB
+embeddings\full_dataset_v1\shard_0068.npz | 6.0980 MiB
+embeddings\full_dataset_v1\shard_0069.npz | 6.1360 MiB
+embeddings\full_dataset_v1\shard_0070.npz | 6.1470 MiB
+embeddings\full_dataset_v1\shard_0071.npz | 6.1104 MiB
+embeddings\full_dataset_v1\shard_0072.npz | 6.1045 MiB
+embeddings\full_dataset_v1\shard_0073.npz | 6.1104 MiB
+embeddings\full_dataset_v1\shard_0074.npz | 6.1089 MiB
+embeddings\full_dataset_v1\shard_0075.npz | 6.1148 MiB
+embeddings\full_dataset_v1\shard_0076.npz | 6.1426 MiB
+embeddings\full_dataset_v1\shard_0077.npz | 6.1580 MiB
+embeddings\full_dataset_v1\shard_0078.npz | 6.2181 MiB
+embeddings\full_dataset_v1\shard_0079.npz | 6.1500 MiB
+embeddings\full_dataset_v1\shard_0080.npz | 6.3770 MiB
+embeddings\full_dataset_v1\shard_0081.npz | 6.2752 MiB
+embeddings\full_dataset_v1\shard_0082.npz | 6.3243 MiB
+embeddings\full_dataset_v1\shard_0083.npz | 6.3389 MiB
+embeddings\full_dataset_v1\shard_0084.npz | 6.3470 MiB
+embeddings\full_dataset_v1\shard_0085.npz | 6.3213 MiB
+embeddings\full_dataset_v1\shard_0086.npz | 6.3462 MiB
+embeddings\full_dataset_v1\shard_0087.npz | 6.2474 MiB
+embeddings\full_dataset_v1\shard_0088.npz | 6.3616 MiB
+embeddings\full_dataset_v1\shard_0089.npz | 6.2649 MiB
+embeddings\full_dataset_v1\shard_0090.npz | 4.8067 MiB
+embeddings\full_dataset_v1\shard_0091.npz | 4.4503 MiB
+embeddings\full_dataset_v1\shard_0092.npz | 4.5608 MiB
+embeddings\full_dataset_v1\shard_0093.npz | 4.5052 MiB
+embeddings\full_dataset_v1\shard_0094.npz | 4.5403 MiB
+embeddings\full_dataset_v1\shard_0095.npz | 4.4715 MiB
+embeddings\full_dataset_v1\shard_0096.npz | 4.5572 MiB
+embeddings\full_dataset_v1\shard_0097.npz | 4.5264 MiB
+embeddings\full_dataset_v1\shard_0098.npz | 4.5777 MiB
+embeddings\full_dataset_v1\shard_0099.npz | 4.4019 MiB
+embeddings\full_dataset_v1\shard_0100.npz | 4.5374 MiB
+embeddings\full_dataset_v1\shard_0101.npz | 3.8899 MiB
+embeddings\full_dataset_v1\shard_0102.npz | 3.2784 MiB
+embeddings\full_dataset_v1\shard_0103.npz | 3.3143 MiB
+embeddings\full_dataset_v1\shard_0104.npz | 3.2674 MiB
+embeddings\full_dataset_v1\shard_0105.npz | 3.2754 MiB
+embeddings\full_dataset_v1\shard_0106.npz | 3.2322 MiB
+embeddings\full_dataset_v1\shard_0107.npz | 3.2960 MiB
+embeddings\full_dataset_v1\shard_0108.npz | 3.2982 MiB
+embeddings\full_dataset_v1\shard_0109.npz | 5.7986 MiB
+embeddings\full_dataset_v1\shard_0110.npz | 6.1282 MiB
+embeddings\full_dataset_v1\shard_0111.npz | 6.0162 MiB
+embeddings\full_dataset_v1\shard_0112.npz | 6.1041 MiB
+embeddings\full_dataset_v1\shard_0113.npz | 6.7413 MiB
+embeddings\full_dataset_v1\shard_0114.npz | 6.8028 MiB
+embeddings\full_dataset_v1\shard_0115.npz | 6.3765 MiB
+embeddings\full_dataset_v1\shard_0116.npz | 6.3018 MiB
+embeddings\full_dataset_v1\shard_0117.npz | 5.0667 MiB
+embeddings\full_dataset_v1\shard_0118.npz | 4.5328 MiB
+embeddings\full_dataset_v1\shard_0119.npz | 4.2581 MiB
+embeddings\full_dataset_v1\shard_0120.npz | 3.2935 MiB
+embeddings\full_dataset_v1\shard_0121.npz | 3.3353 MiB
+embeddings\full_dataset_v1\shard_0122.npz | 3.2811 MiB
+embeddings\full_dataset_v1\shard_0123.npz | 3.2576 MiB
+embeddings\full_dataset_v1\shard_0124.npz | 3.2679 MiB
+embeddings\full_dataset_v1\shard_0125.npz | 3.2342 MiB
+embeddings\full_dataset_v1\shard_0126.npz | 3.2906 MiB
+embeddings\full_dataset_v1\shard_0127.npz | 3.2210 MiB
+embeddings\full_dataset_v1\shard_0128.npz | 3.2796 MiB
+embeddings\full_dataset_v1\shard_0129.npz | 3.2525 MiB
+embeddings\full_dataset_v1\shard_0130.npz | 3.2701 MiB
+embeddings\full_dataset_v1\shard_0131.npz | 3.2371 MiB
+embeddings\full_dataset_v1\shard_0132.npz | 3.2774 MiB
+embeddings\full_dataset_v1\shard_0133.npz | 3.2752 MiB
+embeddings\full_dataset_v1\shard_0134.npz | 3.2159 MiB
+embeddings\full_dataset_v1\shard_0135.npz | 3.2100 MiB
+embeddings\full_dataset_v1\shard_0136.npz | 3.1778 MiB
+embeddings\full_dataset_v1\shard_0137.npz | 3.2957 MiB
+embeddings\full_dataset_v1\shard_0138.npz | 3.2291 MiB
+embeddings\full_dataset_v1\shard_0139.npz | 3.2173 MiB
+embeddings\full_dataset_v1\shard_0140.npz | 3.1910 MiB
+embeddings\full_dataset_v1\shard_0141.npz | 3.2818 MiB
+embeddings\full_dataset_v1\shard_0142.npz | 3.2335 MiB
+embeddings\full_dataset_v1\shard_0143.npz | 3.2891 MiB
+embeddings\full_dataset_v1\shard_0144.npz | 3.2554 MiB
+embeddings\full_dataset_v1\shard_0145.npz | 3.2386 MiB
+embeddings\full_dataset_v1\shard_0146.npz | 3.2906 MiB
+embeddings\full_dataset_v1\shard_0147.npz | 3.1946 MiB
+embeddings\full_dataset_v1\shard_0148.npz | 3.1888 MiB
+embeddings\full_dataset_v1\shard_0149.npz | 3.2137 MiB
+embeddings\full_dataset_v1\shard_0150.npz | 3.2122 MiB
+embeddings\full_dataset_v1\shard_0151.npz | 3.2701 MiB
+embeddings\full_dataset_v1\shard_0152.npz | 3.3484 MiB
+embeddings\full_dataset_v1\shard_0153.npz | 3.3060 MiB
+embeddings\full_dataset_v1\shard_0154.npz | 3.4195 MiB
+embeddings\full_dataset_v1\shard_0155.npz | 3.2920 MiB
+embeddings\full_dataset_v1\shard_0156.npz | 3.2730 MiB
+embeddings\full_dataset_v1\shard_0157.npz | 3.2108 MiB
+embeddings\full_dataset_v1\shard_0158.npz | 3.3279 MiB
+embeddings\full_dataset_v1\shard_0159.npz | 3.2994 MiB
+embeddings\full_dataset_v1\shard_0160.npz | 3.2400 MiB
+embeddings\full_dataset_v1\shard_0161.npz | 3.7337 MiB
+embeddings\full_dataset_v1\shard_0162.npz | 6.4612 MiB
+embeddings\full_dataset_v1\shard_0163.npz | 6.5015 MiB
+embeddings\full_dataset_v1\shard_0164.npz | 6.4532 MiB
+embeddings\full_dataset_v1\shard_0165.npz | 6.4634 MiB
+embeddings\full_dataset_v1\shard_0166.npz | 6.4422 MiB
+embeddings\full_dataset_v1\shard_0167.npz | 6.4605 MiB
+embeddings\full_dataset_v1\shard_0168.npz | 6.4576 MiB
+embeddings\full_dataset_v1\shard_0169.npz | 6.5484 MiB
+embeddings\full_dataset_v1\shard_0170.npz | 6.4546 MiB
+embeddings\full_dataset_v1\shard_0171.npz | 6.4905 MiB
+embeddings\full_dataset_v1\shard_0172.npz | 6.4261 MiB
+embeddings\full_dataset_v1\shard_0173.npz | 6.4290 MiB
+embeddings\full_dataset_v1\shard_0174.npz | 6.4664 MiB
+embeddings\full_dataset_v1\shard_0175.npz | 6.4759 MiB
+embeddings\full_dataset_v1\shard_0176.npz | 6.4642 MiB
+embeddings\full_dataset_v1\shard_0177.npz | 6.4539 MiB
+embeddings\full_dataset_v1\shard_0178.npz | 6.4539 MiB
+embeddings\full_dataset_v1\shard_0179.npz | 6.3733 MiB
+embeddings\full_dataset_v1\shard_0180.npz | 6.5030 MiB
+embeddings\full_dataset_v1\shard_0181.npz | 6.1426 MiB
+embeddings\full_dataset_v1\shard_0182.npz | 6.1895 MiB
+embeddings\full_dataset_v1\shard_0183.npz | 6.1119 MiB
+embeddings\full_dataset_v1\shard_0184.npz | 6.1426 MiB
+embeddings\full_dataset_v1\shard_0185.npz | 6.1390 MiB
+embeddings\full_dataset_v1\shard_0186.npz | 6.1009 MiB
+embeddings\full_dataset_v1\shard_0187.npz | 6.1368 MiB
+embeddings\full_dataset_v1\shard_0188.npz | 6.1529 MiB
+embeddings\full_dataset_v1\shard_0189.npz | 6.1229 MiB
+embeddings\full_dataset_v1\shard_0190.npz | 6.0980 MiB
+embeddings\full_dataset_v1\shard_0191.npz | 6.1295 MiB
+embeddings\full_dataset_v1\shard_0192.npz | 6.1009 MiB
+embeddings\full_dataset_v1\shard_0193.npz | 6.1375 MiB
+embeddings\full_dataset_v1\shard_0194.npz | 6.1353 MiB
+embeddings\full_dataset_v1\shard_0195.npz | 6.1478 MiB
+embeddings\full_dataset_v1\shard_0196.npz | 6.2481 MiB
+embeddings\full_dataset_v1\shard_0197.npz | 6.1404 MiB
+embeddings\full_dataset_v1\shard_0198.npz | 6.3038 MiB
+embeddings\full_dataset_v1\shard_0199.npz | 6.3301 MiB
+embeddings\full_dataset_v1\shard_0200.npz | 6.3309 MiB
+embeddings\full_dataset_v1\shard_0201.npz | 6.3433 MiB
+embeddings\full_dataset_v1\shard_0202.npz | 6.3404 MiB
+embeddings\full_dataset_v1\shard_0203.npz | 6.3331 MiB
+embeddings\full_dataset_v1\shard_0204.npz | 6.3309 MiB
+embeddings\full_dataset_v1\shard_0205.npz | 6.2466 MiB
+embeddings\full_dataset_v1\shard_0206.npz | 6.3961 MiB
+embeddings\full_dataset_v1\shard_0207.npz | 6.2576 MiB
+embeddings\full_dataset_v1\shard_0208.npz | 5.6614 MiB
+embeddings\full_dataset_v1\shard_0209.npz | 4.5608 MiB
+embeddings\full_dataset_v1\shard_0210.npz | 4.4627 MiB
+embeddings\full_dataset_v1\shard_0211.npz | 4.5191 MiB
+embeddings\full_dataset_v1\shard_0212.npz | 4.5521 MiB
+embeddings\full_dataset_v1\shard_0213.npz | 4.4854 MiB
+embeddings\full_dataset_v1\shard_0214.npz | 4.5462 MiB
+embeddings\full_dataset_v1\shard_0215.npz | 4.5257 MiB
+embeddings\full_dataset_v1\shard_0216.npz | 4.5433 MiB
+embeddings\full_dataset_v1\shard_0217.npz | 4.5396 MiB
+embeddings\full_dataset_v1\shard_0218.npz | 4.5447 MiB
+embeddings\full_dataset_v1\shard_0219.npz | 4.3902 MiB
+embeddings\full_dataset_v1\shard_0220.npz | 3.4908 MiB
+embeddings\full_dataset_v1\shard_0221.npz | 3.2652 MiB
+embeddings\full_dataset_v1\shard_0222.npz | 3.3106 MiB
+embeddings\full_dataset_v1\shard_0223.npz | 3.2557 MiB
+embeddings\full_dataset_v1\shard_0224.npz | 3.2733 MiB
+embeddings\full_dataset_v1\shard_0225.npz | 3.2923 MiB
+embeddings\full_dataset_v1\shard_0226.npz | 3.2835 MiB
+embeddings\full_dataset_v1\shard_0227.npz | 4.0108 MiB
+embeddings\full_dataset_v1\shard_0228.npz | 6.0828 MiB
+embeddings\full_dataset_v1\shard_0229.npz | 6.0945 MiB
+embeddings\full_dataset_v1\shard_0230.npz | 6.0228 MiB
+embeddings\full_dataset_v1\shard_0231.npz | 6.3187 MiB
+embeddings\full_dataset_v1\shard_0232.npz | 6.7955 MiB
+embeddings\full_dataset_v1\shard_0233.npz | 6.7310 MiB
+embeddings\full_dataset_v1\shard_0234.npz | 6.3172 MiB
+embeddings\full_dataset_v1\shard_0235.npz | 6.2989 MiB
+embeddings\full_dataset_v1\shard_0236.npz | 1.2647 MiB
+experiments\candidate_retrieval_v1\ar_valid_to_ar_train.npz | 1.1200 MiB
+experiments\candidate_retrieval_v1\ar_valid_to_ar_valid.npz | 1.1200 MiB
+experiments\candidate_retrieval_v1\ar_valid_to_en_train.npz | 2.1689 MiB
+experiments\candidate_retrieval_v1\ar_valid_to_en_valid.npz | 2.1689 MiB
+experiments\candidate_retrieval_v1\embedding_manifest.csv | 4.9286 MiB
+experiments\candidate_retrieval_v1\en_valid_to_ar_train.npz | 2.1923 MiB
+experiments\candidate_retrieval_v1\en_valid_to_ar_valid.npz | 2.1923 MiB
+experiments\candidate_retrieval_v1\en_valid_to_en_train.npz | 1.1321 MiB
+experiments\candidate_retrieval_v1\en_valid_to_en_valid.npz | 1.1321 MiB
+experiments\candidate_retrieval_v1\retrieval_config.json | 0.0002 MiB
+experiments\candidate_retrieval_v1\unique_candidate_pairs.csv | 11.2753 MiB
+experiments\candidate_scoring_v1\all_candidate_scores.csv | 50.7949 MiB
+experiments\candidate_scoring_v1\scores_0000.npz | 0.3820 MiB
+experiments\candidate_scoring_v1\scores_0001.npz | 0.3820 MiB
+experiments\candidate_scoring_v1\scores_0002.npz | 0.3820 MiB
+experiments\candidate_scoring_v1\scores_0003.npz | 0.3820 MiB
+experiments\candidate_scoring_v1\scores_0004.npz | 0.3820 MiB
+experiments\candidate_scoring_v1\scores_0005.npz | 0.3820 MiB
+experiments\candidate_scoring_v1\scores_0006.npz | 0.3820 MiB
+experiments\candidate_scoring_v1\scores_0007.npz | 0.3820 MiB
+experiments\candidate_scoring_v1\scores_0008.npz | 0.3820 MiB
+experiments\candidate_scoring_v1\scores_0009.npz | 0.3820 MiB
+experiments\candidate_scoring_v1\scores_0010.npz | 0.3820 MiB
+experiments\candidate_scoring_v1\scores_0011.npz | 0.3820 MiB
+experiments\candidate_scoring_v1\scores_0012.npz | 0.3820 MiB
+experiments\candidate_scoring_v1\scores_0013.npz | 0.3820 MiB
+experiments\candidate_scoring_v1\scores_0014.npz | 0.3820 MiB
+experiments\candidate_scoring_v1\scores_0015.npz | 0.3820 MiB
+experiments\candidate_scoring_v1\scores_0016.npz | 0.3820 MiB
+experiments\candidate_scoring_v1\scores_0017.npz | 0.3820 MiB
+experiments\candidate_scoring_v1\scores_0018.npz | 0.3820 MiB
+experiments\candidate_scoring_v1\scores_0019.npz | 0.3820 MiB
+experiments\candidate_scoring_v1\scores_0020.npz | 0.3820 MiB
+experiments\candidate_scoring_v1\scores_0021.npz | 0.3820 MiB
+experiments\candidate_scoring_v1\scores_0022.npz | 0.3820 MiB
+experiments\candidate_scoring_v1\scores_0023.npz | 0.3820 MiB
+experiments\candidate_scoring_v1\scores_0024.npz | 0.3820 MiB
+experiments\candidate_scoring_v1\scores_0025.npz | 0.3820 MiB
+experiments\candidate_scoring_v1\scores_0026.npz | 0.3820 MiB
+experiments\candidate_scoring_v1\scores_0027.npz | 0.3820 MiB
+experiments\candidate_scoring_v1\scores_0028.npz | 0.3820 MiB
+experiments\candidate_scoring_v1\scores_0029.npz | 0.3820 MiB
+experiments\candidate_scoring_v1\scores_0030.npz | 0.3820 MiB
+experiments\candidate_scoring_v1\scores_0031.npz | 0.3820 MiB
+experiments\candidate_scoring_v1\scores_0032.npz | 0.3820 MiB
+experiments\candidate_scoring_v1\scores_0033.npz | 0.3820 MiB
+experiments\candidate_scoring_v1\scores_0034.npz | 0.3820 MiB
+experiments\candidate_scoring_v1\scores_0035.npz | 0.3820 MiB
+experiments\candidate_scoring_v1\scores_0036.npz | 0.3820 MiB
+experiments\candidate_scoring_v1\scores_0037.npz | 0.3820 MiB
+experiments\candidate_scoring_v1\scores_0038.npz | 0.3820 MiB
+experiments\candidate_scoring_v1\scores_0039.npz | 0.3820 MiB
+experiments\candidate_scoring_v1\scores_0040.npz | 0.3820 MiB
+experiments\candidate_scoring_v1\scores_0041.npz | 0.3820 MiB
+experiments\candidate_scoring_v1\scores_0042.npz | 0.3820 MiB
+experiments\candidate_scoring_v1\scores_0043.npz | 0.3820 MiB
+experiments\candidate_scoring_v1\scores_0044.npz | 0.3820 MiB
+experiments\candidate_scoring_v1\scores_0045.npz | 0.3820 MiB
+experiments\candidate_scoring_v1\scores_0046.npz | 0.1694 MiB
+experiments\candidate_scoring_v1\scoring_config.json | 0.0003 MiB
+experiments\candidate_scoring_v1\scoring_summary.csv | 0.0010 MiB
+experiments\dataset_quality_audit\automated_quality_audit.csv | 4.6665 MiB
+experiments\dataset_quality_audit\qualitative_review.csv | 0.1832 MiB
+experiments\dataset_quality_audit\qualitative_review_ai_assisted.csv | 0.2037 MiB
+experiments\dataset_quality_audit\qualitative_summary.csv | 0.0002 MiB
+experiments\dataset_quality_audit\quality_summary.csv | 0.0002 MiB
+experiments\final_splitting_v1\final_split_manifest.csv | 5.3556 MiB
+experiments\final_splitting_v1\split_config.json | 0.0003 MiB
+experiments\final_splitting_v1\split_summary.csv | 0.0001 MiB
+experiments\final_splitting_v1\test_manifest.csv | 0.4832 MiB
+experiments\final_splitting_v1\train_manifest.csv | 4.3355 MiB
+experiments\final_splitting_v1\validation_manifest.csv | 0.5371 MiB
+experiments\leakage_mitigation_v1\evaluation_group_manifest.csv | 0.8444 MiB
+experiments\leakage_mitigation_v1\group_sizes.csv | 0.0593 MiB
+experiments\leakage_mitigation_v1\leakage_mitigation_summary.csv | 0.0001 MiB
+experiments\leakage_mitigation_v1\mitigation_config.json | 0.0002 MiB
+experiments\leakage_mitigation_v1\potential_leakage_pairs.csv | 2.0233 MiB
+experiments\leakage_mitigation_v1\provisional_quarantine.csv | 0.7550 MiB
+experiments\leakage_mitigation_v1\provisional_train_manifest.csv | 3.7267 MiB
+experiments\leakage_mitigation_v1\train_evaluation_risks.csv | 1.5184 MiB
+experiments\quality_filtering\dataset_v1_manifest.csv | 3.3828 MiB
+experiments\quality_filtering\excluded_conversations.csv | 0.0312 MiB
+experiments\quality_filtering\filtering_summary.csv | 0.0002 MiB
+experiments\quality_filtering\known_poor_quality_review.csv | 0.0392 MiB
+experiments\quality_filtering\provisional_quality_quarantine.csv | 0.0392 MiB
+experiments\quality_filtering\retained_conversations.csv | 3.3835 MiB
+experiments\semantic_calibration\arabic_embeddings.npy | 5.9474 MiB
+experiments\semantic_calibration\arabic_indices.npy | 0.0311 MiB
+experiments\semantic_calibration\baseline_threshold_results.csv | 0.0032 MiB
+experiments\semantic_calibration\calibration_labeled.csv | 0.0980 MiB
+experiments\semantic_calibration\calibration_pairs.csv | 0.0979 MiB
+experiments\semantic_calibration\calibration_review.csv | 0.0979 MiB
+experiments\semantic_calibration\candidate_retrieval_summary.csv | 0.0004 MiB
+experiments\semantic_calibration\english_embeddings.npy | 0.0294 MiB
+experiments\semantic_calibration\english_indices.npy | 0.0003 MiB
+experiments\semantic_calibration\improved_calibration.csv | 0.1009 MiB
+experiments\semantic_calibration\improved_matching_errors.csv | 0.0002 MiB
+experiments\semantic_calibration\improved_threshold_results.csv | 0.0021 MiB
+experiments\semantic_calibration\independent_evaluation_results.csv | 0.0002 MiB
+experiments\semantic_calibration\independent_validation_labeled.csv | 0.1467 MiB
+experiments\semantic_calibration\independent_validation_review.csv | 0.1466 MiB
+experiments\semantic_calibration\method_comparison.csv | 0.0002 MiB
+experiments\seq2seq\final_model_v1\Seq2Seq_LSTM_v1.0.zip | 21.3214 MiB
+experiments\seq2seq\final_model_v1\final_selection.json | 0.0019 MiB
+experiments\seq2seq\final_model_v1\model_weights.pt | 22.8371 MiB
+experiments\seq2seq\final_model_v1\export_verification\cpu_gpu_portability.csv | 0.0011 MiB
+experiments\seq2seq\final_model_v1\export_verification\saved_prediction_parity.csv | 0.0012 MiB
+experiments\seq2seq\final_model_v1\standalone\export_manifest.json | 0.0010 MiB
+experiments\seq2seq\final_model_v1\standalone\final_selection.json | 0.0019 MiB
+experiments\seq2seq\final_model_v1\standalone\inference.py | 0.0101 MiB
+experiments\seq2seq\final_model_v1\standalone\model_weights.pt | 22.8371 MiB
+experiments\seq2seq\final_model_v1\standalone\tokenizer.json | 0.5844 MiB
+experiments\seq2seq\final_model_v1\test_evaluation\final_test_generation_metrics.csv | 0.0007 MiB
+experiments\seq2seq\final_model_v1\test_evaluation\final_test_metrics.csv | 0.0003 MiB
+experiments\seq2seq\final_model_v1\test_evaluation\final_test_metrics.json | 0.0004 MiB
+experiments\seq2seq\final_model_v1\test_evaluation\test_generated_responses.csv | 0.3941 MiB
+experiments\seq2seq\final_model_v1\test_evaluation\test_generation_detailed_results.csv | 0.4128 MiB
+experiments\seq2seq\full_v1\all_experiments_comparison.csv | 0.0004 MiB
+experiments\seq2seq\full_v1\best_model.pt | 22.8370 MiB
+experiments\seq2seq\full_v1\custom_generation_results.csv | 0.0021 MiB
+experiments\seq2seq\full_v1\decoding_comparison.csv | 0.0461 MiB
+experiments\seq2seq\full_v1\last_checkpoint.pt | 68.5310 MiB
+experiments\seq2seq\full_v1\model_config.json | 0.0008 MiB
+experiments\seq2seq\full_v1\scale_vs_full_decoding_metrics.csv | 0.0015 MiB
+experiments\seq2seq\full_v1\scale_vs_full_generation.csv | 0.0488 MiB
+experiments\seq2seq\full_v1\tokenizer.json | 0.5844 MiB
+experiments\seq2seq\full_v1\training_history.csv | 0.0010 MiB
+experiments\seq2seq\full_v1\context_ablation\context_ablation_results.csv | 0.0003 MiB
+experiments\seq2seq\metadata_backup\dataset_metadata_original.json | 0.0018 MiB
+experiments\seq2seq\model_selection_v1\automatic_generation_metrics.csv | 0.0011 MiB
+experiments\seq2seq\model_selection_v1\combined_validation_metrics.csv | 0.0027 MiB
+experiments\seq2seq\model_selection_v1\expanded_generation_metrics.csv | 0.0015 MiB
+experiments\seq2seq\model_selection_v1\expanded_generation_results.csv | 0.4564 MiB
+experiments\seq2seq\model_selection_v1\full_validation_comparison.csv | 0.0004 MiB
+experiments\seq2seq\model_selection_v1\generation_eval_samples.jsonl | 0.0816 MiB
+experiments\seq2seq\model_selection_v1\semantic_detailed_results.csv | 0.4788 MiB
+experiments\seq2seq\model_selection_v1\semantic_evaluation_summary.csv | 0.0017 MiB
+experiments\seq2seq\model_selection_v1\human_review\blind_human_review.csv | 0.0385 MiB
+experiments\seq2seq\model_selection_v1\human_review\blind_human_review_completed.csv | 0.0523 MiB
+experiments\seq2seq\model_selection_v1\human_review\human_evaluation_detailed.csv | 0.0588 MiB
+experiments\seq2seq\model_selection_v1\human_review\human_evaluation_summary.csv | 0.0010 MiB
+experiments\seq2seq\model_selection_v1\human_review\private_review_mapping.csv | 0.0576 MiB
+experiments\seq2seq\pilot_v1\best_model.pt | 22.8370 MiB
+experiments\seq2seq\pilot_v1\last_checkpoint.pt | 68.5198 MiB
+experiments\seq2seq\pilot_v1\model_config.json | 0.0005 MiB
+experiments\seq2seq\pilot_v1\pilot_generated_responses.csv | 0.0073 MiB
+experiments\seq2seq\pilot_v1\token_length_analysis.csv | 0.1687 MiB
+experiments\seq2seq\pilot_v1\tokenizer.json | 0.5844 MiB
+experiments\seq2seq\pilot_v1\train_manifest.csv | 0.7584 MiB
+experiments\seq2seq\pilot_v1\training_history.csv | 0.0005 MiB
+experiments\seq2seq\pilot_v1\truncation_analysis.csv | 0.0002 MiB
+experiments\seq2seq\pilot_v1\validation_manifest.csv | 0.0726 MiB
+experiments\seq2seq\scale_v1\best_model.pt | 22.8370 MiB
+experiments\seq2seq\scale_v1\generation_comparison.csv | 0.0087 MiB
+experiments\seq2seq\scale_v1\last_checkpoint.pt | 68.5308 MiB
+experiments\seq2seq\scale_v1\model_config.json | 0.0006 MiB
+experiments\seq2seq\scale_v1\tokenizer.json | 0.5844 MiB
+experiments\seq2seq\scale_v1\train_manifest.csv | 3.7924 MiB
+experiments\seq2seq\scale_v1\training_history.csv | 0.0010 MiB
+experiments\seq2seq\scale_v1\decoding_experiments\decoding_comparison.csv | 0.0464 MiB
+experiments\seq2seq\scale_v1\decoding_experiments\decoding_detailed_results.csv | 0.0490 MiB
+experiments\seq2seq\scale_v1\decoding_experiments\decoding_metrics.csv | 0.0007 MiB
+experiments\seq2seq\tuning_v1\baseline_vs_tuning.csv | 0.0005 MiB
+experiments\seq2seq\tuning_v1\tuning_results.csv | 0.0004 MiB
+experiments\seq2seq\tuning_v1\lr_0.0003\checkpoint.pt | 68.5194 MiB
+experiments\seq2seq\tuning_v1\lr_0.0010\checkpoint.pt | 68.5194 MiB
+experiments\shared_test_evaluation\test_generation_benchmark.jsonl | 0.4281 MiB
+models\Seq2Seq_LSTM_v1.0\export_manifest.json | 0.0010 MiB
+models\Seq2Seq_LSTM_v1.0\final_selection.json | 0.0019 MiB
+models\Seq2Seq_LSTM_v1.0\inference.py | 0.0101 MiB
+models\Seq2Seq_LSTM_v1.0\model_weights.pt | 22.8371 MiB
+models\Seq2Seq_LSTM_v1.0\tokenizer.json | 0.5844 MiB
+notebooks\export_seq2seq.py | 0.0172 MiB
+old\README.md | 0.0000 MiB
+old\models\seq2seq\Seq2Seq_LSTM_v1.0.zip | 21.3309 MiB
+
+================================================================================
+5. FINAL INVENTORY SUMMARY
+================================================================================
+Total inventoried files: 448
+Total inventoried size: 2.211 GiB
+
+Excluded directories:
+venv
+data\raw\anees\.git
+experiments\seq2seq\final_model_v1\standalone\__pycache__
+models\Seq2Seq_LSTM_v1.0\__pycache__
+
+Scan errors: 0
+
+INVENTORY COMPLETE
+No project files modified.
