@@ -1,0 +1,60 @@
+{
+  "status": "completed",
+  "dataset_version": "1.0",
+  "device": "cuda:0",
+  "gpu_name": "NVIDIA GeForce RTX 2050",
+  "precision": "FP32",
+  "tf32_enabled": false,
+  "peak_gpu_allocated_bytes": 113383936,
+  "torch_version": "2.11.0+cu128",
+  "batch_size": 16,
+  "weight_sha256": "e7c6c433fe0142f47475807510192f7100ede65dd357290a8b5b36d3e98ec3d7",
+  "plan_sha256": "5fdfe7b863b72765c04be676d10c71b81854afa33e3b922390275ed597431389",
+  "benchmark_sha256": "7b9caed82de0982372a9163c9e7c79c7105af220cfab8e7f3e9f8f562fa2317e",
+  "benchmark_samples": 1000,
+  "benchmark_overlap": 0,
+  "generation_evaluation_rerun": false,
+  "scope": "post-hoc conversation-specific exclusion; not exhaustive or a new blind test",
+  "source_adjudication": {
+    "SUF_0302": "similar_topic_with_translation_error; en_train_15399 blind date, train manifest",
+    "SUF_0330": "unrelated_with_generic_response_overlap; en_train_3956 Get changed, not retained"
+  },
+  "human_verification": "pending",
+  "results": {
+    "validation": {
+      "original_samples": 67710,
+      "sensitivity_samples": 67698,
+      "excluded_samples": 12,
+      "original_loss": 3.5546838795323827,
+      "sensitivity_loss": 3.55463482498983,
+      "delta_loss": -4.905454255288433e-05,
+      "original_perplexity": 34.97676134970432,
+      "sensitivity_perplexity": 34.97504562275877,
+      "delta_perplexity": -0.0017157269455481128,
+      "previous_colab_loss": 3.55468383,
+      "baseline_difference": 4.953238263993853e-08,
+      "baseline_reproduction_within_1e-4": true,
+      "elapsed_seconds": 315.8587893999975
+    },
+    "test": {
+      "original_samples": 75427,
+      "sensitivity_samples": 75421,
+      "excluded_samples": 6,
+      "original_loss": 3.566701600904259,
+      "sensitivity_loss": 3.5666997654016486,
+      "delta_loss": -1.8355026103478167e-06,
+      "original_perplexity": 35.39963824091282,
+      "sensitivity_perplexity": 35.39957326484406,
+      "delta_perplexity": -6.49760687636558e-05,
+      "previous_colab_loss": 3.566701542703676,
+      "baseline_difference": 5.820058301964082e-08,
+      "baseline_reproduction_within_1e-4": true,
+      "elapsed_seconds": 384.87697560000015
+    }
+  },
+  "dataset_modified": false,
+  "model_modified": false,
+  "retraining": false,
+  "metrics_csv": "SENSITIVITY_METRICS_20261208_173028_232023.csv",
+  "excluded_sample_losses_csv": "SENSITIVITY_EXCLUDED_SAMPLE_LOSSES_20261208_173028_232023.csv"
+}

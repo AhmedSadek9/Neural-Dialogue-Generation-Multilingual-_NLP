@@ -1,0 +1,557 @@
+﻿ANEES v1.0 — INDEPENDENT BILINGUAL CONVERSATION REVIEW
+40 conversation pairs | Reviewer packet | December 8, 2026
+Use REVIEW_INSTRUCTIONS.txt and complete HUMAN_REVIEW_40.csv.
+A and B are anonymized sides; each pair is a separate task.
+
+======================================================================
+BLIND_001
+Conversation A (ar)
+1. ذهبنا إلى معرض المقاطعة المحلية قبل يومين.
+2. هل قضيت وقتاً ممتعاً؟
+3. أجل، لقد أصغينا إلى الموسيقى، و(رود) بعض الرحلات.
+4. هذا يبدو مثل وقت عظيم!
+
+Conversation B (en)
+1. I cant wait for my disneyland vacation next summer.
+2. Oh nice, How long are you going for?
+3. I think me and my family is going there for 1 week it is going to be wonderfull.
+4. That sounds like a great time.
+
+======================================================================
+BLIND_002
+Conversation A (ar)
+1. لم أستطع الانتظار لرؤية فيلم في نهاية الأسبوع الماضي، كنت بحاجة إليه.
+2. كان ذلك جيدًا..
+3. لقد كان ممتعاً جداً
+4. يبدو وكأنه عطلة نهاية أسبوع جيدة!
+
+Conversation B (en)
+1. I am very excited to not have any plans this weekend. It's going to be so nice to relax for two whole days.
+2. Nice! I bet you cant wait! Do you anticipate to releax or do things to catch up?
+3. Just relaxing this weekend.
+4. Very nice! I bet its going to be a good happy weekend.
+
+======================================================================
+BLIND_003
+Conversation A (ar)
+1. نعم، أَصلّي أَنْ لا يَكُونَ وَجدَ أَو محاصرَ مثل هم يَحتجزونَني لطعن رجلِ مجهولِ.
+2. هذا يبدو غريباً جداً
+3. خطيرة، وهذا هو وضعي الأسوأ حتى الآن.
+4. أتمنى أن تكون بخير
+
+Conversation B (en)
+1. I smashed my finger in the door last night.
+2. Ouch sucks to be you! Jk Did you ice it down.
+3. Iiced it up but I was so mad because it was my fault for slamming the door.
+4. Yes hope you feel better.
+
+======================================================================
+BLIND_004
+Conversation A (ar)
+1. عندما كنت في الـ‍ ١٩ من عمري ، سرقت مالا من صديق جيد لشراء بعض الطعام ، فسألني عنه وأنكرت ان اعرف اي شيء .
+2. هل دفعت له؟
+3. لا، كنت سأفعل، لكنّه قال أنّه لو اكتشف كلّ شخص أنّي سرقته، فلن يهمّ إن ردّتها، لذا ظللت صامتاً، لقد مرّت 17 عاماً الآن.
+4. ذلك جيدُ Ttn.
+
+Conversation B (en)
+1. When I broke my arm in the past, I just knew mt brother was going to get me to the hospital. I had all the faith in the world.
+2. Did he get you there?
+3. He did, And I was okay in the end.
+4. Oh thats good.
+
+======================================================================
+BLIND_005
+Conversation A (ar)
+1. أنا وزوجي نخطط لرحلة كبيرة إلى واشنطن العاصمة
+2. هذا يبدو مثيراً جداً ما الذي تخطط لرؤيته بينما أنت هناك؟
+3. أريد حقاً الذهاب إلى (سميثسونيان) أحب التاريخ ولا أطيق الإنتظار حتى نصل
+4. (سميثسونيان) سيكون مذهلاً، لم أذهب إلى العاصمة بعد، آمل أن تحظوا بوقت رائع يا رفاق!
+
+Conversation B (en)
+1. Today I received and invitation to a big party in 2 weeks.
+2. Are you planning to attend?
+3. I knew the party was taking place, But didn't expect I was going to be invited, But sure I am looking forward, I've heard it is going to be amazing.
+4. I hope you have a great time!
+
+======================================================================
+BLIND_006
+Conversation A (en)
+1. What does your job involve?
+2. I'm the Project Manager so I have to make sure our projects run smoothly. I work with three Project Engineers. They take care of after-sales service and look after the maintenance side of the business.
+
+Conversation B (ar)
+1. ما هي خطتك المهنية الطويلة الأجل التي وضعتها لنفسك؟
+2. قبل كل شيء، آمل أن أمضي بضع سنوات في العمل في بعض الشركات الشهيرة لقيادة المهارات، ولإرساء أساس متين ولبناء شبكتي الشخصية. وعندما أشعر أنني قد تراكمت لدي خبرة كافية، آمل أن أتحمل مشروعاً. بطبيعة الحال، يتوقف الأمر على الوضع آنذاك والفرص التي تعرضها علي الشركات. وعلى المدى البعيد، آمل أن أكون ممارساً للأعمال الحرة.
+
+======================================================================
+BLIND_007
+Conversation A (en)
+1. Hello, Sir. Can I help you?
+2. What time is check-in?
+3. 12:00. You have to wait for a while.
+4. Ok.
+5. Well, Sir. Come with me. I will show you the waiting room. You must be tired. Have a short rest there. We will call you later.
+6. Thank you.
+
+Conversation B (ar)
+1. فندق (هيلتون)، هل يمكنني مساعدتك؟
+2. نود أن نحجز طاولة لـ 6 في 7: 00 مساءاً
+3. حسناً، سيدي، سنرتب لك واحداً
+4. هل يمكننا جلب المشروبات بأنفسنا؟
+5. آسف يا سيدي، ليس مسموحاً به في فندقنا
+6. حسناً، شكراً لك
+
+======================================================================
+BLIND_008
+Conversation A (en)
+1. I have regularly attending driving school and I am getting better every day.
+2. DId you get tickets? Or getting ready for your licease?
+3. Getting ready for my license. I think I am confident enough now in my abilities to pass the test.
+4. That's awesome! Good luck I'm sure you will do great.
+
+Conversation B (ar)
+1. لقد تدربت كثيرا على الركض استعدادا لسباق الـ‍ ٥٠ مترا في مدرستي !
+2. هل تتوقع الفوز؟
+3. أنا متحمسة جداً للفوز وأعتقد أنني واحدة من الأسرع في مدرستي
+4. هذا لطيف حظاً موفقاً
+
+======================================================================
+BLIND_009
+Conversation A (en)
+1. My son had all A's last year at school.
+2. Wow you must be so proud!
+3. Yes! I am so pleased with his performance!
+4. I hope he keeps it up!
+
+Conversation B (ar)
+1. قال مدرب كرة قدم ابني أشياء لطيفة حول مسرحيته العام الماضي وقال لي انه سوف تفعل ما يمكن للحصول عليه في فريقه هذا العام أيضا.
+2. هذا يبدو رائعاً، أنا سعيد أنه أبلى بلاء حسناً
+3. أنا كذلك أيضاً، أنا سعيد أنه يفعل شيئاً يحبه، في هذه المرحلة، أنا فقط أنتظر النص
+4. آمل أن يحصل على الفريق الذي يريده
+
+======================================================================
+BLIND_010
+Conversation A (ar)
+1. أَنا مبتهجُ بأنّني مَع زوجتِي.
+2. كيف كنتما معاً منذ مدة طويلة؟
+3. لقد كنا معا لمدة 10 سنوات.
+4. رائع، لقد جعلتك تهزم بسنة واحدة، أنت تعلم أني قرأت الزوجين المتوسطين من وقت الالتقاء إلى الوقت الذي تنتهي فيه الأمور بـ 6 سنوات
+
+Conversation B (en)
+1. People need to move over to the right lane, I hate when they go slow in the left.
+2. That is so true!
+3. How long have you guys been together.
+4. Weve been together for 10 years.
+
+======================================================================
+BLIND_011
+Conversation A (en)
+1. I do not like being in small spaces.
+2. Me neither. I get very tense at those times. Were you in one recently?
+3. Yes, I was trapped in an elevator.
+4. Oh no that's horrible. I bet that was a scary experience.
+
+Conversation B (ar)
+1. أنا متأكد من أن الجميع خائف من أن يكون محاصراً في مصعد وأستطيع أن أؤكد أنها صدمة كبيرة
+2. يا إلهي، هل حدث لك مؤخراً؟
+3. نعم فقط قبل أسبوعين المصعد توقف و الأنوار انطفأت و يجب أن أعترف أني صرخت
+4. هذا يبدو مرعباً لابد أنه كان كابوساً بالنسبة لك
+
+======================================================================
+BLIND_012
+Conversation A (en)
+1. I'm getting ready to meet my final exams.
+2. When are they?
+3. In this week, 3 days to go.
+4. Good luck.
+
+Conversation B (ar)
+1. ذهبت لمقابلة عمل ويبدو أن الأمر سار بشكل جيد
+2. هذا عظيم متى ستكتشف ذلك؟
+3. يجب أن يكون أسبوعين، على افتراض أنهم يسيرون في الوتيرة التي قالوا أنهم سيفعلون.
+4. حظاً موفقاً أتمنى أن تحصل عليه
+
+======================================================================
+BLIND_013
+Conversation A (ar)
+1. لقد زرت يتيما ذات مرة وكانت لحظة حقيقية جدا ، وجعلتني أدرك كم يجب ان اكون شاكرا لعائلة .
+2. لا بد أن ذلك كان ولحظة عاطفية وحادة بالنسبة لك
+3. نعم بالتأكيد كانت كذلك، لقد كنت أنوي تعليم الطفل بعض الأشياء
+4. يا لها من لحظة مذهلة، أعتقد دائماً أن الأطفال لديهم الكثير ليعلمونا إياهم
+
+Conversation B (en)
+1. I am so happy school is back.
+2. Indeed. It would be fun to see your friends again and be around them.
+3. Yes, But I am a teacher.
+4. I think being with children is a joy that not everybody can understand.
+
+======================================================================
+BLIND_014
+Conversation A (en)
+1. I'm playing the new WoW xpac :D.
+2. What is that?
+3. World of warcraft.
+4. Oh nice, I never got into those games.
+
+Conversation B (ar)
+1. لعبتي المفضلة لديها توسع يوم الاثنين، لا أستطيع الانتظار.
+2. أي لعبة؟
+3. ورلد للعربات الحربية، لقد كان المفضل لدي لسنوات.
+4. رائع، لقد سمعت عنه ولكن لم ألعب أبداً، أنا لست بارعاً في الألعاب.
+
+======================================================================
+BLIND_015
+Conversation A (en)
+1. I wasmowing the lawn, And a rock flew and broke my neighbor's window.
+2. Oh no... Were they relaxed about it or did it cause a problem?
+3. They didn't even know what happened, But I got myself to let them know although I was terribly scared of the expenses.
+4. Well glad they didnt freak out on you, Some people arent as understanding. I bet it was pricey.
+
+Conversation B (ar)
+1. ذات مرّة، ظننتُ أنّ شخصاً ما كان يحاول اقتحام منزلي.
+2. لا بد أنه كان مرعباً!
+3. أجل، كنت خائفة حقاً، انتهى الأمر بكوني على ما يرام، في الواقع كانت مجرّد سقيفة تفتّش سقفي ولم يخبرني أحد عنها.
+4. كان عليهم أن يُعلموك إلى أين سيقومون بهذا العمل
+
+======================================================================
+BLIND_016
+Conversation A (ar)
+1. شخص ما كاد أن يقتلني في اليوم الآخر
+2. يا إلهي، ماذا حدث؟
+3. شخص ما كاد أن يضربني بسيارة
+4. أنا سعيد لأنك بخير هذا يبدو مرعباً
+
+Conversation B (en)
+1. Have you ever been in a car crash before?
+2. Yeah I have, It wasn't serious but I gotrearended.
+3. I gotT-boned once, I'll never forget spinning around in that car, Hearing the tires squalling. It was really scary.
+4. That's terrifying, I'm so glad you're okay.
+
+======================================================================
+BLIND_017
+Conversation A (en)
+1. Can I give you a hand?
+2. Thanks.
+
+Conversation B (ar)
+1. لا تكوني خجولة تناولي المزيد من الدجاج
+2. شكراً..
+
+======================================================================
+BLIND_018
+Conversation A (ar)
+1. لا تلقي بوزنك حولي لا أستطيع تحملك أكثر من ذلك
+2. أنا أجرؤك على قول ذلك مرة أخرى.
+
+Conversation B (en)
+1. It's awfully hot.
+2. You can say that again.
+
+======================================================================
+BLIND_019
+Conversation A (en)
+1. I had some licorice candies recently. My grandfather used to buy them for me all the time when I was little.
+2. Probably brought back some memories?
+3. Definitely. It made me happy and sad at the same time!
+4. Well at least it brought back some good memories!
+
+Conversation B (ar)
+1. شعرتُ أنّي أشعر بالحُضُور الحُتميّة التي تمرّ بمُمتلكات طفولة قديمة.
+2. هل جلبت لك الكثير من الذكريات الجيدة؟
+3. أجل، بالتأكيد، لقد كان عظيماً.
+4. هذا رائع، أحياناً أتمنى لو أستطيع العودة إلى طفولتي ربما لو ليوم واحد فقط
+
+======================================================================
+BLIND_020
+Conversation A (en)
+1. My son recently was jumping on the couch and broke it.
+2. Wow! Did you punish him or anything?
+3. I was so mad! I ended up telling him to get to his room and he would have to work off paying for a new couch.
+4. Well I hope he learns his lesson!
+
+Conversation B (ar)
+1. عندما كنت في المدرسة المتوسطة كان هناك ذلك الفتى الذي جلس أمامي في الثامنه كان يحاول دائماً أن يجعلني أقبّله قبل أن يبدأ الصف
+2. هل كان لديك أي مشاعر تجاهه؟
+3. لا، الأمر برمته كان غريباً نوعاً ما و محرجاً حقاً، كان يجلس في المكتب في الأمام ويستدير ويسألني أساساً أن أقبله أمام الفصل بأكمله. كنت أعرفه فقط من ذلك الفصل، عادةً ما أحطم ملفي في وجهه بدلاً من ذلك.
+4. هاها، هذا لطيف جداً، أنا متأكد من أنه أحب أن تضايقه هكذا! أراهن أن زملائك في الصف ضحكوا كثيراً أيضاً!
+
+======================================================================
+BLIND_021
+Conversation A (en)
+1. I love my wife because she's loyal and she always takes care of me.
+2. Thats a wonderful thing how long have you been married?
+3. For over 5 years now.
+4. Very nice its always good to find a faithful and loving woman.
+
+Conversation B (ar)
+1. عندما أرى زوجتي أنا سعيدة جداً إنها كل ما يمكن أن أريده في الحياة
+2. إنها فتاة محظوظة منذ متى وأنتما معاً؟
+3. خمس سنوات، وآمل للباقي في حياتي.
+4. أتمنى لكما الأفضل!
+
+======================================================================
+BLIND_022
+Conversation A (en)
+1. I have my first test in my class on Monday. I have studied a lot and feel more than ready for it!
+2. You sound confident. What subject is the class?
+3. It is an accounting class! That is my degree I am going for!
+4. Awesome. I'm sure you'll do well then.
+
+Conversation B (ar)
+1. لدي اختبار قادم في الأسبوع القادم
+2. هل تشعر بأنك مستعد لذلك؟
+3. لقد قضيت الكثير من الوقت في الدراسة في الأسبوع الماضي
+4. هذا عظيم، أعتقد أنك ستفعلها بشكل رائع!
+
+======================================================================
+BLIND_023
+Conversation A (en)
+1. My friends threw an unexpected birthday party for me. I thought they'd forgotten...
+2. That is nice of your friend. I hope you enjoyed it.
+3. I did! It was a very nice gesture.
+4. You can return the favor one day. That is what friends are for!
+
+Conversation B (ar)
+1. وجدتُ محفظة وأعيدتها إلى المالك.
+2. هذا لطف كبير منك، سأكون فخوراً بنفسي لو استطعت فعل شيء كهذا
+3. نعم، كنت راضياً جداً عن سلوكي
+4. آمل أن يكافئكِ أو تكافئكِ على الرغم من ذلك
+
+======================================================================
+BLIND_024
+Conversation A (en)
+1. I have a big exam for college coming up, I have been studying day and night.
+2. What's the exam on?
+3. It is for my molecular biology class, I feel pretty good that I am going to Ace it.
+4. I wish you good luck!
+
+Conversation B (ar)
+1. كان عليّ أن أذهب وأجري اختباراً للحصول على شهادة، وكنت أشعر بشعور جيد حيال ذلك، لقد كنت أدرس منذ أيام.
+2. يبدو أنّك كنت مُستعدّاً.
+3. سأكون خبيرة صيدلية معتمدة، لا أطيق الانتظار لأعرف إن كنت قد فعلتها.
+4. هذا عظيم أتمنى لك حظاً سعيداً
+
+======================================================================
+BLIND_025
+Conversation A (ar)
+1. ذات مرة تغوطت في سروالي عندما كنت أحاول أن أضيء ريحاً
+2. لقد فعلت ذلك من قبل هذا ليس ممتعاً
+3. أجل، كان عليّ أن أسير إلى المنزل بالعار!
+4. آمل أن تكون قد رميت تلك السراويل
+
+Conversation B (en)
+1. I took a sip of milk at work and it was sour.
+2. Oh yuck. Maybe it was expired then?
+3. I am pretty sure. I was really sickened by it.
+4. I hope you threw it out!
+
+======================================================================
+BLIND_026
+Conversation A (en)
+1. I got pulled over by the police today.
+2. Oh that really suckks.
+3. Yeah, I was so scared when it happened.
+4. I see what you mean i would be too.
+
+Conversation B (ar)
+1. كنت في رحلة طائرة و مررنا باضطراب حاد جداً
+2. لا بدّ أنّ ذلك كان مخيفاً...
+3. أجل، لقد كنت خائفاً جداً من أن نتحطم
+4. أُراهنتُ على ذلك.
+
+======================================================================
+BLIND_027
+Conversation A (ar)
+1. لقد سقطت في العمل اليوم وشعرت بأنني أحمق و كان يجب أن أُنقل من الموقع إلى عيادة طبية
+2. لا يجب أن تشعري بالحماقة على الرغم من أن هذا قد يحدث لأي شخص
+3. ما زلت أشعر بالألم قليلاً لكنني قادرة على المشي قليلاً لم أرى أن الأرضية كانت رطبة على الإطلاق
+4. أتمنى أن تشعر بتحسن قريباً!
+
+Conversation B (en)
+1. I was really mad when I walked out my door the other day to go to work and my neighbors big dog jumped up on me and knocked me over.
+2. Did you get hurt?
+3. Yes, I hurt my back and couldn't even go to work. Shouldn't the dog be on a leash. Ugh!
+4. I hope you get better soon!
+
+======================================================================
+BLIND_028
+Conversation A (ar)
+1. لقد قمت بتشويش المرحاض في منزل صديقة عن طريق الصدفة لم أخبرهم
+2. هل كان لديك ضلع حاد أو شيء من هذا القبيل؟
+3. أجل، إنّها حالة طبيّة شرعيّة، لديّ متلازمة صحّيّة عصبيّة.
+4. أنا واثق أن صديقك سيسامحك
+
+Conversation B (en)
+1. I can't believe I forgot my girlfriends name.
+2. How did that happen?
+3. I just had a brain fart.
+4. That's okay, She will forgive you.
+
+======================================================================
+BLIND_029
+Conversation A (en)
+1. I wonder if you could help me, I'm looking for a room.
+2. Well, I have got a vacancy.
+3. What sort of price are you asking?
+4. Eight dolls fifty a week excluding laundry.
+5. Would it be convenient to see the room?
+6. Can you call back later? We're right in the middle of lunch.
+
+Conversation B (ar)
+1. صديق أخبرني أنه قد يجد غرفة هنا
+2. نعم، سيكون لدي غرفة خالية الأسبوع القادم
+3. ماذا تُكلّفُ؟
+4. 12، 000 يوان في السنة، ولكن لا يمكن أن يكون الزوار يعيشون فيها.
+5. حسناً، هل سيكون من المناسب النظر إلى الغرفة أولاً؟
+6. هل يمكنك العودة لاحقاً نحن في منتصف العشاء
+
+======================================================================
+BLIND_030
+Conversation A (en)
+1. I'm really excited for this next weekend!
+2. What's happening this weekend? I hope you have some good things planned.
+3. A friend that has been living overseas for the last year or so is going to come back to visit finally!
+4. That's awesome! I'm very excited for you this is a good event for you!
+
+Conversation B (ar)
+1. أنا متحمس جدا اليوم!
+2. من الجيد سماع هذا لماذا؟
+3. صديقتي تقيم حفلة عيد ميلاد اليوم ولم أرها منذ أكثر من عام
+4. نجاح باهر، أنت بالتأكيد يجب أن تكون متحمس وتطلع إلى ذلك!
+
+======================================================================
+BLIND_031
+Conversation A (ar)
+1. طفلي الوحيد تخرج للتو من المدرسة الثانوية
+2. -أراهن أنك كنت فخوراً حقاً؟
+3. أجل، والآن هو ذاهب إلى الجامعة ليفعل أشياء عظيمة!
+4. أنا متأكد من أنه سيفعل حظاً موفقاً له
+
+Conversation B (en)
+1. My son just graduated from high school! He has worked so hard, And he even earned a scholarship.
+2. Congratulations to you both! What's he going to study in college?
+3. Thank you! He is going to study Computer Science!
+4. That's a great degree for the future and getting a job. Good luck to him.
+
+======================================================================
+BLIND_032
+Conversation A (ar)
+1. في حاجة إلى بعض المال الإضافي، استخدمت الفكة الاحتياطية في سيارتي لشراء خدش قبالة التذكرة.
+2. رائع، أي نوع من التذاكر، أي نوع من التذاكر، المونبولي، السعر صحيح، سكرابل؟
+3. لقد كان (بلاك جاك) لم أربح أي شيء على الرغم من ذلك
+4. حظاً موفقاً في المرة القادمة أحب أن أخدش
+
+Conversation B (en)
+1. My friend is so luck. We both bought some scratch off tickets and he won $100. I didnt win anything.
+2. Did he at least take you out to lunch with the winnings?
+3. Not eve. I really wish it were me that won.
+4. Maybe you will win next time.
+
+======================================================================
+BLIND_033
+Conversation A (ar)
+1. لا أطيق صبراً لأغادر في عطلة الأسبوع القادم، فأنا أواجه صعوبة في التركيز على العمل.
+2. يبدو أنّك محروق، إلى أين أنت ذاهب؟
+3. سأذهب للشاطئ سيكون هناك الكثير من المرح
+4. الشاطئ رائع عندما يكون الطقس جيد أتمنى أن تستمتعوا بوقتكم
+
+Conversation B (en)
+1. Next week my vacation starts. I am really looking forward to it.
+2. I bet you cant wait. WHere are going for your vacation?
+3. I always wanted to visit Miami, I can't wait to visit the beach and take in all the fun.
+4. Miami sounds like a great place to go for a vacation. I wish I was going with you!
+
+======================================================================
+BLIND_034
+Conversation A (en)
+1. I'm really mad at Bob.
+2. What for? ( Why? ).
+
+Conversation B (ar)
+1. تم تغيير تغييرها!
+2. من أجل ماذا؟
+
+======================================================================
+BLIND_035
+Conversation A (ar)
+1. كلبتي الجديدة تبلي بلاءً حسناً لقد تدربت في أسبوع
+2. أي نوع من الكلاب.
+3. إنها من آل (جاك راسل) إنها تحب أن تحضن في حضني
+4. إنها تبدو رائعة حقاً
+
+Conversation B (en)
+1. My dogs passed away 2 years ago. My family adopted me one this past weekend on my birthday.
+2. Sorry to hear about your other ones... What breed is the new one.
+3. Thank you. She's a jack russel and very spunky!
+4. Haha nice never a dull moment I bet.
+
+======================================================================
+BLIND_036
+Conversation A (ar)
+1. لقد سرق صديقي حاسوبي المحمول كمزحة وأعاده لي في وقت متأخر من الليل
+2. يا لها من مقلب فظيع، كنت سأبكي ماذا فعلت عندما أعادها صديقك؟
+3. لقد لكمته، كنت غاضباً جداً وغاضباً
+4. كنت سأكون غاضباً جداً أيضاً على أمل أنه تعلم ألا يسحب هذا النوع من المزح عليك مجدداً
+
+Conversation B (en)
+1. I saw a man staring at my girlfriend in the restaurant.
+2. People really need to be more respectful. What did you do?
+3. I punched him in the face, Of course. I was furious.
+4. He deserved it, That scumbag.
+
+======================================================================
+BLIND_037
+Conversation A (ar)
+1. أنا متوتّر جدّاً، لديّ موعد مُكفّر قريبًا.
+2. هذا مثير نوعاً ما
+3. نوعاً ما، أنا فقط متوترة حقاً!
+4. حسناً، كن على طبيعتك، إن لم تنجح، فكّر في الأمر كممارسة!
+
+Conversation B (en)
+1. I just had a job interview and I'm waiting to hear if I got the job.
+2. Congratulations. I hope you get it?
+3. Me too. I'm feeling pretty nervous about it.
+4. Just relax. If its meant to be it will be.
+
+======================================================================
+BLIND_038
+Conversation A (ar)
+1. شخص ما كاد أن يقتلني في اليوم الآخر
+2. ماذا حدث لو لم تمانعي سؤالي؟
+3. كادت السيارة أن تصدمني، كانت مخيفة.
+4. سعيد لسماع أنك بخير
+
+Conversation B (en)
+1. Have you ever been in a car crash before?
+2. Yeah I have, It wasn't serious but I gotrearended.
+3. I gotT-boned once, I'll never forget spinning around in that car, Hearing the tires squalling. It was really scary.
+4. That's terrifying, I'm so glad you're okay.
+
+======================================================================
+BLIND_039
+Conversation A (ar)
+1. خلال أسبوعين سأعود للتدريس مع مجموعة جديدة من الأطفال
+2. هل أنت متحمس للمجموعة الجديدة؟
+3. أنا كذلك، لكن عصبية قليلاً أيضاً.
+4. حسناً، آمل أن يسير الأمر على خير ما يرام!
+
+Conversation B (en)
+1. I'm a bit nervous- I have an upcoming certification exam to take for my teaching license and it's a big deal.
+2. That's an amazing accomplishment! I'm sure you'll do great! Have you been studying a lot?
+3. I've been studying a WHOLE lot - so I think I'll do okay, But it's still making me feel nervous.
+4. I hope you can stay calm, You seem really well prepared!
+
+======================================================================
+BLIND_040
+Conversation A (ar)
+1. الناس يجب أن ينتقلوا إلى الطريق الصحيح أكره عندما يسيرون ببطء في اليسار
+2. هذا صحيح جداً!
+3. منذ متى وأنتم يا رفاق معا.
+4. لقد كنا معا لمدة 10 سنوات.
+
+Conversation B (en)
+1. I am joyful that I am with my wife.
+2. How you been together long?
+3. We have been together for 10 years.
+4. Awesome. I've got you beat by 1 year. You know I just read the average couple from the time to meet to the time the ends things is 6 years. If you make it past that it will probably last for every.
+

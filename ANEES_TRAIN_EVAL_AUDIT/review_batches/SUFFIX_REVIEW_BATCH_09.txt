@@ -1,0 +1,782 @@
+===========================================================================
+ANEES V1.0 - SUFFIX LEAKAGE REVIEW
+===========================================================================
+Date: 2026-12-08 15:51:02.125874
+Batch: 9/14
+Pairs: 30
+
+===========================================================================
+Review ID: SUF_0241
+Left ID: ar_train_9179
+Left Split: train
+Right ID: en_valid_423
+Right Split: validation
+Suffix similarity: 0.8639802932739258
+Ordered similarity: 0.5198507905006409
+
+LEFT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: هل لي أن أتحدث إلى الزواج؟
+Turn 2: إنها في اجتماع حتى الظهر
+Turn 3: حسناً، سأجربها حينها
+Turn 4: حسناً، شكراً لك.
+
+RIGHT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: Bob from accounting is on the line. Do you want to speak with him?
+Turn 2: Yes, I need to talk to him.
+Turn 3: I'll put the call through then.
+Turn 4: Thank you.
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: SUF_0242
+Left ID: ar_valid_2852
+Left Split: validation
+Right ID: en_train_17370
+Right Split: train
+Suffix similarity: 0.7811086177825928
+Ordered similarity: 0.5191727876663208
+
+LEFT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: أنا أنتظر أن أسمع عن فرصة عمل مربحة ستكون إلى حد كبير وظيفة أحلامي
+Turn 2: هذا عظيم، كم من الوقت ستنتظرين؟
+Turn 3: لست متأكداً، آمل أن أسمع هذا الأسبوع القادم أشعر بالرضا عن فرصي
+Turn 4: ويسرني أنكم واثقون جداً من آفاقكم، وآمل أن تسمعوا منها شيئاً قريباً جداً.
+
+RIGHT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: I applied for a better position within my job, Crossing my fingers I hear positive news!
+Turn 2: That is great you showed the initiative to apply. It is common to be a bit nervous.
+Turn 3: Yes, I'm eager to hear back already.
+Turn 4: Just think positive thoughts and I am sure you will get the news shortly.
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: SUF_0243
+Left ID: ar_train_13034
+Left Split: train
+Right ID: en_valid_4898
+Right Split: validation
+Suffix similarity: 0.7536027431488037
+Ordered similarity: 0.5190699696540833
+
+LEFT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: مرحباً، لقد كنت أفقد وزني مؤخراً وقد ساعدتني في قلقي
+Turn 2: أراهن أنكِ تشعرين بشعور رائع أيضاً
+Turn 3: بالتأكيد سأفعل، إنه رائع
+Turn 4: هذا رائع!
+
+RIGHT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: A few months ago I could barely walk up a flight of stairs without having to catch my breath, But I bit the bullet and have been training.
+Turn 2: How has that been going for you?
+Turn 3: Wonderful! It's definitely hard work, But I continue on, Even on the days I don't want to. Today I discovered I can now comfortably run an uphill mile and I feel very confident!
+Turn 4: That's amazing!
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: SUF_0244
+Left ID: ar_train_52544
+Left Split: train
+Right ID: en_valid_2614
+Right Split: validation
+Suffix similarity: 0.76690274477005
+Ordered similarity: 0.5189523696899414
+
+LEFT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: أفتقد قضاء عطلة صيفية كما كنت عندما كنت طفلاً، عندما كنت طفلاً، أثناء الصيف، كنت أقابل أبناء عمومتي وحظينا بالكثير من المرح.
+Turn 2: ما الذي تفعله عادة مع أبناء عمومتك؟
+Turn 3: عادةً ما نُخيّم، قضينا وقتاً طويلاً في البحيرة.
+Turn 4: هذا رائع حقاً ما هي البحيرة التي ذهبت إليها؟
+
+RIGHT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: We had a pretty fun family vacation about a month ago.
+Turn 2: Sweet! Where did you go?
+Turn 3: We went to a lake not far from here. We had a ton of fun on the boat... Nobody else was on the water one of the days!
+Turn 4: That would be awesome to have the whole lake to yourself! My guess is the weather was nice too if you guys got to use the boat most days!
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: SUF_0245
+Left ID: ar_valid_1092
+Left Split: validation
+Right ID: en_train_12699
+Right Split: train
+Suffix similarity: 0.6655060052871704
+Ordered similarity: 0.5187918543815613
+
+LEFT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: أنا حقاً في مكان ما بخصوص المقابلة
+Turn 2: خذ الأمور بسهولة لقد قمت بما يكفي من التحضيرات
+Turn 3: أنا في مثل هذه الحاجة إلى وظيفة أنني لا أستطيع تحمل أي أخطاء.
+Turn 4: أنا متأكد من أنك سوف تمررها.
+
+RIGHT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: I began my new job today! I'm hoping I do really well there.
+Turn 2: How do you like it so far.
+Turn 3: It's not bad. The work is easy and I think I perform well. I do hope I get a raise soon.
+Turn 4: I am sure you will.
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: SUF_0246
+Left ID: ar_train_22092
+Left Split: train
+Right ID: en_valid_4041
+Right Split: validation
+Suffix similarity: 0.6830453872680664
+Ordered similarity: 0.5185421705245972
+
+LEFT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: حسناً، أنا عالق في العمل اليوم، لقد اشتريت تذكرة يانصيب الأسبوع الماضي
+Turn 2: حسناً على الأقل يمكنك أن تكون هنا أثناء العمل
+Turn 3: كما يمكنك أن تتخيل أنني كنت مُنزعجاً جداً لأكتشف أنني لم أطابق الرقم الواحد حتى!
+Turn 4: رُبّما في المرة القادمة.
+
+RIGHT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: Sometimes life just gives you lemons. At an old job of mine, I had what will probably remain the worst performance review of my life.
+Turn 2: Well you can get better.
+Turn 3: I'm not sure it was really about my performance at all. I was surprised by the presence of my only adversary there, And informed that a large part of my position would be dissolved, And I would be answering phones.
+Turn 4: You will do better next time, I promise.
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: SUF_0247
+Left ID: ar_train_25379
+Left Split: train
+Right ID: en_valid_2686
+Right Split: validation
+Suffix similarity: 0.6965080499649048
+Ordered similarity: 0.5185327529907227
+
+LEFT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: شعرت بالسوء لأنني كنت أراسل صديقتي السابقة في ذلك اليوم
+Turn 2: هذا يمكن أن يكون محرجا، هل لديك شريك جديد؟
+Turn 3: أجل، لم أردها أن تغضب خصوصاً منذ أن استمتعت حقاً بالتحدث مع طليقي مجدداً
+Turn 4: لا، لنأمل أن تكون مستعدة لبعض العمل مع فتاة أخرى
+Turn 5: هذه ليست فكرة سيئة
+
+RIGHT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: I broke one of my mom's crystal figurine, I tried hard not to tell her but in the end I felt so bad I had to tell her.
+Turn 2: Aw, That's too bad. You did the right thing by telling her though.
+Turn 3: Yes, She didn't even get mad. I still felt so guilty about it though.
+Turn 4: Maybe you could save up and purchase her a new one.
+Turn 5: Honestly that is such a wonderful idea!
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: SUF_0248
+Left ID: ar_train_21282
+Left Split: train
+Right ID: en_valid_4441
+Right Split: test
+Suffix similarity: 0.7695885896682739
+Ordered similarity: 0.5184942483901978
+
+LEFT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: لدي مدرس إحصائيات خلال الصيف
+Turn 2: كيف نجح الأمر معك؟
+Turn 3: أعتقد أني سأستمتع جيداً سأبلي جيداً في هذا الفصل الدراسي
+Turn 4: حظاً موفقاً أتمنى أن يسير كل شيء على ما يرام
+Turn 5: شكراً..
+
+RIGHT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: I'm finally almost done with my associate's degree! I technically started wayyyy back in 2011, But I just got serious in 2016.
+Turn 2: Oh that's great! Congratulations on your upcoming finish!
+Turn 3: Thank you. :) I only have three classes left to take. I'm so excited.
+Turn 4: That's amazing. I wish you the best of luck with the remaining classes!
+Turn 5: Thanks a lot ;).
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: SUF_0249
+Left ID: ar_valid_2918
+Left Split: validation
+Right ID: en_train_13459
+Right Split: train
+Suffix similarity: 0.7111219167709351
+Ordered similarity: 0.5183166265487671
+
+LEFT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: لقد زرت يتيما ذات مرة وكانت لحظة حقيقية جدا ، وجعلتني أدرك كم يجب ان اكون شاكرا لعائلة .
+Turn 2: لا بد أن ذلك كان ولحظة عاطفية وحادة بالنسبة لك
+Turn 3: نعم بالتأكيد كانت كذلك، لقد كنت أنوي تعليم الطفل بعض الأشياء
+Turn 4: يا لها من لحظة مذهلة، أعتقد دائماً أن الأطفال لديهم الكثير ليعلمونا إياهم
+
+RIGHT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: I am so happy school is back.
+Turn 2: Indeed. It would be fun to see your friends again and be around them.
+Turn 3: Yes, But I am a teacher.
+Turn 4: I think being with children is a joy that not everybody can understand.
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: SUF_0250
+Left ID: ar_valid_3216
+Left Split: validation
+Right ID: en_train_16072
+Right Split: train
+Suffix similarity: 0.7586300373077393
+Ordered similarity: 0.5181773900985718
+
+LEFT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: مرحباً، لقد ارتكبت خطأً فادحاً، لقد قمت بتعليق من دون نوايا سيئة من الكبار، قمت بربطهم بالديناصورات، وسمعها أبي، نظر إليّ في عينيّ، وأخبرني أنّك أيضاً يمكن أن تكون واحداً منهم، شعرت بالسوء.
+Turn 2: هذا يبدو كأنه صعب هل قبل والدك اعتذارك؟
+Turn 3: نعم، ولكن أشعر وكأنني صرصور.
+Turn 4: حسنا، أنا متأكد من أنه يفهم، وأنت لا ينبغي أن تشعر سيئة جدا، طالما كنت الاعتذار أنت بخير.
+Turn 5: شكراً..
+
+RIGHT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: My vehicle was involved in a crash.
+Turn 2: Are you okay?
+Turn 3: Yes I am.
+Turn 4: I'm glad you didn't get hurt.
+Turn 5: Thanks.
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: SUF_0251
+Left ID: ar_train_10448
+Left Split: train
+Right ID: en_valid_27
+Right Split: test
+Suffix similarity: 0.8336920142173767
+Ordered similarity: 0.518094539642334
+
+LEFT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: العميل الذي ستقابله غداً يحب أن يطرح الكثير من الأسئلة لذا يجب أن تكون مستعداً جيداً
+Turn 2: أرى ذلك.
+
+RIGHT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: Have you got change for a thousand?
+Turn 2: Let me see.
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: SUF_0252
+Left ID: ar_valid_1129
+Left Split: test
+Right ID: en_train_22
+Right Split: train
+Suffix similarity: 0.653935432434082
+Ordered similarity: 0.5179876685142517
+
+LEFT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: السّيد تشين، هَلْ تَتدبّرُ إذا أُدخّنُ؟
+Turn 2: أنا آسف سيدة (لين) نحن لا نسمح بالتدخين في المكتب
+
+RIGHT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: Do you have a light?
+Turn 2: Sorry, I don't smoke.
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: SUF_0253
+Left ID: ar_valid_2685
+Left Split: validation
+Right ID: en_train_30427
+Right Split: train
+Suffix similarity: 0.7176006436347961
+Ordered similarity: 0.5179167985916138
+
+LEFT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: هناك ترقية قادمة في عملي، أنا متأكد من أنني سأحصل عليها.
+Turn 2: لطيف، لأي موقع.
+Turn 3: كمشرفة ، اشعر ان كل عملي الدؤوب ومهارتي اعطاني المسار الداخلي لهذا المنصب .
+Turn 4: هذا رائع جداً، يجب أن تأخذ المبادرة حقاً أحسنت عملاً
+
+RIGHT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: The best thing happened at work today!
+Turn 2: Tell me more, Sounds exciting!
+Turn 3: Well we have these weekly meetings about our goals and today I was recognized by name in front of everyone for a job well done.
+Turn 4: Good on you! You finally got recognition for your hard work.
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: SUF_0254
+Left ID: ar_train_19781
+Left Split: train
+Right ID: en_valid_4361
+Right Split: validation
+Suffix similarity: 0.7250176668167114
+Ordered similarity: 0.5178542733192444
+
+LEFT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: وجدتُ محفظة وأعيدتها إلى المالك.
+Turn 2: هذا لطف كبير منك، سأكون فخوراً بنفسي لو استطعت فعل شيء كهذا
+Turn 3: نعم، كنت راضياً جداً عن سلوكي
+Turn 4: آمل أن يكافئكِ أو تكافئكِ على الرغم من ذلك
+
+RIGHT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: My friends threw an unexpected birthday party for me. I thought they'd forgotten...
+Turn 2: That is nice of your friend. I hope you enjoyed it.
+Turn 3: I did! It was a very nice gesture.
+Turn 4: You can return the favor one day. That is what friends are for!
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: SUF_0255
+Left ID: ar_train_18789
+Left Split: train
+Right ID: en_valid_3471
+Right Split: validation
+Suffix similarity: 0.770717442035675
+Ordered similarity: 0.5178080201148987
+
+LEFT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: مزيج (شيواواوا) الخاص بإبنتي تم تشخيصه بمرض المناعة الذاتية عندما كانت مجرّد جرو
+Turn 2: أوه، لا، القليل من الفقراء شيء.
+Turn 3: نعم، كان من الصعب التعامل معها، لكنها كانت تتمتع بحياة جيدة حقاً، وقد توفيت في السادسة من عمرها في شهر فبراير الماضي.
+Turn 4: أنا جداً متعاطفة التفكير في الأمر أنا آسف
+
+RIGHT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: I have a beautiful gray cat named Stormy. Unfortunately she's contracted feline AIDS.
+Turn 2: Oh no, That sounds horrible.
+Turn 3: Yep, She's pretty far gone now. I now have to consider putting her down.
+Turn 4: I am sorry, That is a sad thing to go through.
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: SUF_0256
+Left ID: ar_train_7815
+Left Split: train
+Right ID: en_valid_1054
+Right Split: test
+Suffix similarity: 0.6675845384597778
+Ordered similarity: 0.517774760723114
+
+LEFT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: إعذريني يا آنسة، أيمكنكِ إخباري بمكان المصرف؟
+Turn 2: أجل، الحافلة لا تذهب إلى هناك مباشرةً، يجب أن تأخذ الحافلة رقم 26 لخمسة توقفات
+Turn 3: كم من الوقت سوف يستغرق مني للوصول إلى هناك؟
+Turn 4: انها حوالي ساعة.
+Turn 5: فهمت، شكراً لك.
+Turn 6: لا على الإطلاق على الإطلاق.
+
+RIGHT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: Excuse me. Do you know where the Admiral Hotel is?
+Turn 2: That's over on Callaway Street, Isn't it?
+Turn 3: Yes, But I can't find Callaway Street.
+Turn 4: Walk that way for about four blocks. The hotel's about two blocks north of there.
+Turn 5: Thanks a lot.
+Turn 6: Not at all.
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: SUF_0257
+Left ID: ar_train_12795
+Left Split: train
+Right ID: en_valid_2070
+Right Split: validation
+Suffix similarity: 0.6574091911315918
+Ordered similarity: 0.5176512002944946
+
+LEFT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: مؤخرًا تم القبض عليّ مسرعًا وكذبت على الشرطي حول السبب، لذا تركني، أشعر بالذنب.
+Turn 2: أجل، كلّ شيء سريع، من المُريع أن يُقبض عليك آمل أنّك لم تكن مُسرعاً في حيّ، أليس كذلك؟
+Turn 3: لا، كان طريقاً سريعًا ولم أكن أتجاوز الحدّ، ما زلت أشعر بالسوء، رغم ذلك، لا أدري لمَ كذبت، لقد خرج فحسب!
+Turn 4: أجل، أعلم، (أدرينالين) تصل إليك، أنت إنسان، على الأقل كنت تفعلها بطريقة آمنة، يبدو أنّ بعض رجال الشرطة يريدون النيل منك.
+
+RIGHT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: I was driving and someone cut me off in traffic.
+Turn 2: I hate it when that happens! Were they driving fast at the time, It could have been quite dangerous.
+Turn 3: Not too fast, It was still irritating though.
+Turn 4: I can imagine, At least you got out of the situation safely.
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: SUF_0258
+Left ID: ar_train_11926
+Left Split: train
+Right ID: en_valid_2154
+Right Split: test
+Suffix similarity: 0.6699241995811462
+Ordered similarity: 0.5174396634101868
+
+LEFT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: أنا متوتر جداً، غداً سأجري امتحاناتي النهائية
+Turn 2: يجب ان تأخذ قيلولة لكي تركز وتقرأ .
+Turn 3: أجل، أعلم، عليّ الاسترخاء لكنّي لا أستطيع، أنا خائفة جداً من الفشل حتّى وإن كنت مستعدّة جيّداً.
+Turn 4: هل أنت دائماً خائف من قاعة الإمتحان؟
+
+RIGHT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: I've got a big test coming up and I'm so worried!
+Turn 2: Don't be. I think you will ace it.
+Turn 3: I hope so. I usually do better than I expect to, But that still doesn't make it any less scary.
+Turn 4: Exam's are always scary. We just need to take the mind out of it.
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: SUF_0259
+Left ID: ar_valid_844
+Left Split: test
+Right ID: en_train_29188
+Right Split: train
+Suffix similarity: 0.8125826716423035
+Ordered similarity: 0.5172948837280273
+
+LEFT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: مرحباً يا (بيل)، أنا (جاين)
+Turn 2: (جاين)، أنا على الخط الآخر، أيمكنك الانتظار للحظة؟
+Turn 3: متأكّد بالتأكيد.
+Turn 4: حسناً، سأعود حالاً
+
+RIGHT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: I hope france win the world cup.
+Turn 2: Ok hope the sucessful in prayer.
+Turn 3: Yah sure.
+Turn 4: Ok, Next.
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: SUF_0260
+Left ID: ar_train_23781
+Left Split: train
+Right ID: en_valid_2750
+Right Split: test
+Suffix similarity: 0.7425423264503479
+Ordered similarity: 0.5170807838439941
+
+LEFT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: قد لا أكون قادراً على القيام برحلة في نهاية الشهر هذا يجعلني أشعر بالسوء الشديد
+Turn 2: أنا آسف لسماع ذلك ما الذي يمنعك من أخذ الرحلة؟
+Turn 3: قد أضطر للعمل
+Turn 4: حسناً، آمل أن تتمكن من وضع ترتيبات لأخذ الرحلة في وقت آخر، من الصعب إيجاد وظيفة جديدة!
+
+RIGHT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: I don't know how to feel, I've been working so hard the past few months but i feel like i am not getting anywhere, Still at the same place as i was.
+Turn 2: I completely understand. Maybe you need a vacation to recharge the batteries.
+Turn 3: Maybe, But i also need a plan because if i continue like this, I won't get anywhere forreals.
+Turn 4: Are you looking for a new job?
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: SUF_0261
+Left ID: ar_valid_3022
+Left Split: validation
+Right ID: en_train_18677
+Right Split: train
+Suffix similarity: 0.7219529151916504
+Ordered similarity: 0.5170122385025024
+
+LEFT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: عائلتي محبة جداً إنهم يهتمون بي كثيراً
+Turn 2: من الجيد أن يكون لديك عائلة محبة
+Turn 3: أتمنى أن تكون قريباً أيضاً من عائلتك
+Turn 4: أَنا أَحبُّهم كثيراً، مع ذلك نَعِيشُ على أجزاءِ مُتقابلةِ من البلادِ.
+
+RIGHT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: My family cosigned my mortgage loan, Because my credit wasn't good enough.
+Turn 2: That's a very supportive family you have. I'm right there with you on the credit, Mine is not too good.
+Turn 3: Thanks for understanding. Yes, I luckily have a great family.
+Turn 4: Make sure you tell them you love them when you see them next! :).
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: SUF_0262
+Left ID: ar_valid_3198
+Left Split: validation
+Right ID: en_train_23789
+Right Split: train
+Suffix similarity: 0.7529892921447754
+Ordered similarity: 0.5168803930282593
+
+LEFT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: لقد كنت حقاً مذهولاً
+Turn 2: حقاً؟ حقاً؟
+Turn 3: أجل، يجعلني أقدّر التفاعل بين البشر والبشر أكثر من ذلك، كان عليّ الذهاب إلى متجر البقالة لأشعر أنّي على ما يُرام.
+Turn 4: حسناً حسناً.
+
+RIGHT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: I just knew it was going to be a good weekend. I had a good feeling.
+Turn 2: I didn't understand. What happened?
+Turn 3: I had a good feeling about the weekend being a good one. I ended up being right.
+Turn 4: Ok.
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: SUF_0263
+Left ID: ar_valid_145
+Left Split: test
+Right ID: en_train_3020
+Right Split: train
+Suffix similarity: 0.8557482361793518
+Ordered similarity: 0.5167702436447144
+
+LEFT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: لا تلقي بوزنك حولي لا أستطيع تحملك أكثر من ذلك
+Turn 2: أنا أجرؤك على قول ذلك مرة أخرى.
+
+RIGHT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: It's awfully hot.
+Turn 2: You can say that again.
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: SUF_0264
+Left ID: ar_train_26493
+Left Split: train
+Right ID: en_valid_2277
+Right Split: validation
+Suffix similarity: 0.7077163457870483
+Ordered similarity: 0.5162814259529114
+
+LEFT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: أنا متحمس جدا اليوم!
+Turn 2: من الجيد سماع هذا لماذا؟
+Turn 3: صديقتي تقيم حفلة عيد ميلاد اليوم ولم أرها منذ أكثر من عام
+Turn 4: نجاح باهر، أنت بالتأكيد يجب أن تكون متحمس وتطلع إلى ذلك!
+
+RIGHT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: I'm really excited for this next weekend!
+Turn 2: What's happening this weekend? I hope you have some good things planned.
+Turn 3: A friend that has been living overseas for the last year or so is going to come back to visit finally!
+Turn 4: That's awesome! I'm very excited for you this is a good event for you!
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: SUF_0265
+Left ID: ar_train_9962
+Left Split: train
+Right ID: en_valid_1046
+Right Split: test
+Suffix similarity: 0.7879663109779358
+Ordered similarity: 0.5162259936332703
+
+LEFT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: هل يمكنني مساعدتك يا سيدي؟
+Turn 2: أجل، أريد أن أستأجر بدلة رسمية من أجل مقابلة، أيمكنك أن تسديني نصيحة؟
+Turn 3: أجل، يجب أن تستأجر بدلة بنيّة وقميصاً أسوداً
+Turn 4: هل أجرب هذا؟
+Turn 5: نعم، دعني أساعدك
+
+RIGHT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: What can I show you?
+Turn 2: Do you have this shirt in a small?
+Turn 3: Let me check. Yes, We have.
+Turn 4: May I try it on?
+Turn 5: Sure. Let me help you.
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: SUF_0266
+Left ID: ar_valid_1658
+Left Split: validation
+Right ID: en_train_4933
+Right Split: train
+Suffix similarity: 0.8968251347541809
+Ordered similarity: 0.5159280896186829
+
+LEFT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: أنا آسف جداً لأنني سببت لك الكثير من المتاعب
+Turn 2: لا بأس.
+
+RIGHT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: I can't finish this steak.
+Turn 2: That's all right.
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: SUF_0267
+Left ID: ar_valid_4261
+Left Split: validation
+Right ID: en_train_13934
+Right Split: train
+Suffix similarity: 0.724839448928833
+Ordered similarity: 0.5159172415733337
+
+LEFT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: أنا منزعجة اليوم لأن ابنتي التي تعيش بعيداً جداً اتصلت وقالت أن طفلها دخل المستشفى
+Turn 2: لا، ما حدث
+Turn 3: كان سابقاً لأوانه، لذا كان يعاني من مشاكل في التنفس، أكره عدم التواجد هناك.
+Turn 4: آمل أن يكون كل شيء على ما يرام لكم جميعاً
+
+RIGHT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: I went to a birthday party for one of my friends kids, And a small boy asked me to get him a cookie from the table, So I got it for him. Little did I know, The boy was allergic to nuts!
+Turn 2: Oh that is so scary! What happened after?
+Turn 3: His mouth kind of got red and his face swelled a little and he was really itchy around the face and neck. I felt so bad, I didn't think to ask or to check for allergies!
+Turn 4: Oh no. I hope everything worked out okay!
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: SUF_0268
+Left ID: ar_train_26030
+Left Split: train
+Right ID: en_valid_3813
+Right Split: test
+Suffix similarity: 0.6527642011642456
+Ordered similarity: 0.5154500007629395
+
+LEFT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: عائلتي استقرت أخيراً في مكان واحد بعد أن تحركت كثيراً
+Turn 2: لا بد أنه من المحبط أن تنتقل من مكان إلى آخر باستمرار. هل عائلتك سعيدة بهذا المكان؟
+Turn 3: سعيد جداً، من اللطيف جداً أن تكون قادراً على وضع جذوره أرضاً، لتشعر أخيراً بالوطن.
+Turn 4: أتمنى أن تستمتع أنت وعائلتك بالمنزل الجديد
+
+RIGHT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: It's been awhile since I lost my last job. After two years of working my family and I are finally moving into a home of our own.
+Turn 2: Great to hear that. I hope you enjoy your new life.
+Turn 3: After such a long time we certainly will. I can't wait to start making the house into our home.
+Turn 4: I am sure you will create a beautiful house.
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: SUF_0269
+Left ID: ar_train_26839
+Left Split: train
+Right ID: en_valid_3265
+Right Split: validation
+Suffix similarity: 0.7311443090438843
+Ordered similarity: 0.5152616500854492
+
+LEFT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: لقد تم القبض علي وأنا أخون في إختبار رياضيات...
+Turn 2: كيف انتهى هذا؟
+Turn 3: تم طردي من الصف وحصلت على صفر في الإختبار
+Turn 4: هذا ليس جيداً أنا آسف لما حدث لك
+
+RIGHT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: Last week, My pants fell down in gym class. The elastic strap holding them up broke.
+Turn 2: Oh no, That is terrible! What happened? What did you do!
+Turn 3: I ran out of the gym crying, And the whole class pointed and laughed.
+Turn 4: I am so sorry that happened to you!
+
+Review label: PENDING
+Review reason: PENDING
+
+===========================================================================
+Review ID: SUF_0270
+Left ID: ar_valid_3281
+Left Split: validation
+Right ID: en_train_16210
+Right Split: train
+Suffix similarity: 0.7298295497894287
+Ordered similarity: 0.5147697925567627
+
+LEFT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: أنا سعيدة جداً لتمكني من قضاء الوقت مع صديقتي المفضلة لم أكن أشعر بشعور جيد
+Turn 2: هذا لطف منها، من الجيد دائماً أن يكون لديك أصدقاء لتسقط عليهم
+Turn 3: نعم، كما أنها ساعدتني ودفعت إحدى فواتيري عندما كنت أكافح مع المال.
+Turn 4: هذا أفضل، هذا حقاً صديق يمكنك الاعتماد عليه، أنت محظوظ جداً
+
+RIGHT CONVERSATION
+---------------------------------------------------------------------------
+Turn 1: Good friends always helps you in every up and down situation without any expectation.
+Turn 2: You have to have a good friend though for any help. Without a friend there is not help.
+Turn 3: Yes my friend help me.
+Turn 4: You are lucky to have a friend willing to help.
+
+Review label: PENDING
+Review reason: PENDING

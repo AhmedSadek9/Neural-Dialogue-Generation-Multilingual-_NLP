@@ -1,0 +1,894 @@
+===========================================================================
+ANEES V1.0 - FINAL UNCERTAIN SAMPLE-LEVEL AUDIT
+===========================================================================
+Date: 2026-12-08 17:00:16.896171
+Reviewed candidates: 417
+Uncertain pairs: 13
+Unique target conversations: 26
+Master CSV verification: PASS
+Dataset SHA-256 verification: PASS
+train: 1c4962dd44f288fea9c0fad81ed81eb9f732e7b69a3b21d469ac1613b269ade7
+validation: 20fb3a3803f7ffde51c6666ca7d88cc2a2c1ace2795328cb1c97490b5b0601fb
+test: 2f109e8b29174c138241497c4ed0f0fc87df2ff4e1d86ff29dc32f2cd34562f2
+
+===========================================================================
+Review ID: SUF_0056
+Ordered similarity: 0.5645883083343506
+Suffix similarity: 0.620695948600769
+Previous reason: Both six-turn room-rental dialogues follow a highly similar ordered script: vacancy, price, viewing and postponement because of a meal. Prices, currency, rental periods, conditions and meal differ. Possible adapted template; shared source or translation is not established. Requires human provenance review.
+
+---------------------------------------------------------------------------
+LEFT CONVERSATION
+Conversation ID: ar_train_6801
+Language: ar
+Final split: train
+Group ID: 
+Active samples: 5
+
+ORIGINAL CONVERSATION:
+["صديق أخبرني أنه قد يجد غرفة هنا", "نعم، سيكون لدي غرفة خالية الأسبوع القادم", "ماذا تُكلّفُ؟", "12، 000 يوان في السنة، ولكن لا يمكن أن يكون الزوار يعيشون فيها.", "حسناً، هل سيكون من المناسب النظر إلى الغرفة أولاً؟", "هل يمكنك العودة لاحقاً نحن في منتصف العشاء"]
+
+Sample ID: ar_train_6801_turn_1
+Target turn: 1
+Context: []
+Input: صديق أخبرني أنه قد يجد غرفة هنا
+Expected response: نعم، سيكون لدي غرفة خالية الأسبوع القادم
+
+Sample ID: ar_train_6801_turn_2
+Target turn: 2
+Context: ["صديق أخبرني أنه قد يجد غرفة هنا"]
+Input: نعم، سيكون لدي غرفة خالية الأسبوع القادم
+Expected response: ماذا تُكلّفُ؟
+
+Sample ID: ar_train_6801_turn_3
+Target turn: 3
+Context: ["صديق أخبرني أنه قد يجد غرفة هنا", "نعم، سيكون لدي غرفة خالية الأسبوع القادم"]
+Input: ماذا تُكلّفُ؟
+Expected response: 12، 000 يوان في السنة، ولكن لا يمكن أن يكون الزوار يعيشون فيها.
+
+Sample ID: ar_train_6801_turn_4
+Target turn: 4
+Context: ["نعم، سيكون لدي غرفة خالية الأسبوع القادم", "ماذا تُكلّفُ؟"]
+Input: 12، 000 يوان في السنة، ولكن لا يمكن أن يكون الزوار يعيشون فيها.
+Expected response: حسناً، هل سيكون من المناسب النظر إلى الغرفة أولاً؟
+
+Sample ID: ar_train_6801_turn_5
+Target turn: 5
+Context: ["ماذا تُكلّفُ؟", "12، 000 يوان في السنة، ولكن لا يمكن أن يكون الزوار يعيشون فيها."]
+Input: حسناً، هل سيكون من المناسب النظر إلى الغرفة أولاً؟
+Expected response: هل يمكنك العودة لاحقاً نحن في منتصف العشاء
+
+---------------------------------------------------------------------------
+RIGHT CONVERSATION
+Conversation ID: en_valid_79
+Language: en
+Final split: test
+Group ID: 58559.0
+Active samples: 5
+
+ORIGINAL CONVERSATION:
+["I wonder if you could help me, I'm looking for a room.", "Well, I have got a vacancy.", "What sort of price are you asking?", "Eight dolls fifty a week excluding laundry.", "Would it be convenient to see the room?", "Can you call back later? We're right in the middle of lunch."]
+
+Sample ID: en_valid_79_turn_1
+Target turn: 1
+Context: []
+Input: I wonder if you could help me, I'm looking for a room.
+Expected response: Well, I have got a vacancy.
+
+Sample ID: en_valid_79_turn_2
+Target turn: 2
+Context: ["I wonder if you could help me, I'm looking for a room."]
+Input: Well, I have got a vacancy.
+Expected response: What sort of price are you asking?
+
+Sample ID: en_valid_79_turn_3
+Target turn: 3
+Context: ["I wonder if you could help me, I'm looking for a room.", "Well, I have got a vacancy."]
+Input: What sort of price are you asking?
+Expected response: Eight dolls fifty a week excluding laundry.
+
+Sample ID: en_valid_79_turn_4
+Target turn: 4
+Context: ["Well, I have got a vacancy.", "What sort of price are you asking?"]
+Input: Eight dolls fifty a week excluding laundry.
+Expected response: Would it be convenient to see the room?
+
+Sample ID: en_valid_79_turn_5
+Target turn: 5
+Context: ["What sort of price are you asking?", "Eight dolls fifty a week excluding laundry."]
+Input: Would it be convenient to see the room?
+Expected response: Can you call back later? We're right in the middle of lunch.
+
+Final adjudication: PENDING
+Human verification: PENDING
+
+===========================================================================
+Review ID: SUF_0082
+Ordered similarity: 0.5555403232574463
+Suffix similarity: 0.6868802309036255
+Previous reason: Both describe a beach vacation next week with closely aligned question-and-answer structure. Work-related distraction and the specific Miami destination differ; shared provenance cannot be established or excluded from the text alone.
+
+---------------------------------------------------------------------------
+LEFT CONVERSATION
+Conversation ID: ar_train_21002
+Language: ar
+Final split: train
+Group ID: 
+Active samples: 3
+
+ORIGINAL CONVERSATION:
+["لا أطيق صبراً لأغادر في عطلة الأسبوع القادم، فأنا أواجه صعوبة في التركيز على العمل.", "يبدو أنّك محروق، إلى أين أنت ذاهب؟", "سأذهب للشاطئ سيكون هناك الكثير من المرح", "الشاطئ رائع عندما يكون الطقس جيد أتمنى أن تستمتعوا بوقتكم"]
+
+Sample ID: ar_train_21002_turn_1
+Target turn: 1
+Context: []
+Input: لا أطيق صبراً لأغادر في عطلة الأسبوع القادم، فأنا أواجه صعوبة في التركيز على العمل.
+Expected response: يبدو أنّك محروق، إلى أين أنت ذاهب؟
+
+Sample ID: ar_train_21002_turn_2
+Target turn: 2
+Context: ["لا أطيق صبراً لأغادر في عطلة الأسبوع القادم، فأنا أواجه صعوبة في التركيز على العمل."]
+Input: يبدو أنّك محروق، إلى أين أنت ذاهب؟
+Expected response: سأذهب للشاطئ سيكون هناك الكثير من المرح
+
+Sample ID: ar_train_21002_turn_3
+Target turn: 3
+Context: ["لا أطيق صبراً لأغادر في عطلة الأسبوع القادم، فأنا أواجه صعوبة في التركيز على العمل.", "يبدو أنّك محروق، إلى أين أنت ذاهب؟"]
+Input: سأذهب للشاطئ سيكون هناك الكثير من المرح
+Expected response: الشاطئ رائع عندما يكون الطقس جيد أتمنى أن تستمتعوا بوقتكم
+
+---------------------------------------------------------------------------
+RIGHT CONVERSATION
+Conversation ID: en_valid_2566
+Language: en
+Final split: validation
+Group ID: 51976.0
+Active samples: 3
+
+ORIGINAL CONVERSATION:
+["Next week my vacation starts. I am really looking forward to it.", "I bet you cant wait. WHere are going for your vacation?", "I always wanted to visit Miami, I can't wait to visit the beach and take in all the fun.", "Miami sounds like a great place to go for a vacation. I wish I was going with you!"]
+
+Sample ID: en_valid_2566_turn_1
+Target turn: 1
+Context: []
+Input: Next week my vacation starts. I am really looking forward to it.
+Expected response: I bet you cant wait. WHere are going for your vacation?
+
+Sample ID: en_valid_2566_turn_2
+Target turn: 2
+Context: ["Next week my vacation starts. I am really looking forward to it."]
+Input: I bet you cant wait. WHere are going for your vacation?
+Expected response: I always wanted to visit Miami, I can't wait to visit the beach and take in all the fun.
+
+Sample ID: en_valid_2566_turn_3
+Target turn: 3
+Context: ["Next week my vacation starts. I am really looking forward to it.", "I bet you cant wait. WHere are going for your vacation?"]
+Input: I always wanted to visit Miami, I can't wait to visit the beach and take in all the fun.
+Expected response: Miami sounds like a great place to go for a vacation. I wish I was going with you!
+
+Final adjudication: PENDING
+Human verification: PENDING
+
+===========================================================================
+Review ID: SUF_0142
+Ordered similarity: 0.5391049981117249
+Suffix similarity: 0.7778509259223938
+Previous reason: Both recount a frightening experience of being trapped in an elevator and include a question about recency. The Arabic account specifies two weeks, lights going out and screaming; the English account begins with dislike of small spaces and lacks these details. Possible event-level or paraphrastic overlap; not a confirmed translation. Check actual samples and source counterparts.
+
+---------------------------------------------------------------------------
+LEFT CONVERSATION
+Conversation ID: ar_valid_4126
+Language: ar
+Final split: validation
+Group ID: 51976.0
+Active samples: 3
+
+ORIGINAL CONVERSATION:
+["أنا متأكد من أن الجميع خائف من أن يكون محاصراً في مصعد وأستطيع أن أؤكد أنها صدمة كبيرة", "يا إلهي، هل حدث لك مؤخراً؟", "نعم فقط قبل أسبوعين المصعد توقف و الأنوار انطفأت و يجب أن أعترف أني صرخت", "هذا يبدو مرعباً لابد أنه كان كابوساً بالنسبة لك"]
+
+Sample ID: ar_valid_4126_turn_1
+Target turn: 1
+Context: []
+Input: أنا متأكد من أن الجميع خائف من أن يكون محاصراً في مصعد وأستطيع أن أؤكد أنها صدمة كبيرة
+Expected response: يا إلهي، هل حدث لك مؤخراً؟
+
+Sample ID: ar_valid_4126_turn_2
+Target turn: 2
+Context: ["أنا متأكد من أن الجميع خائف من أن يكون محاصراً في مصعد وأستطيع أن أؤكد أنها صدمة كبيرة"]
+Input: يا إلهي، هل حدث لك مؤخراً؟
+Expected response: نعم فقط قبل أسبوعين المصعد توقف و الأنوار انطفأت و يجب أن أعترف أني صرخت
+
+Sample ID: ar_valid_4126_turn_3
+Target turn: 3
+Context: ["أنا متأكد من أن الجميع خائف من أن يكون محاصراً في مصعد وأستطيع أن أؤكد أنها صدمة كبيرة", "يا إلهي، هل حدث لك مؤخراً؟"]
+Input: نعم فقط قبل أسبوعين المصعد توقف و الأنوار انطفأت و يجب أن أعترف أني صرخت
+Expected response: هذا يبدو مرعباً لابد أنه كان كابوساً بالنسبة لك
+
+---------------------------------------------------------------------------
+RIGHT CONVERSATION
+Conversation ID: en_train_20630
+Language: en
+Final split: train
+Group ID: 
+Active samples: 3
+
+ORIGINAL CONVERSATION:
+["I do not like being in small spaces.", "Me neither. I get very tense at those times. Were you in one recently?", "Yes, I was trapped in an elevator.", "Oh no that's horrible. I bet that was a scary experience."]
+
+Sample ID: en_train_20630_turn_1
+Target turn: 1
+Context: []
+Input: I do not like being in small spaces.
+Expected response: Me neither. I get very tense at those times. Were you in one recently?
+
+Sample ID: en_train_20630_turn_2
+Target turn: 2
+Context: ["I do not like being in small spaces."]
+Input: Me neither. I get very tense at those times. Were you in one recently?
+Expected response: Yes, I was trapped in an elevator.
+
+Sample ID: en_train_20630_turn_3
+Target turn: 3
+Context: ["I do not like being in small spaces.", "Me neither. I get very tense at those times. Were you in one recently?"]
+Input: Yes, I was trapped in an elevator.
+Expected response: Oh no that's horrible. I bet that was a scary experience.
+
+Final adjudication: PENDING
+Human verification: PENDING
+
+===========================================================================
+Review ID: SUF_0169
+Ordered similarity: 0.5304818749427795
+Suffix similarity: 0.7297419905662537
+Previous reason: Both discuss the same World of Warcraft expansion, ask for the game's identity, and end with a reply about not playing it. The Arabic speaker anticipates the Monday release and describes a longstanding favorite; the English speaker is already playing it. Shared game-specific dialogue structure warrants sample-level and counterpart review; direct translation is not established.
+
+---------------------------------------------------------------------------
+LEFT CONVERSATION
+Conversation ID: ar_valid_4270
+Language: ar
+Final split: test
+Group ID: 53248.0
+Active samples: 3
+
+ORIGINAL CONVERSATION:
+["لعبتي المفضلة لديها توسع يوم الاثنين، لا أستطيع الانتظار.", "أي لعبة؟", "ورلد للعربات الحربية، لقد كان المفضل لدي لسنوات.", "رائع، لقد سمعت عنه ولكن لم ألعب أبداً، أنا لست بارعاً في الألعاب."]
+
+Sample ID: ar_valid_4270_turn_1
+Target turn: 1
+Context: []
+Input: لعبتي المفضلة لديها توسع يوم الاثنين، لا أستطيع الانتظار.
+Expected response: أي لعبة؟
+
+Sample ID: ar_valid_4270_turn_2
+Target turn: 2
+Context: ["لعبتي المفضلة لديها توسع يوم الاثنين، لا أستطيع الانتظار."]
+Input: أي لعبة؟
+Expected response: ورلد للعربات الحربية، لقد كان المفضل لدي لسنوات.
+
+Sample ID: ar_valid_4270_turn_3
+Target turn: 3
+Context: ["لعبتي المفضلة لديها توسع يوم الاثنين، لا أستطيع الانتظار.", "أي لعبة؟"]
+Input: ورلد للعربات الحربية، لقد كان المفضل لدي لسنوات.
+Expected response: رائع، لقد سمعت عنه ولكن لم ألعب أبداً، أنا لست بارعاً في الألعاب.
+
+---------------------------------------------------------------------------
+RIGHT CONVERSATION
+Conversation ID: en_train_23828
+Language: en
+Final split: train
+Group ID: 
+Active samples: 3
+
+ORIGINAL CONVERSATION:
+["I'm playing the new WoW xpac :D.", "What is that?", "World of warcraft.", "Oh nice, I never got into those games."]
+
+Sample ID: en_train_23828_turn_1
+Target turn: 1
+Context: []
+Input: I'm playing the new WoW xpac :D.
+Expected response: What is that?
+
+Sample ID: en_train_23828_turn_2
+Target turn: 2
+Context: ["I'm playing the new WoW xpac :D."]
+Input: What is that?
+Expected response: World of warcraft.
+
+Sample ID: en_train_23828_turn_3
+Target turn: 3
+Context: ["I'm playing the new WoW xpac :D.", "What is that?"]
+Input: World of warcraft.
+Expected response: Oh nice, I never got into those games.
+
+Final adjudication: PENDING
+Human verification: PENDING
+
+===========================================================================
+Review ID: SUF_0171
+Ordered similarity: 0.5302091836929321
+Suffix similarity: 0.6524443626403809
+Previous reason: Both express love for a wife, ask about relationship duration, and answer around five years. The Arabic speaker says five years together and hopes for a lifetime; the English speaker emphasizes loyalty and care and says married for over five years. The aligned specific duration and dialogue sequence warrant further review, without establishing a direct translation.
+
+---------------------------------------------------------------------------
+LEFT CONVERSATION
+Conversation ID: ar_train_16652
+Language: ar
+Final split: train
+Group ID: 
+Active samples: 3
+
+ORIGINAL CONVERSATION:
+["عندما أرى زوجتي أنا سعيدة جداً إنها كل ما يمكن أن أريده في الحياة", "إنها فتاة محظوظة منذ متى وأنتما معاً؟", "خمس سنوات، وآمل للباقي في حياتي.", "أتمنى لكما الأفضل!"]
+
+Sample ID: ar_train_16652_turn_1
+Target turn: 1
+Context: []
+Input: عندما أرى زوجتي أنا سعيدة جداً إنها كل ما يمكن أن أريده في الحياة
+Expected response: إنها فتاة محظوظة منذ متى وأنتما معاً؟
+
+Sample ID: ar_train_16652_turn_2
+Target turn: 2
+Context: ["عندما أرى زوجتي أنا سعيدة جداً إنها كل ما يمكن أن أريده في الحياة"]
+Input: إنها فتاة محظوظة منذ متى وأنتما معاً؟
+Expected response: خمس سنوات، وآمل للباقي في حياتي.
+
+Sample ID: ar_train_16652_turn_3
+Target turn: 3
+Context: ["عندما أرى زوجتي أنا سعيدة جداً إنها كل ما يمكن أن أريده في الحياة", "إنها فتاة محظوظة منذ متى وأنتما معاً؟"]
+Input: خمس سنوات، وآمل للباقي في حياتي.
+Expected response: أتمنى لكما الأفضل!
+
+---------------------------------------------------------------------------
+RIGHT CONVERSATION
+Conversation ID: en_valid_2454
+Language: en
+Final split: test
+Group ID: 52412.0
+Active samples: 3
+
+ORIGINAL CONVERSATION:
+["I love my wife because she's loyal and she always takes care of me.", "Thats a wonderful thing how long have you been married?", "For over 5 years now.", "Very nice its always good to find a faithful and loving woman."]
+
+Sample ID: en_valid_2454_turn_1
+Target turn: 1
+Context: []
+Input: I love my wife because she's loyal and she always takes care of me.
+Expected response: Thats a wonderful thing how long have you been married?
+
+Sample ID: en_valid_2454_turn_2
+Target turn: 2
+Context: ["I love my wife because she's loyal and she always takes care of me."]
+Input: Thats a wonderful thing how long have you been married?
+Expected response: For over 5 years now.
+
+Sample ID: en_valid_2454_turn_3
+Target turn: 3
+Context: ["I love my wife because she's loyal and she always takes care of me.", "Thats a wonderful thing how long have you been married?"]
+Input: For over 5 years now.
+Expected response: Very nice its always good to find a faithful and loving woman.
+
+Final adjudication: PENDING
+Human verification: PENDING
+
+===========================================================================
+Review ID: SUF_0198
+Ordered similarity: 0.5255554914474487
+Suffix similarity: 0.6879091858863831
+Previous reason: Both describe a newly acquired female Jack Russell and ask about the breed in the same dialogue position. House training and cuddling differ from birthday adoption after prior dogs died and an energetic temperament. Possible partial semantic overlap warrants sample-level review; full translation is not established.
+
+---------------------------------------------------------------------------
+LEFT CONVERSATION
+Conversation ID: ar_valid_4068
+Language: ar
+Final split: validation
+Group ID: 51976.0
+Active samples: 3
+
+ORIGINAL CONVERSATION:
+["كلبتي الجديدة تبلي بلاءً حسناً لقد تدربت في أسبوع", "أي نوع من الكلاب.", "إنها من آل (جاك راسل) إنها تحب أن تحضن في حضني", "إنها تبدو رائعة حقاً"]
+
+Sample ID: ar_valid_4068_turn_1
+Target turn: 1
+Context: []
+Input: كلبتي الجديدة تبلي بلاءً حسناً لقد تدربت في أسبوع
+Expected response: أي نوع من الكلاب.
+
+Sample ID: ar_valid_4068_turn_2
+Target turn: 2
+Context: ["كلبتي الجديدة تبلي بلاءً حسناً لقد تدربت في أسبوع"]
+Input: أي نوع من الكلاب.
+Expected response: إنها من آل (جاك راسل) إنها تحب أن تحضن في حضني
+
+Sample ID: ar_valid_4068_turn_3
+Target turn: 3
+Context: ["كلبتي الجديدة تبلي بلاءً حسناً لقد تدربت في أسبوع", "أي نوع من الكلاب."]
+Input: إنها من آل (جاك راسل) إنها تحب أن تحضن في حضني
+Expected response: إنها تبدو رائعة حقاً
+
+---------------------------------------------------------------------------
+RIGHT CONVERSATION
+Conversation ID: en_train_11676
+Language: en
+Final split: train
+Group ID: 
+Active samples: 3
+
+ORIGINAL CONVERSATION:
+["My dogs passed away 2 years ago. My family adopted me one this past weekend on my birthday.", "Sorry to hear about your other ones... What breed is the new one.", "Thank you. She's a jack russel and very spunky!", "Haha nice never a dull moment I bet."]
+
+Sample ID: en_train_11676_turn_1
+Target turn: 1
+Context: []
+Input: My dogs passed away 2 years ago. My family adopted me one this past weekend on my birthday.
+Expected response: Sorry to hear about your other ones... What breed is the new one.
+
+Sample ID: en_train_11676_turn_2
+Target turn: 2
+Context: ["My dogs passed away 2 years ago. My family adopted me one this past weekend on my birthday."]
+Input: Sorry to hear about your other ones... What breed is the new one.
+Expected response: Thank you. She's a jack russel and very spunky!
+
+Sample ID: en_train_11676_turn_3
+Target turn: 3
+Context: ["My dogs passed away 2 years ago. My family adopted me one this past weekend on my birthday.", "Sorry to hear about your other ones... What breed is the new one."]
+Input: Thank you. She's a jack russel and very spunky!
+Expected response: Haha nice never a dull moment I bet.
+
+Final adjudication: PENDING
+Human verification: PENDING
+
+===========================================================================
+Review ID: SUF_0238
+Ordered similarity: 0.5200625061988831
+Suffix similarity: 0.8607563972473145
+Previous reason: The Arabic turns 2–3 and English turns 3–4 share a relationship-duration question and the specific answer of ten years. The English opening is unrelated traffic discussion, suggesting a possible topic discontinuity or mixed dialogue. Full translation is not established; check retained context–input–response samples and source provenance for the shifted partial overlap.
+
+---------------------------------------------------------------------------
+LEFT CONVERSATION
+Conversation ID: ar_valid_3885
+Language: ar
+Final split: validation
+Group ID: 51976.0
+Active samples: 3
+
+ORIGINAL CONVERSATION:
+["أَنا مبتهجُ بأنّني مَع زوجتِي.", "كيف كنتما معاً منذ مدة طويلة؟", "لقد كنا معا لمدة 10 سنوات.", "رائع، لقد جعلتك تهزم بسنة واحدة، أنت تعلم أني قرأت الزوجين المتوسطين من وقت الالتقاء إلى الوقت الذي تنتهي فيه الأمور بـ 6 سنوات"]
+
+Sample ID: ar_valid_3885_turn_1
+Target turn: 1
+Context: []
+Input: أَنا مبتهجُ بأنّني مَع زوجتِي.
+Expected response: كيف كنتما معاً منذ مدة طويلة؟
+
+Sample ID: ar_valid_3885_turn_2
+Target turn: 2
+Context: ["أَنا مبتهجُ بأنّني مَع زوجتِي."]
+Input: كيف كنتما معاً منذ مدة طويلة؟
+Expected response: لقد كنا معا لمدة 10 سنوات.
+
+Sample ID: ar_valid_3885_turn_3
+Target turn: 3
+Context: ["أَنا مبتهجُ بأنّني مَع زوجتِي.", "كيف كنتما معاً منذ مدة طويلة؟"]
+Input: لقد كنا معا لمدة 10 سنوات.
+Expected response: رائع، لقد جعلتك تهزم بسنة واحدة، أنت تعلم أني قرأت الزوجين المتوسطين من وقت الالتقاء إلى الوقت الذي تنتهي فيه الأمور بـ 6 سنوات
+
+---------------------------------------------------------------------------
+RIGHT CONVERSATION
+Conversation ID: en_train_17982
+Language: en
+Final split: train
+Group ID: 
+Active samples: 3
+
+ORIGINAL CONVERSATION:
+["People need to move over to the right lane, I hate when they go slow in the left.", "That is so true!", "How long have you guys been together.", "Weve been together for 10 years."]
+
+Sample ID: en_train_17982_turn_1
+Target turn: 1
+Context: []
+Input: People need to move over to the right lane, I hate when they go slow in the left.
+Expected response: That is so true!
+
+Sample ID: en_train_17982_turn_2
+Target turn: 2
+Context: ["People need to move over to the right lane, I hate when they go slow in the left."]
+Input: That is so true!
+Expected response: How long have you guys been together.
+
+Sample ID: en_train_17982_turn_3
+Target turn: 3
+Context: ["People need to move over to the right lane, I hate when they go slow in the left.", "That is so true!"]
+Input: How long have you guys been together.
+Expected response: Weve been together for 10 years.
+
+Final adjudication: PENDING
+Human verification: PENDING
+
+===========================================================================
+Review ID: SUF_0264
+Ordered similarity: 0.5162814259529114
+Suffix similarity: 0.7077163457870483
+Previous reason: Both speakers express excitement about seeing a friend after roughly a year, in the same four-turn structure. The Arabic dialogue specifies a birthday party today, while the English dialogue specifies a friend returning from overseas next weekend. This may be a thematic coincidence or a related variant; source identity is not established.
+
+---------------------------------------------------------------------------
+LEFT CONVERSATION
+Conversation ID: ar_train_26493
+Language: ar
+Final split: train
+Group ID: 
+Active samples: 3
+
+ORIGINAL CONVERSATION:
+["أنا متحمس جدا اليوم!", "من الجيد سماع هذا لماذا؟", "صديقتي تقيم حفلة عيد ميلاد اليوم ولم أرها منذ أكثر من عام", "نجاح باهر، أنت بالتأكيد يجب أن تكون متحمس وتطلع إلى ذلك!"]
+
+Sample ID: ar_train_26493_turn_1
+Target turn: 1
+Context: []
+Input: أنا متحمس جدا اليوم!
+Expected response: من الجيد سماع هذا لماذا؟
+
+Sample ID: ar_train_26493_turn_2
+Target turn: 2
+Context: ["أنا متحمس جدا اليوم!"]
+Input: من الجيد سماع هذا لماذا؟
+Expected response: صديقتي تقيم حفلة عيد ميلاد اليوم ولم أرها منذ أكثر من عام
+
+Sample ID: ar_train_26493_turn_3
+Target turn: 3
+Context: ["أنا متحمس جدا اليوم!", "من الجيد سماع هذا لماذا؟"]
+Input: صديقتي تقيم حفلة عيد ميلاد اليوم ولم أرها منذ أكثر من عام
+Expected response: نجاح باهر، أنت بالتأكيد يجب أن تكون متحمس وتطلع إلى ذلك!
+
+---------------------------------------------------------------------------
+RIGHT CONVERSATION
+Conversation ID: en_valid_2277
+Language: en
+Final split: validation
+Group ID: 51976.0
+Active samples: 3
+
+ORIGINAL CONVERSATION:
+["I'm really excited for this next weekend!", "What's happening this weekend? I hope you have some good things planned.", "A friend that has been living overseas for the last year or so is going to come back to visit finally!", "That's awesome! I'm very excited for you this is a good event for you!"]
+
+Sample ID: en_valid_2277_turn_1
+Target turn: 1
+Context: []
+Input: I'm really excited for this next weekend!
+Expected response: What's happening this weekend? I hope you have some good things planned.
+
+Sample ID: en_valid_2277_turn_2
+Target turn: 2
+Context: ["I'm really excited for this next weekend!"]
+Input: What's happening this weekend? I hope you have some good things planned.
+Expected response: A friend that has been living overseas for the last year or so is going to come back to visit finally!
+
+Sample ID: en_valid_2277_turn_3
+Target turn: 3
+Context: ["I'm really excited for this next weekend!", "What's happening this weekend? I hope you have some good things planned."]
+Input: A friend that has been living overseas for the last year or so is going to come back to visit finally!
+Expected response: That's awesome! I'm very excited for you this is a good event for you!
+
+Final adjudication: PENDING
+Human verification: PENDING
+
+===========================================================================
+Review ID: SUF_0272
+Ordered similarity: 0.5145713090896606
+Suffix similarity: 0.7737447619438171
+Previous reason: Both describe a son just graduating high school and going to college, with similar closing wishes. Scholarship, computer science, and intervening questions differ; inspect actual samples for possible prompt overlap.
+
+---------------------------------------------------------------------------
+LEFT CONVERSATION
+Conversation ID: ar_train_23029
+Language: ar
+Final split: train
+Group ID: 
+Active samples: 3
+
+ORIGINAL CONVERSATION:
+["طفلي الوحيد تخرج للتو من المدرسة الثانوية", "-أراهن أنك كنت فخوراً حقاً؟", "أجل، والآن هو ذاهب إلى الجامعة ليفعل أشياء عظيمة!", "أنا متأكد من أنه سيفعل حظاً موفقاً له"]
+
+Sample ID: ar_train_23029_turn_1
+Target turn: 1
+Context: []
+Input: طفلي الوحيد تخرج للتو من المدرسة الثانوية
+Expected response: -أراهن أنك كنت فخوراً حقاً؟
+
+Sample ID: ar_train_23029_turn_2
+Target turn: 2
+Context: ["طفلي الوحيد تخرج للتو من المدرسة الثانوية"]
+Input: -أراهن أنك كنت فخوراً حقاً؟
+Expected response: أجل، والآن هو ذاهب إلى الجامعة ليفعل أشياء عظيمة!
+
+Sample ID: ar_train_23029_turn_3
+Target turn: 3
+Context: ["طفلي الوحيد تخرج للتو من المدرسة الثانوية", "-أراهن أنك كنت فخوراً حقاً؟"]
+Input: أجل، والآن هو ذاهب إلى الجامعة ليفعل أشياء عظيمة!
+Expected response: أنا متأكد من أنه سيفعل حظاً موفقاً له
+
+---------------------------------------------------------------------------
+RIGHT CONVERSATION
+Conversation ID: en_valid_3845
+Language: en
+Final split: validation
+Group ID: 51976.0
+Active samples: 3
+
+ORIGINAL CONVERSATION:
+["My son just graduated from high school! He has worked so hard, And he even earned a scholarship.", "Congratulations to you both! What's he going to study in college?", "Thank you! He is going to study Computer Science!", "That's a great degree for the future and getting a job. Good luck to him."]
+
+Sample ID: en_valid_3845_turn_1
+Target turn: 1
+Context: []
+Input: My son just graduated from high school! He has worked so hard, And he even earned a scholarship.
+Expected response: Congratulations to you both! What's he going to study in college?
+
+Sample ID: en_valid_3845_turn_2
+Target turn: 2
+Context: ["My son just graduated from high school! He has worked so hard, And he even earned a scholarship."]
+Input: Congratulations to you both! What's he going to study in college?
+Expected response: Thank you! He is going to study Computer Science!
+
+Sample ID: en_valid_3845_turn_3
+Target turn: 3
+Context: ["My son just graduated from high school! He has worked so hard, And he even earned a scholarship.", "Congratulations to you both! What's he going to study in college?"]
+Input: Thank you! He is going to study Computer Science!
+Expected response: That's a great degree for the future and getting a job. Good luck to him.
+
+Final adjudication: PENDING
+Human verification: PENDING
+
+===========================================================================
+Review ID: SUF_0302
+Ordered similarity: 0.5111714601516724
+Suffix similarity: 0.7413106560707092
+Previous reason: Arabic first turn contains a garbled description of an upcoming appointment; English describes a completed job interview and waiting for its outcome. No confirmed translation, but the unclear Arabic event warrants source or counterpart review.
+
+---------------------------------------------------------------------------
+LEFT CONVERSATION
+Conversation ID: ar_train_15399
+Language: ar
+Final split: train
+Group ID: 
+Active samples: 3
+
+ORIGINAL CONVERSATION:
+["أنا متوتّر جدّاً، لديّ موعد مُكفّر قريبًا.", "هذا مثير نوعاً ما", "نوعاً ما، أنا فقط متوترة حقاً!", "حسناً، كن على طبيعتك، إن لم تنجح، فكّر في الأمر كممارسة!"]
+
+Sample ID: ar_train_15399_turn_1
+Target turn: 1
+Context: []
+Input: أنا متوتّر جدّاً، لديّ موعد مُكفّر قريبًا.
+Expected response: هذا مثير نوعاً ما
+
+Sample ID: ar_train_15399_turn_2
+Target turn: 2
+Context: ["أنا متوتّر جدّاً، لديّ موعد مُكفّر قريبًا."]
+Input: هذا مثير نوعاً ما
+Expected response: نوعاً ما، أنا فقط متوترة حقاً!
+
+Sample ID: ar_train_15399_turn_3
+Target turn: 3
+Context: ["أنا متوتّر جدّاً، لديّ موعد مُكفّر قريبًا.", "هذا مثير نوعاً ما"]
+Input: نوعاً ما، أنا فقط متوترة حقاً!
+Expected response: حسناً، كن على طبيعتك، إن لم تنجح، فكّر في الأمر كممارسة!
+
+---------------------------------------------------------------------------
+RIGHT CONVERSATION
+Conversation ID: en_valid_5136
+Language: en
+Final split: validation
+Group ID: 51976.0
+Active samples: 3
+
+ORIGINAL CONVERSATION:
+["I just had a job interview and I'm waiting to hear if I got the job.", "Congratulations. I hope you get it?", "Me too. I'm feeling pretty nervous about it.", "Just relax. If its meant to be it will be."]
+
+Sample ID: en_valid_5136_turn_1
+Target turn: 1
+Context: []
+Input: I just had a job interview and I'm waiting to hear if I got the job.
+Expected response: Congratulations. I hope you get it?
+
+Sample ID: en_valid_5136_turn_2
+Target turn: 2
+Context: ["I just had a job interview and I'm waiting to hear if I got the job."]
+Input: Congratulations. I hope you get it?
+Expected response: Me too. I'm feeling pretty nervous about it.
+
+Sample ID: en_valid_5136_turn_3
+Target turn: 3
+Context: ["I just had a job interview and I'm waiting to hear if I got the job.", "Congratulations. I hope you get it?"]
+Input: Me too. I'm feeling pretty nervous about it.
+Expected response: Just relax. If its meant to be it will be.
+
+Final adjudication: PENDING
+Human verification: PENDING
+
+===========================================================================
+Review ID: SUF_0330
+Ordered similarity: 0.5084643959999084
+Suffix similarity: 0.8493459224700928
+Previous reason: Arabic opening is severely garbled and does not establish a clear event. English concerns anger at Bob; only a generic why-question is visibly shared. Source or counterpart review is needed before a confident negative label.
+
+---------------------------------------------------------------------------
+LEFT CONVERSATION
+Conversation ID: ar_train_3956
+Language: ar
+Final split: train
+Group ID: 
+Active samples: 1
+
+ORIGINAL CONVERSATION:
+["تم تغيير تغييرها!", "من أجل ماذا؟"]
+
+Sample ID: ar_train_3956_turn_1
+Target turn: 1
+Context: []
+Input: تم تغيير تغييرها!
+Expected response: من أجل ماذا؟
+
+---------------------------------------------------------------------------
+RIGHT CONVERSATION
+Conversation ID: en_valid_1893
+Language: en
+Final split: test
+Group ID: 51942.0
+Active samples: 1
+
+ORIGINAL CONVERSATION:
+["I'm really mad at Bob.", "What for? ( Why? )."]
+
+Sample ID: en_valid_1893_turn_1
+Target turn: 1
+Context: []
+Input: I'm really mad at Bob.
+Expected response: What for? ( Why? ).
+
+Final adjudication: PENDING
+Human verification: PENDING
+
+===========================================================================
+Review ID: SUF_0339
+Ordered similarity: 0.5077019929885864
+Suffix similarity: 0.8524413704872131
+Previous reason: A shifted two-turn question and answer about a ten-year relationship are semantic matches; the remaining turns differ, and the Arabic dialogue has an abrupt topic change. Reciprocal pattern of SUF_0238; inspect retained context-response samples before deciding contamination.
+
+---------------------------------------------------------------------------
+LEFT CONVERSATION
+Conversation ID: ar_train_17982
+Language: ar
+Final split: train
+Group ID: 
+Active samples: 3
+
+ORIGINAL CONVERSATION:
+["الناس يجب أن ينتقلوا إلى الطريق الصحيح أكره عندما يسيرون ببطء في اليسار", "هذا صحيح جداً!", "منذ متى وأنتم يا رفاق معا.", "لقد كنا معا لمدة 10 سنوات."]
+
+Sample ID: ar_train_17982_turn_1
+Target turn: 1
+Context: []
+Input: الناس يجب أن ينتقلوا إلى الطريق الصحيح أكره عندما يسيرون ببطء في اليسار
+Expected response: هذا صحيح جداً!
+
+Sample ID: ar_train_17982_turn_2
+Target turn: 2
+Context: ["الناس يجب أن ينتقلوا إلى الطريق الصحيح أكره عندما يسيرون ببطء في اليسار"]
+Input: هذا صحيح جداً!
+Expected response: منذ متى وأنتم يا رفاق معا.
+
+Sample ID: ar_train_17982_turn_3
+Target turn: 3
+Context: ["الناس يجب أن ينتقلوا إلى الطريق الصحيح أكره عندما يسيرون ببطء في اليسار", "هذا صحيح جداً!"]
+Input: منذ متى وأنتم يا رفاق معا.
+Expected response: لقد كنا معا لمدة 10 سنوات.
+
+---------------------------------------------------------------------------
+RIGHT CONVERSATION
+Conversation ID: en_valid_3884
+Language: en
+Final split: validation
+Group ID: 51976.0
+Active samples: 3
+
+ORIGINAL CONVERSATION:
+["I am joyful that I am with my wife.", "How you been together long?", "We have been together for 10 years.", "Awesome. I've got you beat by 1 year. You know I just read the average couple from the time to meet to the time the ends things is 6 years. If you make it past that it will probably last for every."]
+
+Sample ID: en_valid_3884_turn_1
+Target turn: 1
+Context: []
+Input: I am joyful that I am with my wife.
+Expected response: How you been together long?
+
+Sample ID: en_valid_3884_turn_2
+Target turn: 2
+Context: ["I am joyful that I am with my wife."]
+Input: How you been together long?
+Expected response: We have been together for 10 years.
+
+Sample ID: en_valid_3884_turn_3
+Target turn: 3
+Context: ["I am joyful that I am with my wife.", "How you been together long?"]
+Input: We have been together for 10 years.
+Expected response: Awesome. I've got you beat by 1 year. You know I just read the average couple from the time to meet to the time the ends things is 6 years. If you make it past that it will probably last for every.
+
+Final adjudication: PENDING
+Human verification: PENDING
+
+===========================================================================
+Review ID: SUF_0410
+Ordered similarity: 0.5011371374130249
+Suffix similarity: 0.7538949251174927
+Previous reason: Distinct events and participants (laptop prank by a friend versus a stranger staring at a girlfriend), but the question about the reaction and answer describing a punch and intense anger are closely paraphrased. Inspect retained context-input-response samples for partial overlap; no full-conversation equivalence established.
+
+---------------------------------------------------------------------------
+LEFT CONVERSATION
+Conversation ID: ar_valid_2067
+Language: ar
+Final split: validation
+Group ID: 51976.0
+Active samples: 3
+
+ORIGINAL CONVERSATION:
+["لقد سرق صديقي حاسوبي المحمول كمزحة وأعاده لي في وقت متأخر من الليل", "يا لها من مقلب فظيع، كنت سأبكي ماذا فعلت عندما أعادها صديقك؟", "لقد لكمته، كنت غاضباً جداً وغاضباً", "كنت سأكون غاضباً جداً أيضاً على أمل أنه تعلم ألا يسحب هذا النوع من المزح عليك مجدداً"]
+
+Sample ID: ar_valid_2067_turn_1
+Target turn: 1
+Context: []
+Input: لقد سرق صديقي حاسوبي المحمول كمزحة وأعاده لي في وقت متأخر من الليل
+Expected response: يا لها من مقلب فظيع، كنت سأبكي ماذا فعلت عندما أعادها صديقك؟
+
+Sample ID: ar_valid_2067_turn_2
+Target turn: 2
+Context: ["لقد سرق صديقي حاسوبي المحمول كمزحة وأعاده لي في وقت متأخر من الليل"]
+Input: يا لها من مقلب فظيع، كنت سأبكي ماذا فعلت عندما أعادها صديقك؟
+Expected response: لقد لكمته، كنت غاضباً جداً وغاضباً
+
+Sample ID: ar_valid_2067_turn_3
+Target turn: 3
+Context: ["لقد سرق صديقي حاسوبي المحمول كمزحة وأعاده لي في وقت متأخر من الليل", "يا لها من مقلب فظيع، كنت سأبكي ماذا فعلت عندما أعادها صديقك؟"]
+Input: لقد لكمته، كنت غاضباً جداً وغاضباً
+Expected response: كنت سأكون غاضباً جداً أيضاً على أمل أنه تعلم ألا يسحب هذا النوع من المزح عليك مجدداً
+
+---------------------------------------------------------------------------
+RIGHT CONVERSATION
+Conversation ID: en_train_17505
+Language: en
+Final split: train
+Group ID: 
+Active samples: 3
+
+ORIGINAL CONVERSATION:
+["I saw a man staring at my girlfriend in the restaurant.", "People really need to be more respectful. What did you do?", "I punched him in the face, Of course. I was furious.", "He deserved it, That scumbag."]
+
+Sample ID: en_train_17505_turn_1
+Target turn: 1
+Context: []
+Input: I saw a man staring at my girlfriend in the restaurant.
+Expected response: People really need to be more respectful. What did you do?
+
+Sample ID: en_train_17505_turn_2
+Target turn: 2
+Context: ["I saw a man staring at my girlfriend in the restaurant."]
+Input: People really need to be more respectful. What did you do?
+Expected response: I punched him in the face, Of course. I was furious.
+
+Sample ID: en_train_17505_turn_3
+Target turn: 3
+Context: ["I saw a man staring at my girlfriend in the restaurant.", "People really need to be more respectful. What did you do?"]
+Input: I punched him in the face, Of course. I was furious.
+Expected response: He deserved it, That scumbag.
+
+Final adjudication: PENDING
+Human verification: PENDING
+
+===========================================================================
+FINAL EXTRACTION SUMMARY
+===========================================================================
+Extracted pairs: 13
+Unique conversations: 26
+Unique conversation samples: 78
+Extraction verification: PASS
+Original dataset modifications: NONE
+Model modifications: NONE
+Final leakage adjudication: PENDING

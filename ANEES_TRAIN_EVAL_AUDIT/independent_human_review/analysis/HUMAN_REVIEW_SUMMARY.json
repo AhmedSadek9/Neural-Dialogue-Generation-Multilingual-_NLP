@@ -1,0 +1,78 @@
+{
+  "review_count": 40,
+  "human_labels": {
+    "unrelated": 13,
+    "similar_topic": 20,
+    "partial_qa_overlap": 2,
+    "full_conversation_equivalent": 4,
+    "template_variant": 1
+  },
+  "confidence": {
+    "high": 39,
+    "medium": 1
+  },
+  "agreement": {
+    "initial_ai_label": {
+      "matches": 22,
+      "agreement": 0.55,
+      "kappa": 0.3706293706293706
+    },
+    "later_ai_label": {
+      "matches": 28,
+      "agreement": 0.7,
+      "kappa": 0.5195195195195195
+    },
+    "harmonized_later_ai_label": {
+      "matches": 30,
+      "agreement": 0.75,
+      "kappa": 0.5859213250517598
+    }
+  },
+  "reviewer_identity_and_blind_conditions": "not independently verified; supplied completed review",
+  "flagged_pairs": [
+    {
+      "blind_id": "BLIND_011",
+      "review_id": "SUF_0142",
+      "observation": "Strong near-paraphrase candidate: shared elevator incident, recent-event question and fear response; opening and concrete incident details differ. Full equivalence disputed, not ruled out."
+    },
+    {
+      "blind_id": "BLIND_014",
+      "review_id": "SUF_0169",
+      "observation": "Strong near-paraphrase candidate: same game expansion and four-turn flow; playing now versus anticipation of Monday and additional details differ. Full equivalence disputed, not ruled out."
+    },
+    {
+      "blind_id": "BLIND_021",
+      "review_id": "SUF_0171",
+      "observation": "Shared wife appreciation and duration Q&A (married over five years versus together five years); reasons and closing differ. Possible partial Q&A / paraphrase overlap; full equivalence disputed."
+    },
+    {
+      "blind_id": "BLIND_031",
+      "review_id": "SUF_0272",
+      "observation": "Shared graduation and college topic; second turn asks pride versus field of study, response adds scholarship/Computer Science. Full equivalence disputed; medium human confidence."
+    }
+  ],
+  "dataset_hashes": {
+    "train": "1c4962dd44f288fea9c0fad81ed81eb9f732e7b69a3b21d469ac1613b269ade7",
+    "validation": "20fb3a3803f7ffde51c6666ca7d88cc2a2c1ace2795328cb1c97490b5b0601fb",
+    "test": "2f109e8b29174c138241497c4ed0f0fc87df2ff4e1d86ff29dc32f2cd34562f2"
+  },
+  "dataset_counts": {
+    "train": 548748,
+    "validation": 67710,
+    "test": 75427
+  },
+  "retained_samples_inspected": 24,
+  "additional_exclusions": {
+    "validation": 6,
+    "test": 6
+  },
+  "combined_exclusions": {
+    "validation": 18,
+    "test": 12
+  },
+  "benchmark_overlap": 0,
+  "sensitivity_status": "planned, not evaluated",
+  "source_sha256": "8195f22ab336b8624a0520f66575ae798280008338fb950a2127950a2a2d54a3",
+  "mapping_sha256": "ce93fbdaec21f9c9b38341bd18c4e367b7084eb749822d29838723444f0e45fd",
+  "limitations": "targeted stratified review, one supplied reviewer, not a population estimate or exhaustive leakage check; all disagreements retained"
+}

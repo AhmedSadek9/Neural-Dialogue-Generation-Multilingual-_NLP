@@ -1,0 +1,60 @@
+{
+  "status": "completed",
+  "dataset_version": "1.0",
+  "device": "cuda:0",
+  "gpu_name": "NVIDIA GeForce RTX 2050",
+  "precision": "FP32",
+  "tf32_enabled": false,
+  "peak_gpu_allocated_bytes": 113383936,
+  "torch_version": "2.11.0+cu128",
+  "batch_size": 16,
+  "weight_sha256": "e7c6c433fe0142f47475807510192f7100ede65dd357290a8b5b36d3e98ec3d7",
+  "plan_sha256": "96e4e8495675c61ddc8d02427cf91800dc5f1f880123c558a5d4e4d4336b580b",
+  "benchmark_sha256": "7b9caed82de0982372a9163c9e7c79c7105af220cfab8e7f3e9f8f562fa2317e",
+  "benchmark_samples": 1000,
+  "benchmark_overlap": 0,
+  "generation_evaluation_rerun": false,
+  "scope": "post-hoc combined 30-sample conversation-specific exclusion; not exhaustive or a new blind test",
+  "source_adjudication": {
+    "SUF_0302": "similar_topic_with_translation_error; en_train_15399 blind date, train manifest",
+    "SUF_0330": "unrelated_with_generic_response_overlap; en_train_3956 Get changed, not retained"
+  },
+  "human_verification": "40 targeted human labels supplied; four full-equivalence flags disputed, conservatively excluded in this post-hoc evaluation",
+  "results": {
+    "validation": {
+      "original_samples": 67710,
+      "sensitivity_samples": 67692,
+      "excluded_samples": 18,
+      "original_loss": 3.5546838795323827,
+      "sensitivity_loss": 3.5546570995479634,
+      "delta_loss": -2.677998441935614e-05,
+      "original_perplexity": 34.97676134970432,
+      "sensitivity_perplexity": 34.975824685122326,
+      "delta_perplexity": -0.0009366645819923747,
+      "previous_colab_loss": 3.55468383,
+      "baseline_difference": 4.953238263993853e-08,
+      "baseline_reproduction_within_1e-4": true,
+      "elapsed_seconds": 51.088269600000785
+    },
+    "test": {
+      "original_samples": 75427,
+      "sensitivity_samples": 75415,
+      "excluded_samples": 12,
+      "original_loss": 3.566701600904259,
+      "sensitivity_loss": 3.566733777056753,
+      "delta_loss": 3.217615249395678e-05,
+      "original_perplexity": 35.39963824091282,
+      "sensitivity_perplexity": 35.400777283395996,
+      "delta_perplexity": 0.001139042483174535,
+      "previous_colab_loss": 3.566701542703676,
+      "baseline_difference": 5.820058301964082e-08,
+      "baseline_reproduction_within_1e-4": true,
+      "elapsed_seconds": 53.36865260000195
+    }
+  },
+  "dataset_modified": false,
+  "model_modified": false,
+  "retraining": false,
+  "metrics_csv": "SENSITIVITY_METRICS_20261208_201550_674170.csv",
+  "excluded_sample_losses_csv": "SENSITIVITY_EXCLUDED_SAMPLE_LOSSES_20261208_201550_674170.csv"
+}

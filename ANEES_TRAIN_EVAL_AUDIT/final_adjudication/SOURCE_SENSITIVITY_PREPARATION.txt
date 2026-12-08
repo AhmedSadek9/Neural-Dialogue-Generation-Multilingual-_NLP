@@ -1,0 +1,576 @@
+===========================================================================
+ANEES V1.0 - SOURCE AND SENSITIVITY PREPARATION
+===========================================================================
+Date: 2026-12-08 17:08:43.530156
+
+PART A - SOURCE COUNTERPART INVESTIGATION
+English search window: original index +/- 10
+Positional proximity is not proof of translation.
+
+===========================================================================
+Review ID: SUF_0302
+Arabic ID: ar_train_15399
+ARABIC SOURCE:
+Turn 1: أنا متوتّر جدّاً، لديّ موعد مُكفّر قريبًا.
+Turn 2: هذا مثير نوعاً ما
+Turn 3: نوعاً ما، أنا فقط متوترة حقاً!
+Turn 4: حسناً، كن على طبيعتك، إن لم تنجح، فكّر في الأمر كممارسة!
+
+POSSIBLE ENGLISH COUNTERPARTS:
+
+-----------------------------------------------------------------
+Conversation ID: en_train_15389
+Index offset: -10
+Manifest split: train
+Turn 1: Recently, A person cut in front of me in line at the grocery store.
+Turn 2: Ugh, That is so annoying. Did you say anything?
+Turn 3: Yes, I told him to go to the back of the line. I was so upset about it.
+Turn 4: Good, Maybe he'll learn not to be a jerk next time.
+
+-----------------------------------------------------------------
+Conversation ID: en_train_15390
+Index offset: -9
+Manifest split: train
+Turn 1: My cat constantly jumps on my keyboard even though I put him on the other side of the room.
+Turn 2: Did you try taken him to a specialist to help with that?
+Turn 3: Nope, But I really should. It constantly keeps me from getting anything done, And if I put him in another room he just meows really loudly.
+Turn 4: Did you try closing your room?
+
+-----------------------------------------------------------------
+Conversation ID: en_train_15391
+Index offset: -8
+Manifest split: train
+Turn 1: Today, It is rainning because of that I can't get out. It is boring.
+Turn 2: Rainy days are boring, But I do like the sound of them. It's calming in a way.
+Turn 3: I don't like too much rainy days.
+Turn 4: Yea, It is better in moderation. That's true.
+
+-----------------------------------------------------------------
+Conversation ID: en_train_15392
+Index offset: -7
+Manifest split: train
+Turn 1: What?
+Turn 2: Who?
+Turn 3: My son and I went to the beach and had a near death experience. We almost drowned as we got sucked in to an under tow.
+Turn 4: That's terrifying. I refuse to swim in the ocean. Too scary.
+Turn 5: Yes, It was terrifying indeed! We were swimming just fine when all of a sudden a big wave sucked us under and spit us out into a deep section. We were seperated and out of breathe. I surely thought this was the end for both of us.
+Turn 6: Glad you are both safe.
+
+-----------------------------------------------------------------
+Conversation ID: en_train_15393
+Index offset: -6
+Manifest split: train
+Turn 1: So the other day I was behind a guy on a two lane road that was going 10 miles under the speed limit. We approached a light that turned yellow. He floored it and I got stuck at the red light. So mad.
+Turn 2: Well, At least you followed the law and didn't end up running a red light.
+Turn 3: I guess I got that going for me. I wouldn't have hit the red light if he had been going the speed limit though!
+Turn 4: Yes, Better safe than sorry I guess.
+
+-----------------------------------------------------------------
+Conversation ID: en_train_15394
+Index offset: -5
+Manifest split: train
+Turn 1: Do you watch POWER?
+Turn 2: No, But i heard about it in commercials.
+Turn 3: I didn't think it was going to be as good as it is. You should check it out.
+Turn 4: I will try on do this asap, Dude yesterday i forgot to pay some money i owed my friend, I felt kinda of ashamed.
+Turn 5: Tell me about it.
+Turn 6: I got payed, Went shopping ate dinner, Then my friend messaged me asking for his money .... i had totally forgot about this.
+
+-----------------------------------------------------------------
+Conversation ID: en_train_15395
+Index offset: -4
+Manifest split: train
+Turn 1: I did not feel good at all of what had happened.
+Turn 2: Well, Maybe your friend will understand.
+Turn 3: I apologized and he was cool about it, I just felt like a bad friend for forgetting on pay day no less.
+Turn 4: I know how you feel.
+Turn 5: Thanks telling this to someone made me feel a whole lot better.
+
+-----------------------------------------------------------------
+Conversation ID: en_train_15396
+Index offset: -3
+Manifest split: train
+Turn 1: My daughter is finnaly fully potty trained!
+Turn 2: That is a great accomplishment!
+Turn 3: Yes. She doesn't even need my help anymore. Its bittersweet.
+Turn 4: Yeah, Kids grow up so fast!
+Turn 5: Soon she will be trying to wear makeup :(.
+
+-----------------------------------------------------------------
+Conversation ID: en_train_15397
+Index offset: -2
+Manifest split: train
+Turn 1: I was driving in a parking lot and someone stole my parking spot.
+Turn 2: That makes me mad.
+Turn 3: Yeah, I was really upset about it but didn't cause a scene.
+Turn 4: Some people should be more considerate.
+
+-----------------------------------------------------------------
+Conversation ID: en_train_15398
+Index offset: -1
+Manifest split: train
+Turn 1: I justmoced out of the city.
+Turn 2: Where did you move to?
+Turn 3: Just to the suburbs, But its a log drive. I miss my friends already.
+Turn 4: Im sorry.. I moved once from MD to FL so I know how you feel being without your peeps.
+Turn 5: Wow that's a big difference.
+
+-----------------------------------------------------------------
+Conversation ID: en_train_15399
+Index offset: 0
+Manifest split: train
+Turn 1: I am so nervous. I have a blind date coming up.
+Turn 2: Oh. That's kind of exciting though.
+Turn 3: Sorta.. Im just really nervous!
+Turn 4: Well be yourself. If it doesnt work out, Think of it as practice!
+
+-----------------------------------------------------------------
+Conversation ID: en_train_15400
+Index offset: 1
+Manifest split: train
+Turn 1: I cooked arelly nice breakfast this morning.
+Turn 2: Hey great! What did you eat?
+Turn 3: I made eggs, Backon, Sausage, And french toast. I only made it for myself and not my kids though.
+Turn 4: It is good to just treat yourself sometimes!
+Turn 5: Well they wouldnt go to bed last night so I coooked while they were asleep. I feel bad about it now.
+Turn 6: Oh don't feel bad! We need to treat ourselves sometimes!
+
+-----------------------------------------------------------------
+Conversation ID: en_train_15401
+Index offset: 2
+Manifest split: train
+Turn 1: Our family has been really sad. We recently lost our 23 year old niece.
+Turn 2: Thats terrible.
+Turn 3: She had been sick for a bit. She had something called encephalitis.
+Turn 4: I have heard of that.
+Turn 5: It is like and infection in the brain. It came on pretty sudden though.
+Turn 6: I'm so sorry for your loss.
+
+-----------------------------------------------------------------
+Conversation ID: en_train_15402
+Index offset: 3
+Manifest split: train
+Turn 1: My kids are still sleep at noon on a Saturday!
+Turn 2: Oh, I remember those days.
+Turn 3: I kept telling them to go to bed last night. I was going to take them out today, But they didnt listen.
+Turn 4: Are you going to punish them for it?
+Turn 5: Their punishment is not going to the school fair.
+
+-----------------------------------------------------------------
+Conversation ID: en_train_15403
+Index offset: 4
+Manifest split: Not retained
+Turn 1: I went to Wendy's and the cashier overcharged me.
+Turn 2: What did you do?
+Turn 3: I noticed after the fact. I was so upset about it.
+Turn 4: I have had that happen a few times.
+
+-----------------------------------------------------------------
+Conversation ID: en_train_15404
+Index offset: 5
+Manifest split: train
+Turn 1: My son is so energetic. I miss when he was a little baby.
+Turn 2: Why is he 2 now?
+Turn 3: He is 3. He just loves to climb and jump. He never sits still.
+Turn 4: It won't last much longer. Before you know it he will be grown up and married.
+Turn 5: Oh no!. Don't remind me.
+
+-----------------------------------------------------------------
+Conversation ID: en_train_15405
+Index offset: 6
+Manifest split: train
+Turn 1: So yeah, Its Saturday night and I am just sitting here chillin...
+Turn 2: By yourself?
+Turn 3: Yep.. Just me and my dog.. No work to do.. Just relaxing.
+Turn 4: Well you should enjoy it.
+
+-----------------------------------------------------------------
+Conversation ID: en_train_15406
+Index offset: 7
+Manifest split: train
+Turn 1: I ordered a nice breakfast for me and my kids today.
+Turn 2: That sounds nice. What did you get?
+Turn 3: Not what I ordered! Everything was wrong and it ruined our special day.
+Turn 4: That is terrible. I am so sorry.
+Turn 5: I will never order from them again.
+
+-----------------------------------------------------------------
+Conversation ID: en_train_15407
+Index offset: 8
+Manifest split: Not retained
+Turn 1: I am pretty thankful to have family living close.
+Turn 2: I wish my family lived close. You are lucky.
+Turn 3: I do feel lucky.. I am sorry that your family isn't as close.
+Turn 4: We see each other once a year.
+
+-----------------------------------------------------------------
+Conversation ID: en_train_15408
+Index offset: 9
+Manifest split: train
+Turn 1: This city has become so boring.
+Turn 2: How so? Just used to the way things are?
+Turn 3: I think so. I feel like I have done everything and I am so alone.
+Turn 4: Oh no, Are there things you could do outside of your comfort zone? Things you never considered before?
+Turn 5: That actually sounds like a good idea. I could meet some new people.
+
+-----------------------------------------------------------------
+Conversation ID: en_train_15409
+Index offset: 10
+Manifest split: Not retained
+Turn 1: My wife got a promotion yesterday!
+Turn 2: That's awesome.
+Turn 3: I know, I couldn't be more happy for her. She put a lot of work into her job.
+Turn 4: That's great. I hope she likes the new position.
+
+===========================================================================
+Review ID: SUF_0330
+Arabic ID: ar_train_3956
+ARABIC SOURCE:
+Turn 1: تم تغيير تغييرها!
+Turn 2: من أجل ماذا؟
+
+POSSIBLE ENGLISH COUNTERPARTS:
+
+-----------------------------------------------------------------
+Conversation ID: en_train_3946
+Index offset: -10
+Manifest split: train
+Turn 1: Nice dress. How do I look? Be honest.
+Turn 2: Hmm... You look too dressed up. How about this purple top and these jeans?
+Turn 3: Well, That top is a little too tight, And those jeans aren't dressy enough. And I don't feel comfortable with that. What do you think, Vicky? You'Ve been very quiet up to now.
+Turn 4: Be confident. Wear styles you're going to be comfortable in.
+
+-----------------------------------------------------------------
+Conversation ID: en_train_3947
+Index offset: -9
+Manifest split: train
+Turn 1: You had better get a grab instead of getting upset about little things.
+Turn 2: I know. But my life seems super stressful. I really don't know how to get a better grab on things.
+Turn 3: I think as long as you try your best and don't think of anything too much, Everything will be all right.
+
+-----------------------------------------------------------------
+Conversation ID: en_train_3948
+Index offset: -8
+Manifest split: train
+Turn 1: Here's a letter for you.
+Turn 2: Let me see it.
+Turn 3: Who's the letter from?
+Turn 4: It's a letter from UCLA about my acceptance.
+Turn 5: Read it!
+Turn 6: UCLA accepted me!
+Turn 7: Really?
+Turn 8: I'm not joking. I got accepted!
+Turn 9: I'm so happy for you!
+Turn 10: UCLA was my second choice, But I'm happy knowing I'Ve been accepted.
+Turn 11: I am really proud of you.
+Turn 12: You have no idea how proud I am of myself.
+
+-----------------------------------------------------------------
+Conversation ID: en_train_3949
+Index offset: -7
+Manifest split: train
+Turn 1: Do you think the weather will be good this weekend?
+Turn 2: I heard it might rain.
+Turn 3: Oh. That's a pity. I thought that we might go hiking in the hills.
+Turn 4: Mmm... Well we could go to that new art gallery instead.
+Turn 5: Yes that might be a better idea.
+Turn 6: Maybe we'll meet some of the artists too.
+Turn 7: Ok - let's do that then!
+
+-----------------------------------------------------------------
+Conversation ID: en_train_3950
+Index offset: -6
+Manifest split: Not retained
+Turn 1: On balance, Dress designing appeals to me most.
+Turn 2: Yes, It's to my liking, Too.
+Turn 3: Say, How would you like to be a dress designer?
+Turn 4: It's my dream.
+
+-----------------------------------------------------------------
+Conversation ID: en_train_3951
+Index offset: -5
+Manifest split: train
+Turn 1: How often do you use the internet?
+Turn 2: I use it almost every day, But I usually only use it to check my email. I don't often surf the net. You use the internet a lot, Don't you?
+Turn 3: Yes. I use it to find products and components at the lowest price for my company. It can be frustrating when the connection is poor.
+Turn 4: So, You're online eight hours a day.
+Turn 5: Yes, I like the job though. Sometimes, I help other people in the office if they're having trouble online.
+Turn 6: How useful do you think the internet is as a source of information?
+Turn 7: I think it's fairly useful, But there are two big problems. First, A lot of the information you find online is false. Second, When you buy something online, You don't see it until you actually get it.
+Turn 8: How do you solve the website problems when you're buying something online?
+Turn 9: What I do is find the website of shops. Then someone from our company visits the shop and buys when they're seen that the products are genuine and suitable.
+
+-----------------------------------------------------------------
+Conversation ID: en_train_3952
+Index offset: -4
+Manifest split: train
+Turn 1: Today more and more families have personal computers. People have wider range of choice to communicate with the outside world.
+Turn 2: Right. With the establishment of Internet and a lot of web companies, People are getting more and more dependent on the web.
+Turn 3: One of the common uses of PC is that people can buy goods through it without going out to the physical stores.
+Turn 4: Can you tell me how it is done?
+Turn 5: If a customer is interested in some certain goods, He can ask the web company to have the specimen of the goods shown on the color screen, And then the customer can place an order online to the sales company. And then the goods you want will be delivered to your home. The service is perfect and the delivery is free of charge.
+Turn 6: I see. So great.
+
+-----------------------------------------------------------------
+Conversation ID: en_train_3953
+Index offset: -3
+Manifest split: Not retained
+Turn 1: Hi, Bob! How are you doing?
+Turn 2: Fine! How are you?
+Turn 3: I'm fine too, Thank you.
+Turn 4: I've come to tell you I'm going to the concert this evening. Will you come with me? I've two complimentary tickets.
+Turn 5: With the greatest pleasure. Where is the concert this evening?
+Turn 6: It will be held at the Music Hall.
+Turn 7: What's on the program?
+Turn 8: It's a piano recital. I'm fond of piano, You know.
+
+-----------------------------------------------------------------
+Conversation ID: en_train_3954
+Index offset: -2
+Manifest split: train
+Turn 1: What a good day!
+Turn 2: Yes. It's really wonderful here The grass is greener and the air is fresher than those in the city.
+Turn 3: Right. Let's go out and enjoy the beautiful natural scenery.
+Turn 4: Great, Let's go.
+Turn 5: Wow, What a beautiful lake! The green hills and clear water really provide magnificent scenery.
+Turn 6: En, It's so beautiful that I don't want to move my eyes from it.
+Turn 7: I feel as if I'm living in a different world, Honey.
+Turn 8: The same to me. All the things here make me happy, The mountain, The water, The grass, The birds, The sunshine...
+Turn 9: I think we should go out more frequently. The natural scenery can do us good.
+Turn 10: That's the point. We should walk into the nature and enjoy its beauty whenever we have time.
+Turn 11: Right. The city life has made us tired and out of energy, While the natural world can bring us quite new feelings.
+
+-----------------------------------------------------------------
+Conversation ID: en_train_3955
+Index offset: -1
+Manifest split: train
+Turn 1: My mother and my wife are always holding different ideas.
+Turn 2: If you are really in love with your wife, You should be in support of her. You can't have it both ways, Of course.
+Turn 3: You mean I should please her by following her suggestion.
+Turn 4: Yeah. Love me, And love my dog.
+
+-----------------------------------------------------------------
+Conversation ID: en_train_3956
+Index offset: 0
+Manifest split: Not retained
+Turn 1: Get changed!
+Turn 2: What for?
+
+-----------------------------------------------------------------
+Conversation ID: en_train_3957
+Index offset: 1
+Manifest split: train
+Turn 1: What a nice uniform!
+Turn 2: Thanks ; do you like it?
+Turn 3: Not really. I was being sarcastic. Does it come with the job?
+Turn 4: Yes, Everyone on the sales floor has to wear one. They're supposed to make us look more professional.
+Turn 5: They're not actually that bad. They could be worse. What do you think about it?
+Turn 6: I don't mind it, Actually. I don't have to worry about what I'm going to wear every day.
+Turn 7: So are you enjoying your new job?
+Turn 8: It's much better than my old one. My new boss is great.
+Turn 9: How do you like working in sales?
+Turn 10: I like the fact that I get to work with people. It makes the day go by much faster.
+Turn 11: That's good. Have you met Jane yet? She's the intern in the international travel department.
+Turn 12: Yeah, I've met her. She's a genius saleswoman!
+Turn 13: I know! She could sell fridges to Eskimos!
+Turn 14: How do you know her?
+Turn 15: She's my cousin.
+Turn 16: Why didn't you tell me about that before?
+Turn 17: I don't know. I didn't think it was that interesting.
+Turn 18: Well, Now that I know that, Maybe we should all go out for dinner sometime.
+Turn 19: That's a good idea. Let's discuss after work.
+
+-----------------------------------------------------------------
+Conversation ID: en_train_3958
+Index offset: 2
+Manifest split: train
+Turn 1: Isn't this great? I always wanted to own a farm, Live out in the country, Grow my own food!
+Turn 2: This is very beautiful. Though I have to confess, I don't know the first thing about farming!
+Turn 3: That's fine! Don't worry about it!
+Turn 4: What was that?
+Turn 5: Relax, It was just a goat!
+Turn 6: And that?
+Turn 7: It's just the cows that are grazing over there. We can milk them later.
+Turn 8: What was that?
+Turn 9: Honey, Seriously, It's just a sheep. Relax!
+Turn 10: Relax, That was just the horses and donkeys that are in the stable.
+Turn 11: You know what? I don't think I can hack it here out in the countryside. I'm going back to the city!
+
+-----------------------------------------------------------------
+Conversation ID: en_train_3959
+Index offset: 3
+Manifest split: train
+Turn 1: What do you base our grades on?
+Turn 2: All of your coursework is important, Including everything from attendance and homework to all of your test results for the semester.
+Turn 3: Does the final count the most?
+Turn 4: All of it is important ; please just do your best at all times.
+Turn 5: How do you total our scores?
+Turn 6: The final and mid-term are twenty percent each ; homework, Attendance, And quizzes are the rest.
+Turn 7: What if we are out sick?
+Turn 8: Make sure you contact me as I only allow one unexcused absence.
+Turn 9: How can we know if we are doing OK during the year?
+Turn 10: Your grade will not be a surprise ; you will know what you need to work on.
+
+-----------------------------------------------------------------
+Conversation ID: en_train_3960
+Index offset: 4
+Manifest split: train
+Turn 1: I watched a very interesting documentary about plants yesterday evening. It was called unusual plants and looked at several species of plants from around the world which have unusual features.
+Turn 2: Really? Tell me about some of the plants they showed.
+Turn 3: Well. There was one type of plant that catches insects and eats them.
+Turn 4: Is that type of plant found in this country?
+Turn 5: No, It isn't. It's a pity, Because I'd like to see it in action.
+Turn 6: So would i. What other unusual plants did they show?
+Turn 7: They showed flowers that only provide their nectar to one type of butterfly or bee. The insect has to be the exact size to get the nectar. Other insects cannot get it. Of course, When the insect molle.
+Turn 8: That's very specialized. So, The insects and the flowers rely on each other. If one became extinct, The other would too.
+Turn 9: That's right. That's one reason why it's so important to protect every species.
+Turn 10: I see. The plants that fascinate me most are cacti. I find it amazing that they can survive in such dry desert conditions.
+Turn 11: According to the documentary, They have an incredible ability to find water supplies, However small, And then store them without losing much through evaporation.
+Turn 12: That's why they often have long roots to find water spines instead of leaves, To reduce water loss.
+
+-----------------------------------------------------------------
+Conversation ID: en_train_3961
+Index offset: 5
+Manifest split: Not retained
+Turn 1: I got the job you recommended me for last week.
+Turn 2: That's great! Congratulations.
+Turn 3: I really don't know how I can thank you enough.
+Turn 4: Oh, It's my pleasure. After all, You are very qualified for the position.
+Turn 5: Thank you very much indeed. You helped me rebuild my self-confidence.
+Turn 6: Don't mention it. You're always been good. What do you say we go out to celebrate?
+Turn 7: That would be great.
+
+-----------------------------------------------------------------
+Conversation ID: en_train_3962
+Index offset: 6
+Manifest split: Not retained
+Turn 1: The Great Wall is a great attraction for visitors.
+Turn 2: It's a man-made wonder. I've seen it many times in textbooks and it's part of my dream to visit it.
+Turn 3: Someone claimed it was one of the two man-made wonders that could be seen on the moon.
+Turn 4: That's true.
+
+-----------------------------------------------------------------
+Conversation ID: en_train_3963
+Index offset: 7
+Manifest split: Not retained
+Turn 1: I can't believe it!
+Turn 2: What's wrong? That was a great goal.
+Turn 3: Yes, But I bet $ 200 dollars on the Cougars!
+Turn 4: Looks like you're going to lose out on this game then.
+Turn 5: I can't believe it! I thought the Cougars were going to win for sure.
+Turn 6: What were the odds?
+Turn 7: 20 to 1, In favour of the Cougars!
+Turn 8: Too bad.
+
+-----------------------------------------------------------------
+Conversation ID: en_train_3964
+Index offset: 8
+Manifest split: train
+Turn 1: Hey, Let's go out and grab a couple of beers tonight!
+Turn 2: Sorry, I can't. I have to work late at the laboratory.
+Turn 3: Nigel, You sure lead a dog's life, What's up with that?
+Turn 4: My boss wants me to finish this project tonight.
+
+-----------------------------------------------------------------
+Conversation ID: en_train_3965
+Index offset: 9
+Manifest split: train
+Turn 1: What do you think of your teacher?
+Turn 2: He's very strict with us.
+Turn 3: And I hear he gives very good lectures.
+Turn 4: Indeed. He's strict with himself too.
+
+-----------------------------------------------------------------
+Conversation ID: en_train_3966
+Index offset: 10
+Manifest split: train
+Turn 1: Ernie, I'm really excited about starting this band together. We're going to be the two coolest students on campus.
+Turn 2: I know! It's gonna be great. But what kind of music do you think we should play?
+Turn 3: That's a good question. You know I love hip hop, So maybe we can play some Vanilla Ice songs.
+Turn 4: Hmm... Vanilla Ice? I know his most famous song, "Ice Ice Baby," but I don't know his other songs.
+Turn 5: That's OK. You can buy his songs on iTunes and listen to them.
+
+===========================================================================
+PART B - SENSITIVITY ANALYSIS PREPARATION
+===========================================================================
+
+TARGET EVALUATION CONVERSATIONS
+
+Review ID: SUF_0056
+Conversation ID: en_valid_79
+Split: test
+Group ID: 58559.0
+Target samples: 5
+Total samples in corresponding group: 20
+
+Review ID: SUF_0238
+Conversation ID: ar_valid_3885
+Split: validation
+Group ID: 51976.0
+Target samples: 3
+Total samples in corresponding group: 6908
+
+Review ID: SUF_0302
+Conversation ID: en_valid_5136
+Split: validation
+Group ID: 51976.0
+Target samples: 3
+Total samples in corresponding group: 6908
+
+Review ID: SUF_0330
+Conversation ID: en_valid_1893
+Split: test
+Group ID: 51942.0
+Target samples: 1
+Total samples in corresponding group: 2
+
+Review ID: SUF_0339
+Conversation ID: en_valid_3884
+Split: validation
+Group ID: 51976.0
+Target samples: 3
+Total samples in corresponding group: 6908
+
+Review ID: SUF_0410
+Conversation ID: ar_valid_2067
+Split: validation
+Group ID: 51976.0
+Target samples: 3
+Total samples in corresponding group: 6908
+
+EXCLUDED SAMPLE IDS FOR PLANNED ANALYSIS
+{"review_id": "SUF_0410", "conversation_id": "ar_valid_2067", "sample_id": "ar_valid_2067_turn_1", "language": "ar", "group_id": "51976.0"}
+{"review_id": "SUF_0410", "conversation_id": "ar_valid_2067", "sample_id": "ar_valid_2067_turn_2", "language": "ar", "group_id": "51976.0"}
+{"review_id": "SUF_0410", "conversation_id": "ar_valid_2067", "sample_id": "ar_valid_2067_turn_3", "language": "ar", "group_id": "51976.0"}
+{"review_id": "SUF_0238", "conversation_id": "ar_valid_3885", "sample_id": "ar_valid_3885_turn_1", "language": "ar", "group_id": "51976.0"}
+{"review_id": "SUF_0238", "conversation_id": "ar_valid_3885", "sample_id": "ar_valid_3885_turn_2", "language": "ar", "group_id": "51976.0"}
+{"review_id": "SUF_0238", "conversation_id": "ar_valid_3885", "sample_id": "ar_valid_3885_turn_3", "language": "ar", "group_id": "51976.0"}
+{"review_id": "SUF_0339", "conversation_id": "en_valid_3884", "sample_id": "en_valid_3884_turn_1", "language": "en", "group_id": "51976.0"}
+{"review_id": "SUF_0339", "conversation_id": "en_valid_3884", "sample_id": "en_valid_3884_turn_2", "language": "en", "group_id": "51976.0"}
+{"review_id": "SUF_0339", "conversation_id": "en_valid_3884", "sample_id": "en_valid_3884_turn_3", "language": "en", "group_id": "51976.0"}
+{"review_id": "SUF_0302", "conversation_id": "en_valid_5136", "sample_id": "en_valid_5136_turn_1", "language": "en", "group_id": "51976.0"}
+{"review_id": "SUF_0302", "conversation_id": "en_valid_5136", "sample_id": "en_valid_5136_turn_2", "language": "en", "group_id": "51976.0"}
+{"review_id": "SUF_0302", "conversation_id": "en_valid_5136", "sample_id": "en_valid_5136_turn_3", "language": "en", "group_id": "51976.0"}
+{"review_id": "SUF_0330", "conversation_id": "en_valid_1893", "sample_id": "en_valid_1893_turn_1", "language": "en", "group_id": "51942.0"}
+{"review_id": "SUF_0056", "conversation_id": "en_valid_79", "sample_id": "en_valid_79_turn_1", "language": "en", "group_id": "58559.0"}
+{"review_id": "SUF_0056", "conversation_id": "en_valid_79", "sample_id": "en_valid_79_turn_2", "language": "en", "group_id": "58559.0"}
+{"review_id": "SUF_0056", "conversation_id": "en_valid_79", "sample_id": "en_valid_79_turn_3", "language": "en", "group_id": "58559.0"}
+{"review_id": "SUF_0056", "conversation_id": "en_valid_79", "sample_id": "en_valid_79_turn_4", "language": "en", "group_id": "58559.0"}
+{"review_id": "SUF_0056", "conversation_id": "en_valid_79", "sample_id": "en_valid_79_turn_5", "language": "en", "group_id": "58559.0"}
+
+SENSITIVITY SUMMARY
+Original validation: 67710
+Planned validation exclusions: 12
+Planned sensitivity validation: 67698
+Original test: 75427
+Planned test exclusions: 6
+Planned sensitivity test: 75421
+Original benchmark: 1000
+Benchmark overlap: 0
+Planned sensitivity benchmark: 1000
+Benchmark overlap IDs: []
+Dataset files modified: NONE
+Model files modified: NONE
+Retraining performed: NO
+Sensitivity evaluation performed: NO
+Source adjudication: PENDING

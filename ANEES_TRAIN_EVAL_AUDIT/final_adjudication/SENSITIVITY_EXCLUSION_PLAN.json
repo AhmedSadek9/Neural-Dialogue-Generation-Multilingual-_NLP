@@ -1,0 +1,147 @@
+{
+  "dataset_version": "1.0",
+  "status": "planned_only",
+  "reason": "Conservative post-hoc sensitivity analysis",
+  "selected_review_ids": [
+    "SUF_0056",
+    "SUF_0238",
+    "SUF_0302",
+    "SUF_0330",
+    "SUF_0339",
+    "SUF_0410"
+  ],
+  "excluded_validation": [
+    {
+      "review_id": "SUF_0410",
+      "conversation_id": "ar_valid_2067",
+      "sample_id": "ar_valid_2067_turn_1",
+      "language": "ar",
+      "group_id": "51976.0"
+    },
+    {
+      "review_id": "SUF_0410",
+      "conversation_id": "ar_valid_2067",
+      "sample_id": "ar_valid_2067_turn_2",
+      "language": "ar",
+      "group_id": "51976.0"
+    },
+    {
+      "review_id": "SUF_0410",
+      "conversation_id": "ar_valid_2067",
+      "sample_id": "ar_valid_2067_turn_3",
+      "language": "ar",
+      "group_id": "51976.0"
+    },
+    {
+      "review_id": "SUF_0238",
+      "conversation_id": "ar_valid_3885",
+      "sample_id": "ar_valid_3885_turn_1",
+      "language": "ar",
+      "group_id": "51976.0"
+    },
+    {
+      "review_id": "SUF_0238",
+      "conversation_id": "ar_valid_3885",
+      "sample_id": "ar_valid_3885_turn_2",
+      "language": "ar",
+      "group_id": "51976.0"
+    },
+    {
+      "review_id": "SUF_0238",
+      "conversation_id": "ar_valid_3885",
+      "sample_id": "ar_valid_3885_turn_3",
+      "language": "ar",
+      "group_id": "51976.0"
+    },
+    {
+      "review_id": "SUF_0339",
+      "conversation_id": "en_valid_3884",
+      "sample_id": "en_valid_3884_turn_1",
+      "language": "en",
+      "group_id": "51976.0"
+    },
+    {
+      "review_id": "SUF_0339",
+      "conversation_id": "en_valid_3884",
+      "sample_id": "en_valid_3884_turn_2",
+      "language": "en",
+      "group_id": "51976.0"
+    },
+    {
+      "review_id": "SUF_0339",
+      "conversation_id": "en_valid_3884",
+      "sample_id": "en_valid_3884_turn_3",
+      "language": "en",
+      "group_id": "51976.0"
+    },
+    {
+      "review_id": "SUF_0302",
+      "conversation_id": "en_valid_5136",
+      "sample_id": "en_valid_5136_turn_1",
+      "language": "en",
+      "group_id": "51976.0"
+    },
+    {
+      "review_id": "SUF_0302",
+      "conversation_id": "en_valid_5136",
+      "sample_id": "en_valid_5136_turn_2",
+      "language": "en",
+      "group_id": "51976.0"
+    },
+    {
+      "review_id": "SUF_0302",
+      "conversation_id": "en_valid_5136",
+      "sample_id": "en_valid_5136_turn_3",
+      "language": "en",
+      "group_id": "51976.0"
+    }
+  ],
+  "excluded_test": [
+    {
+      "review_id": "SUF_0330",
+      "conversation_id": "en_valid_1893",
+      "sample_id": "en_valid_1893_turn_1",
+      "language": "en",
+      "group_id": "51942.0"
+    },
+    {
+      "review_id": "SUF_0056",
+      "conversation_id": "en_valid_79",
+      "sample_id": "en_valid_79_turn_1",
+      "language": "en",
+      "group_id": "58559.0"
+    },
+    {
+      "review_id": "SUF_0056",
+      "conversation_id": "en_valid_79",
+      "sample_id": "en_valid_79_turn_2",
+      "language": "en",
+      "group_id": "58559.0"
+    },
+    {
+      "review_id": "SUF_0056",
+      "conversation_id": "en_valid_79",
+      "sample_id": "en_valid_79_turn_3",
+      "language": "en",
+      "group_id": "58559.0"
+    },
+    {
+      "review_id": "SUF_0056",
+      "conversation_id": "en_valid_79",
+      "sample_id": "en_valid_79_turn_4",
+      "language": "en",
+      "group_id": "58559.0"
+    },
+    {
+      "review_id": "SUF_0056",
+      "conversation_id": "en_valid_79",
+      "sample_id": "en_valid_79_turn_5",
+      "language": "en",
+      "group_id": "58559.0"
+    }
+  ],
+  "benchmark_overlap_ids": [],
+  "benchmark_sha256": "7b9caed82de0982372a9163c9e7c79c7105af220cfab8e7f3e9f8f562fa2317e",
+  "dataset_modified": false,
+  "model_modified": false
+}

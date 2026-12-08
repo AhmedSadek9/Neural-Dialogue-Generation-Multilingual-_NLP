@@ -1,0 +1,11 @@
+{
+  "seed": 20261208,
+  "selection": "all 13 initially uncertain, random 15 of 274 similar_topic, random 12 of 130 unrelated; shuffled and sides randomized",
+  "source_file": "SUFFIX_REVIEW_ALL_417_ai_assisted.csv",
+  "source_sha256": "cb4dcc04d319b228b0c1e8d79b19fb66a3f8e1faa6ce92551f16732b6f3c07a7",
+  "sample_adjudication_sha256": "8f43d1dae90efbbb67a1cfbddc68a54113b683cacd1c569f019e759678e3a34f",
+  "selected_count": 40,
+  "scope": "conversation-level targeted review; not representative or exhaustive",
+  "status": "pending human labels",
+  "source_resolution_notes": "SUF_0302 and SUF_0330 labels reflect later source resolution reported in cumulative README; human labels not assigned"
+}

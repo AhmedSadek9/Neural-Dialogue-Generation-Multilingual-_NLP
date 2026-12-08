@@ -1,0 +1,18 @@
+INDEPENDENT HUMAN REVIEW — ANEES v1.0
+
+Reviewer: ____________________  Date: ____________________
+
+Read both complete conversations for each anonymous case in BLIND_CONVERSATION_PAIRS_40.txt. Fill HUMAN_REVIEW_40.csv (one row per blind_id; keep IDs unchanged). Work independently in both languages, without AI assistance, prior labels, similarity scores, or the audit files. If you have seen the previous judgments, tell Hana before starting. Do not use these cases for model tuning. Return the completed CSV and report your name/date and any prior exposure to Hana. Keep this data within the authorized academic team.
+
+Choose exactly one label per pair:
+full_conversation_equivalent — essentially the same dialogue in meaning, sequence and material facts, allowing translation/paraphrase differences.
+template_variant — parallel dialogue script but materially different details (e.g. prices, events, people or conditions).
+partial_qa_overlap — a specific question and its answer are semantically equivalent, but the whole dialogue is not.
+partial_response_overlap — a specific response overlaps, but its question or situation differs; generic formulas alone are not enough.
+similar_topic — shared topic or general patterns, but no specific meaningful exchange is established as equivalent.
+unrelated — distinct topics/situations; generic phrases alone do not establish a match.
+uncertain — ambiguous translation, unclear meaning, or insufficient evidence to decide.
+
+If more than one label seems possible, pick the most specific defensible label and explain any secondary overlap. Full-conversation equivalence requires more than a shared topic or matching final turn. Do not infer shared source solely from similar wording. For template or partial matches, record the relevant turn numbers (e.g. A2-B3; A3-B4). For other labels use N/A when no specific match exists. Confidence: high, medium or low. Reason: one or two sentences in your own words, pointing to relevant semantic evidence. If unsure, use uncertain rather than guessing.
+
+This is a targeted conversation-level review, not a full-dataset leakage audit. Sample-level context/input/response comparison and any source-provenance checks are separate follow-up tasks. No answer key is provided.

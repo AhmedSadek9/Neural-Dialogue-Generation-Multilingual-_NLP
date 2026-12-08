@@ -1,0 +1,10 @@
+﻿ai_label,human_label,count
+similar_topic,similar_topic,13
+similar_topic,unrelated,2
+uncertain,full_conversation_equivalent,4
+uncertain,partial_qa_overlap,2
+uncertain,similar_topic,4
+uncertain,template_variant,1
+uncertain,unrelated,2
+unrelated,similar_topic,3
+unrelated,unrelated,9

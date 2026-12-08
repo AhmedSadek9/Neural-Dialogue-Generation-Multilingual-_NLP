@@ -1,0 +1,110 @@
+======================================================================
+ANEES V1.0 - TRAIN-EVALUATION SUFFIX AUDIT
+======================================================================
+Date: 2026-12-08 15:42:00.101247
+Active conversations: 95,684
+Processed shard: 25
+Processed shard: 50
+Processed shard: 75
+Processed shard: 100
+Processed shard: 125
+Processed shard: 150
+Processed shard: 175
+Processed shard: 200
+Processed shard: 225
+Suffix representations: 95,684
+Embedding identity verification: PASS
+('evaluation', 'ar'): 9,165
+('evaluation', 'en'): 9,264
+('train', 'ar'): 38,215
+('train', 'en'): 39,040
+
+Retrieval: English evaluation -> Arabic train
+Queries processed: 128/9,264
+Queries processed: 1,408/9,264
+Queries processed: 2,688/9,264
+Queries processed: 3,968/9,264
+Queries processed: 5,248/9,264
+Queries processed: 6,528/9,264
+Queries processed: 7,808/9,264
+Queries processed: 9,088/9,264
+Queries processed: 9,264/9,264
+
+Retrieval: Arabic evaluation -> English train
+Queries processed: 128/9,165
+Queries processed: 1,408/9,165
+Queries processed: 2,688/9,165
+Queries processed: 3,968/9,165
+Queries processed: 5,248/9,165
+Queries processed: 6,528/9,165
+Queries processed: 7,808/9,165
+Queries processed: 9,088/9,165
+Queries processed: 9,165/9,165
+
+Unique suffix candidates: 92,145
+Previously scored: 11,250
+Previously unscored: 80,895
+Score reproduction cases: 30
+Maximum difference: 0.00001278
+Score reproduction: PASS
+Scored: 5,000/80,895
+Scored: 10,000/80,895
+Scored: 15,000/80,895
+Scored: 20,000/80,895
+Scored: 25,000/80,895
+Scored: 30,000/80,895
+Scored: 35,000/80,895
+Scored: 40,000/80,895
+Scored: 45,000/80,895
+Scored: 50,000/80,895
+Scored: 55,000/80,895
+Scored: 60,000/80,895
+Scored: 65,000/80,895
+Scored: 70,000/80,895
+Scored: 75,000/80,895
+Scored: 80,000/80,895
+
+SCORE DISTRIBUTION
+0.40-0.45: 2,934
+0.45-0.50: 1,247
+0.50-0.60: 411
+0.60-0.70: 6
+<0.40: 76,297
+
+FINAL SUMMARY
+Total suffix candidates: 92,145
+Previously scored: 11,250
+Newly scored: 80,895
+New risks >= 0.50: 417
+New near-threshold pairs: 1,247
+
+TOP 20 NEW CANDIDATES
+{"left_id": "ar_valid_62", "right_id": "en_train_7815", "left_split": "validation", "right_split": "train", "left_language": "ar", "right_language": "en", "suffix_similarity": 0.7006305456161499, "ordered_similarity": 0.6618238091468811}
+{"left_id": "ar_valid_2697", "right_id": "en_train_19980", "left_split": "validation", "right_split": "train", "left_language": "ar", "right_language": "en", "suffix_similarity": 0.7863183617591858, "ordered_similarity": 0.659835934638977}
+{"left_id": "ar_train_7815", "right_id": "en_valid_62", "left_split": "train", "right_split": "validation", "left_language": "ar", "right_language": "en", "suffix_similarity": 0.6613844633102417, "ordered_similarity": 0.6233182549476624}
+{"left_id": "ar_train_15566", "right_id": "en_valid_3237", "left_split": "train", "right_split": "validation", "left_language": "ar", "right_language": "en", "suffix_similarity": 0.7101022005081177, "ordered_similarity": 0.6018680930137634}
+{"left_id": "ar_train_21395", "right_id": "en_valid_2431", "left_split": "train", "right_split": "validation", "left_language": "ar", "right_language": "en", "suffix_similarity": 0.8153152465820312, "ordered_similarity": 0.6010302305221558}
+{"left_id": "ar_valid_4271", "right_id": "en_train_13647", "left_split": "validation", "right_split": "train", "left_language": "ar", "right_language": "en", "suffix_similarity": 0.766277551651001, "ordered_similarity": 0.6005656719207764}
+{"left_id": "ar_valid_318", "right_id": "en_train_1602", "left_split": "test", "right_split": "train", "left_language": "ar", "right_language": "en", "suffix_similarity": 0.793315052986145, "ordered_similarity": 0.5990076065063477}
+{"left_id": "ar_train_23784", "right_id": "en_valid_3689", "left_split": "train", "right_split": "validation", "left_language": "ar", "right_language": "en", "suffix_similarity": 0.7657854557037354, "ordered_similarity": 0.5962685942649841}
+{"left_id": "ar_valid_429", "right_id": "en_train_5264", "left_split": "validation", "right_split": "train", "left_language": "ar", "right_language": "en", "suffix_similarity": 0.8357993364334106, "ordered_similarity": 0.5957735180854797}
+{"left_id": "ar_train_7659", "right_id": "en_valid_1299", "left_split": "train", "right_split": "validation", "left_language": "ar", "right_language": "en", "suffix_similarity": 0.7693490982055664, "ordered_similarity": 0.5929189920425415}
+{"left_id": "ar_valid_4300", "right_id": "en_train_12703", "left_split": "validation", "right_split": "train", "left_language": "ar", "right_language": "en", "suffix_similarity": 0.7351078391075134, "ordered_similarity": 0.5913374423980713}
+{"left_id": "ar_train_22258", "right_id": "en_valid_2137", "left_split": "train", "right_split": "validation", "left_language": "ar", "right_language": "en", "suffix_similarity": 0.8100239634513855, "ordered_similarity": 0.590379536151886}
+{"left_id": "ar_valid_428", "right_id": "en_train_64", "left_split": "test", "right_split": "train", "left_language": "ar", "right_language": "en", "suffix_similarity": 0.9599869251251221, "ordered_similarity": 0.5900626182556152}
+{"left_id": "ar_train_9307", "right_id": "en_valid_423", "left_split": "train", "right_split": "validation", "left_language": "ar", "right_language": "en", "suffix_similarity": 0.8769620060920715, "ordered_similarity": 0.5900110602378845}
+{"left_id": "ar_train_21520", "right_id": "en_valid_2655", "left_split": "train", "right_split": "validation", "left_language": "ar", "right_language": "en", "suffix_similarity": 0.7769679427146912, "ordered_similarity": 0.5871402621269226}
+{"left_id": "ar_valid_428", "right_id": "en_train_383", "left_split": "test", "right_split": "train", "left_language": "ar", "right_language": "en", "suffix_similarity": 0.9599869251251221, "ordered_similarity": 0.5869486331939697}
+{"left_id": "ar_train_28225", "right_id": "en_valid_2276", "left_split": "train", "right_split": "validation", "left_language": "ar", "right_language": "en", "suffix_similarity": 0.6742993593215942, "ordered_similarity": 0.5869393348693848}
+{"left_id": "ar_train_30211", "right_id": "en_valid_2655", "left_split": "train", "right_split": "validation", "left_language": "ar", "right_language": "en", "suffix_similarity": 0.7736974954605103, "ordered_similarity": 0.5862026214599609}
+{"left_id": "ar_valid_2049", "right_id": "en_train_15002", "left_split": "validation", "right_split": "train", "left_language": "ar", "right_language": "en", "suffix_similarity": 0.7527021169662476, "ordered_similarity": 0.5861808657646179}
+{"left_id": "ar_train_12790", "right_id": "en_valid_4027", "left_split": "train", "right_split": "test", "left_language": "ar", "right_language": "en", "suffix_similarity": 0.7227978706359863, "ordered_similarity": 0.5837101936340332}
+
+Scope: Cross-language train-evaluation retrieval.
+Top K: 5
+Representation: Normalized mean of last half of turns.
+Existing embeddings reused: YES
+New neural embeddings generated: NO
+Original dataset modified: NO
+This search is not exhaustive.
+TRAIN-EVALUATION AUDIT COMPLETE
