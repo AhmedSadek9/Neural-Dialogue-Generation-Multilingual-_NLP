@@ -1,0 +1,5 @@
+Dataset,Conversations,Total Turns,Average Turns,Min Turns,Max Turns,Potential Pairs
+English Train,52610,461449,8.77,1,49,408839
+English Validation,9286,81694,8.8,2,31,72408
+Arabic Train,52613,461481,8.77,1,49,408868
+Arabic Validation,9287,81699,8.8,2,31,72412

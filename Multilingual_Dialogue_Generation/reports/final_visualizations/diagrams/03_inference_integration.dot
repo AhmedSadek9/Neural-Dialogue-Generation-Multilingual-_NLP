@@ -1,0 +1,11 @@
+digraph G {
+graph [rankdir=TB,bgcolor="white",pad=.25,nodesep=.3,ranksep=.35,label="Frozen Hana model | Local inference handover",labelloc=t,fontsize=22,fontname="DejaVu Sans Bold"];
+node [shape=box,style="rounded,filled",fontname="DejaVu Sans",fontsize=11,color="#B1C5D0",fillcolor="#EAF2F7",margin=".17,.12"];edge [color="#597487",arrowsize=.7,fontname="DejaVu Sans",fontsize=9];
+app [label="Team application / comparison harness\nIntegration pending",style="rounded,dashed,filled",fillcolor="#FFF2D8"];
+api [label="adapter.py\ngenerate_response(text, language, context)\nCPU default; reject unsupported decoding options"];
+imp [label="Isolated import from model-local inference.py\nNo generic inference module collision"];
+assets [label="Frozen assets\nmodel_weights.pt + tokenizer.json + final_selection.json\nSHA-256 and architecture assertions",fillcolor="#D5ECE9"];
+model [label="Frozen Seq2SeqAttention\nEncode, attend, autoregressively decode"];
+ret [label="Response contract\nresponse, model_name, generation_time_seconds\ntoken_count, ended_with_eos",fillcolor="#CFE5F4"];
+app->api->imp->model->ret;assets->model;ret->app [style=dashed,label="return",constraint=false];
+}

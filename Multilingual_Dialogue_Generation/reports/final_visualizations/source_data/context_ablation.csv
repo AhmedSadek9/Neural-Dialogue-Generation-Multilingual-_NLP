@@ -1,0 +1,3 @@
+condition,samples,validation_loss,perplexity,english_loss,arabic_loss,english_perplexity,arabic_perplexity
+with_context,1714,3.608,36.8907,3.4898,3.7426,32.7808,42.2079
+without_context,1714,3.6964,40.3014,3.5924,3.8149,36.3219,45.3723

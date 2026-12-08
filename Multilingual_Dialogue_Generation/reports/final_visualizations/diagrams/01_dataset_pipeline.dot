@@ -1,0 +1,16 @@
+digraph G {
+graph [rankdir=TB,bgcolor="white",pad=.25,nodesep=.3,ranksep=.35,label="Anees v1.0 | Dataset engineering pipeline",labelloc=t,fontsize=23,fontname="DejaVu Sans Bold"];
+node [shape=box,style="rounded,filled",fontname="DejaVu Sans",fontsize=11,color="#B1C5D0",fillcolor="#EAF2F7",margin=".2,.13"];edge [color="#597487",arrowsize=.7,fontname="DejaVu Sans",fontsize=9];
+raw [label="Raw Anees EN + AR\n123,796 conversation records"];
+clean [label="Validate structure; NFC + whitespace normalization\nRemove within-split and exact train/validation duplicates\n121,682 conversations"];
+quality [label="Quality screen + provisional reviewed exclusions\n120,956 conversations"];
+emb [label="Multilingual MiniLM embeddings\nPrefix + pooled + ordered turn vectors"];
+retrieve [label="Top-k candidate retrieval + ordered DP scoring\n928,854 unique candidate pairs"];
+quar [label="Conservative train quarantine + evaluation grouping\n109,622 retained manifest conversations"];
+split [label="Group-aware validation/test split (seed 42)\nTraining retained separately"];
+sample [label="Context–response extraction (up to 2 prior turns)\nNormalize fingerprints; deduplicate test → validation → train"];
+train [label="Train\n548,748",fillcolor="#D5ECE9"];val [label="Validation\n67,710",fillcolor="#D5ECE9"];test [label="Test\n75,427",fillcolor="#D5ECE9"];
+freeze [label="Anees v1.0: 691,885 samples\nIntegrity checks + SHA-256 freeze",fillcolor="#CFE5F4"];
+audit [label="Post-freeze targeted audits + sensitivity\nNo physical dataset or model changes\nIndependent human verification pending",fillcolor="#FFF2D8"];
+raw->clean->quality->emb->retrieve->quar->split->sample;sample->{train val test};{rank=same;train;val;test};{train val test}->freeze;freeze->audit [style=dashed];
+}

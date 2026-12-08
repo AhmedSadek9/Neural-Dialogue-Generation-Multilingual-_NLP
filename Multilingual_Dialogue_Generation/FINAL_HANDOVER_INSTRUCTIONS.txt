@@ -1,0 +1,40 @@
+HANA FINAL HANDOVER — December 8, 2026
+Multilingual Neural Dialogue Generation — Option 2
+Internal academic team only; public redistribution not confirmed.
+
+1. EXTRACT AND PRESERVE THE PROJECT
+Extract the complete final ZIP into a new folder. Preserve the directory structure: the inner Multilingual_Dialogue_Generation project and the sibling ANEES audit folders must remain together. The archive intentionally excludes virtual environments, old folders and temporary caches. Do not merge older model exports over the current model folder.
+
+2. START HERE
+Inside the inner project:
+- HANA_README_FINAL_STEP7.md: cumulative master documentation (74 sections; Section 74 is the latest handover status).
+- requirements.txt: pinned local Windows Python environment, including the CUDA 12.8 PyTorch index.
+- data/processed/anees_v1/: frozen shared train, validation and test JSONL files and metadata.
+- notebooks/: historical exploration, model training, evaluation and notebook documentation.
+- models/Seq2Seq_LSTM_v1.0/: frozen model assets and current isolated adapter.py.
+- experiments/: intermediate evidence, checkpoints, metrics and shared evaluation benchmark.
+- reports/: updated academic report, presentation, demonstration guide, figures and source tables.
+
+The sibling audit folders preserve the leakage-review evidence, human-review materials, and both initial and extended sensitivity results. The three completed extended sensitivity output files carry timestamp 20261208_201550_674170.
+
+3. VERIFY THE EXTRACTED PROJECT
+From the inner project folder, with a compatible Python interpreter:
+    python -B ..\CHECK_HANA_BEFORE_ZIP.py
+
+Hana's recorded local pre-archive check passed: 605/605 required nonempty files; all reference figure, notebook, master README, report/presentation and human-review hashes matched; five frozen assets matched; 11/11 required local dependency pins matched; and all three extended sensitivity outputs passed the implemented consistency checks. That recorded PASS preceded the additive Step 8 README revision. The accompanying checker updates only the expected README hash. Rerun it with the revised README before creating the archive. The script is read-only and does not validate the ZIP itself or rerun model evaluation. Archive integrity must be checked separately after creation.
+
+4. RUN THE FROZEN MODEL DEMO
+Use a compatible environment; the locally tested setup was Windows, Python 3.11.3, PyTorch 2.11.0+cu128 and tokenizers 0.23.3. Create your own environment rather than copying Hana's venv. The root requirements file records the local environment; a clean installation on another computer has not been verified. For CPU-only or other platforms, use compatible PyTorch dependencies and consult the model requirements and demonstration guide.
+
+From the inner project:
+    python -B reports/presentation/demo_seq2seq.py
+    python -B reports/presentation/demo_seq2seq.py --interactive
+
+The demo loads the current isolated adapter and uses CPU inference. Do not rerun historical training notebooks merely to use the model. The saved notebook outputs document historical experiments, including recovery steps and limitations; they are not a verified fresh Windows Run All workflow.
+
+5. TEAM EVALUATION AND SHARING
+Keep the frozen dataset, model weights and shared 1,000-case benchmark unchanged. Use training data for training, validation data for model selection, and held-out test data only for final evaluation. Do not use test references, audit mappings or sensitivity evidence to tune models. Keep private review mappings internal and never send them to a blind reviewer. Dataset owner permission for academic use, training and internal team sharing was reported by Hana; public redistribution is not confirmed.
+
+The updated report and slides incorporate the supplied 40-case targeted human leakage review, extended 30-sample sensitivity check and nine recorded demonstration calls. Earlier figures and audit records preserve their historical scope. The targeted review does not prove absence of leakage. No dataset edits, weight changes or retraining were made for the sensitivity checks.
+
+Remaining team tasks: cross-model comparison, application integration and instructor confirmation of dataset eligibility where necessary. These are not claimed complete by Hana's individual handover.

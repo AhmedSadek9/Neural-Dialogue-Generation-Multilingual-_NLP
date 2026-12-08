@@ -1,0 +1,13 @@
+model,strategy,language,samples,mean_relevance,mean_fluency,mean_coherence,repetition_percent
+full_baseline,constrained_beam,ar,12,0.9167,1.8333,1.0,0.0
+full_baseline,constrained_beam,en,12,1.1667,1.8333,1.25,0.0
+full_baseline,constrained_greedy,ar,12,0.5,1.5,0.4167,33.3333
+full_baseline,constrained_greedy,en,12,0.5833,1.75,0.6667,16.6667
+full_baseline,greedy,ar,12,0.5,1.5833,0.4167,33.3333
+full_baseline,greedy,en,12,0.5833,1.75,0.5833,25.0
+tuned_lr_0.0003,constrained_beam,ar,12,0.8333,2.0,0.9167,0.0
+tuned_lr_0.0003,constrained_beam,en,12,1.25,1.6667,1.25,0.0
+tuned_lr_0.0003,constrained_greedy,ar,12,0.75,1.5,0.5,8.3333
+tuned_lr_0.0003,constrained_greedy,en,12,0.9167,1.75,0.8333,0.0
+tuned_lr_0.0003,greedy,ar,12,0.8333,1.5,0.5,16.6667
+tuned_lr_0.0003,greedy,en,12,0.9167,1.75,0.8333,8.3333

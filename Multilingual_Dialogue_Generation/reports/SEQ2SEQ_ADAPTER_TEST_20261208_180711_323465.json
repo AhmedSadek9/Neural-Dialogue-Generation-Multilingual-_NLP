@@ -1,0 +1,115 @@
+{
+  "model": "Seq2Seq_LSTM_v1.0",
+  "device": "cpu",
+  "tests": [
+    {
+      "test": "English without context",
+      "status": "PASS",
+      "input": "What do you usually do on weekends?",
+      "language": "en",
+      "context": [],
+      "response": "I don't know what to do.",
+      "model_name": "Seq2Seq_LSTM_v1.0",
+      "generation_time_seconds": 0.21626040000046487,
+      "token_count": 8,
+      "ended_with_eos": true,
+      "original_inference_parity": true
+    },
+    {
+      "test": "Arabic without context",
+      "status": "PASS",
+      "input": "ماذا تحب أن تفعل في عطلة نهاية الأسبوع؟",
+      "language": "ar",
+      "context": [],
+      "response": "أحب الذهاب إلى السينما، وأنت؟",
+      "model_name": "Seq2Seq_LSTM_v1.0",
+      "generation_time_seconds": 0.13530289999835077,
+      "token_count": 8,
+      "ended_with_eos": true,
+      "original_inference_parity": true
+    },
+    {
+      "test": "English with context",
+      "status": "PASS",
+      "input": "What book would you recommend?",
+      "language": "en",
+      "context": [
+        "I enjoy reading books.",
+        "That is a wonderful hobby."
+      ],
+      "response": "I love reading books.",
+      "model_name": "Seq2Seq_LSTM_v1.0",
+      "generation_time_seconds": 0.06470329999865498,
+      "token_count": 5,
+      "ended_with_eos": true,
+      "original_inference_parity": true
+    },
+    {
+      "test": "Arabic with context",
+      "status": "PASS",
+      "input": "ما نوع الكتب الذي تنصحني بقراءته؟",
+      "language": "ar",
+      "context": [
+        "أنا أحب قراءة الكتب.",
+        "هذه هواية جميلة."
+      ],
+      "response": "أنا أحب الخيال العلمي.",
+      "model_name": "Seq2Seq_LSTM_v1.0",
+      "generation_time_seconds": 0.08759070000087377,
+      "token_count": 6,
+      "ended_with_eos": true,
+      "original_inference_parity": true
+    },
+    {
+      "test": "Empty input",
+      "status": "PASS",
+      "error": "ValueError",
+      "message": "message must be a non-empty string"
+    },
+    {
+      "test": "Whitespace input",
+      "status": "PASS",
+      "error": "ValueError",
+      "message": "message must be a non-empty string"
+    },
+    {
+      "test": "Unsupported language",
+      "status": "PASS",
+      "error": "ValueError",
+      "message": "language must be ar or en"
+    },
+    {
+      "test": "Invalid context",
+      "status": "PASS",
+      "error": "TypeError",
+      "message": "context must be a list of strings"
+    },
+    {
+      "test": "Non-string context",
+      "status": "PASS",
+      "error": "TypeError",
+      "message": "context must be a list of strings"
+    },
+    {
+      "test": "Unsupported generation option",
+      "status": "PASS",
+      "error": "ValueError",
+      "message": "Unsupported generation options: beam_width"
+    }
+  ],
+  "summary": {
+    "PASS": 10
+  },
+  "original_model_files_unchanged": true,
+  "original_file_hashes": {
+    "inference.py": "5f3e57852cfcbef613dcc210d595983d8925f4a74cc915f63dcb319e3effd443",
+    "model_weights.pt": "e7c6c433fe0142f47475807510192f7100ede65dd357290a8b5b36d3e98ec3d7",
+    "tokenizer.json": "1958624d044020b369bee4339361fdb9eaab2ccacbee3138a4a40f310fcdb0ee",
+    "final_selection.json": "9f5a771ecdd894b3ef91c7967c025e05d7683a602177adaceb7461d9af8091bc",
+    "export_manifest.json": "a1c7f93ff44752770abd75748d796047a6ec796db83b7cafc936a5a7d03ed098",
+    "requirements.txt": "d479f83b7089c1d056fbe802c42a374b821cf666abe0d5973570d4e63b774486"
+  },
+  "adapter_sha256": "8c6193a7e000838465614a0f175a170840c094b2637c14093cadc78cfc5b41a3",
+  "dataset_modified": false,
+  "retraining": false
+}

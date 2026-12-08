@@ -1,0 +1,19 @@
+digraph G {
+graph [rankdir=TB,bgcolor="white",pad=.25,nodesep=.38,ranksep=.44,label="Seq2Seq LSTM with additive attention | 5,984,960 parameters",labelloc=t,fontsize=22,fontname="DejaVu Sans Bold"];
+node [shape=box,style="rounded,filled",fontname="DejaVu Sans",fontsize=11,color="#AFC5D1",fillcolor="#EAF2F7",margin=".17,.12"];edge [color="#526F84",arrowsize=.7,fontname="DejaVu Sans",fontsize=9];
+source [label="Language token + latest 2 history turns + message\nSEP between turns; EOS; max source length 96"];
+bpe [label="Shared byte-level BPE\n8,000 tokens"];
+emb [label="Shared token embedding\n128 dimensions",fillcolor="#D5ECE9"];
+enc [label="Bidirectional LSTM encoder\n128 hidden units per direction\nEncoder states: 256 dimensions"];
+bridge [label="Concatenate final forward/backward states\nSeparate learned hidden & cell bridges\n256 → 256, tanh"];
+dec [label="LSTM decoder\n256 hidden units"];
+tgt [label="Decoder input tokens\nTraining: shifted reference (teacher forcing)\nInference: BOS then generated tokens"];
+att [label="Additive attention (128 dim)\nMask source padding; softmax over source positions\nWeighted encoder context: 256 dim",fillcolor="#D5ECE9"];
+cat [label="Concatenate decoder output + context\n256 + 256 = 512 dimensions"];
+linear [label="Dropout (0.2 in training) + linear\n512 → 8,000 vocabulary logits"];
+loss [label="Training: masked cross-entropy\nIgnore PAD; Adam + gradient clipping",fillcolor="#FFF2D8"];
+beam [label="Inference: constrained beam search\nBeam 4, no-repeat token trigram, alpha 0.6\nStop at EOS or 47 generation steps",fillcolor="#CFE5F4"];
+resp [label="BPE decode → Arabic or English response",fillcolor="#D5ECE9"];
+source->bpe->emb->enc;enc->bridge->dec;enc->att [label="encoder sequence"];tgt->emb [style=dashed,label="shared weights",constraint=false];tgt->dec [label="shared embedding"];
+dec->att [label="decoder state"];dec->cat [label="decoder output"];att->cat->linear;linear->{loss beam};beam->resp;beam->tgt [style=dashed,label="next generated token",constraint=false];{rank=same;bridge;tgt};{rank=same;loss;beam};
+}

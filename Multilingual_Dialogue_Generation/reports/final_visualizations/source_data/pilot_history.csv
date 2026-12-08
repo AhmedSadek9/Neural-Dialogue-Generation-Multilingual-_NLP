@@ -1,0 +1,4 @@
+epoch,train_loss,validation_loss,validation_perplexity,en_validation_loss,ar_validation_loss,en_perplexity,ar_perplexity,seconds
+1,6.0068,5.3708,215.0305,5.04,5.7427,154.4677,311.9137,21.25
+2,5.1559,5.0007,148.5143,4.7203,5.316,112.198,203.5642,20.9487
+3,4.7647,4.8301,125.2253,4.5742,5.1179,96.9512,166.9771,21.6127

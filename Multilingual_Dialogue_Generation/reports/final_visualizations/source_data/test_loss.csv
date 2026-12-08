@@ -1,0 +1,2 @@
+model,strategy,test_samples,test_loss,test_perplexity,english_samples,arabic_samples,english_loss,arabic_loss,english_perplexity,arabic_perplexity,evaluation_seconds
+tuned_lr_0.0003,constrained_beam,75427,3.5667,35.3996,37993,37434,3.4294,3.7195,30.8576,41.2418,27.5903

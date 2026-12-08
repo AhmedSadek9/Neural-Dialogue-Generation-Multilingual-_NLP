@@ -1,0 +1,3 @@
+language,total_conversations,wrong_script,repeated_turns,corrupted_characters,word_repetition,flagged_conversations,flagged_percentage,average_turns,average_words_per_turn
+ar,51554,138,390,0,428,939,1.82,8.79,9.25
+en,51594,0,316,30,4,350,0.68,8.79,11.85

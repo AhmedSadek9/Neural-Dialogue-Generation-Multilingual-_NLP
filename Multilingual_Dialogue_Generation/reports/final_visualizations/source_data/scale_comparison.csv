@@ -1,0 +1,4 @@
+experiment,completed_epochs,best_epoch,best_validation_loss,best_perplexity,english_loss,arabic_loss,total_seconds
+Pilot - 20K,3,3,4.8301,125.2253,4.5742,5.1179,63.8114
+Scale - 100K,6,6,4.0331,56.4349,3.8749,4.2109,600.1386
+Full - 548K,6,6,3.5878,36.1534,3.4692,3.7211,3252.2688
