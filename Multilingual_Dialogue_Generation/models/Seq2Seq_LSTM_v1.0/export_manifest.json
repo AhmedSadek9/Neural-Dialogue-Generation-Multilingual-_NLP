@@ -1,0 +1,35 @@
+{
+  "model_version": "1.0",
+  "selected_model": "tuned_lr_0.0003",
+  "decoding_settings": {
+    "beam_width": 4,
+    "no_repeat_ngram": 3,
+    "alpha": 0.6
+  },
+  "parameter_count": 5984960,
+  "verification_device": "cuda",
+  "parity_cases": 12,
+  "parity_matches": 12,
+  "files": {
+    "final_selection.json": {
+      "sha256": "9f5a771ecdd894b3ef91c7967c025e05d7683a602177adaceb7461d9af8091bc",
+      "size_bytes": 2008
+    },
+    "inference.py": {
+      "sha256": "5f3e57852cfcbef613dcc210d595983d8925f4a74cc915f63dcb319e3effd443",
+      "size_bytes": 10577
+    },
+    "model_weights.pt": {
+      "sha256": "e7c6c433fe0142f47475807510192f7100ede65dd357290a8b5b36d3e98ec3d7",
+      "size_bytes": 23946417
+    },
+    "requirements.txt": {
+      "sha256": "d479f83b7089c1d056fbe802c42a374b821cf666abe0d5973570d4e63b774486",
+      "size_bytes": 33
+    },
+    "tokenizer.json": {
+      "sha256": "1958624d044020b369bee4339361fdb9eaab2ccacbee3138a4a40f310fcdb0ee",
+      "size_bytes": 612816
+    }
+  }
+}
