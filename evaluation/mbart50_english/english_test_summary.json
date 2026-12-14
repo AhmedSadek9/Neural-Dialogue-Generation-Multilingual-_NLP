@@ -1,0 +1,15 @@
+{
+    "model": "facebook/mbart-large-50",
+    "adapter": "checkpoints\\mbart50_en_full_training\\best_adapter",
+    "dataset": "DailyDialog",
+    "num_samples": 200,
+    "random_seed": 42,
+    "test_loss": 2.2640854043788936,
+    "perplexity": 9.622320043642372,
+    "average_rouge_l": 0.14377437309284896,
+    "distinct_1": 0.2696526508226691,
+    "distinct_2": 0.5480984340044742,
+    "repetition_rate": 0.013711151736745886,
+    "empty_responses": 0,
+    "average_generated_response_length_words": 5.47
+}

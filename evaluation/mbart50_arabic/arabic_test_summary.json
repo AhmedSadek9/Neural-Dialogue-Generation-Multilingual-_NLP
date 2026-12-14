@@ -1,0 +1,15 @@
+{
+    "model": "facebook/mbart-large-50",
+    "adapter": "checkpoints\\mbart50_ar_full_training\\best_adapter",
+    "dataset": "AEConvs",
+    "num_samples": 200,
+    "random_seed": 42,
+    "test_loss": 3.532765289961014,
+    "perplexity": 34.21846087024033,
+    "average_rouge_l": 0.04434277002139544,
+    "distinct_1": 0.29658792650918636,
+    "distinct_2": 0.49204665959703076,
+    "repetition_rate": 0.011373578302712161,
+    "empty_responses": 0,
+    "average_generated_response_length_words": 5.715
+}
