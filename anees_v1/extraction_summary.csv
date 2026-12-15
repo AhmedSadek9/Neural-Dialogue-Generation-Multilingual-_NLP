@@ -1,0 +1,7 @@
+split,language,raw_samples,within_split_duplicates,cross_split_duplicates,retained_samples
+test,ar,37557,123,0,37434
+test,en,38093,100,0,37993
+validation,ar,33610,16,27,33567
+validation,en,34154,4,7,34143
+train,ar,356858,84697,740,271421
+train,en,363592,85964,301,277327
